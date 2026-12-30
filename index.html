@@ -42,6 +42,21 @@
       line-height: 1.85;
       color: #3c504a;
     }
+    .preview-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 8px 0 18px;
+      padding: 13px 22px;
+      border-radius: 999px;
+      background: #1f5a4b;
+      color: #fffcf3;
+      font: 600 15px/1.2 "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+      text-decoration: none;
+      box-shadow: 0 14px 26px -16px rgba(31, 90, 75, 0.65);
+    }
+    .preview-link:hover { background: #153f35; }
+    .small { font-size: 14px; color: #66736d; }
     .rule {
       width: 48px;
       height: 2px;
@@ -59,8 +74,9 @@
   <main>
     <p class="eyebrow">Cognitive Atlas</p>
     <h1>认知图谱</h1>
-    <p>这里将每天更新一节完整的每日一课，并提供知识地图、学习档案与课程档案。</p>
-    <p>站点正在建设中，第一版课程与互动页面即将上线。</p>
+    <p>正式站还在建设中。现在可以先查看用 100 天模拟数据生成的完整原型：</p>
+    <a class="preview-link" href="/preview/">进入 100 天原型预览 <span aria-hidden="true">→</span></a>
+    <p class="small">包含每日一课、知识地图、学习档案与课程档案。100 节课程、100 条反馈均为虚构演示数据。</p>
     <div class="rule" aria-hidden="true"></div>
     <footer>atlas.oolamy.com</footer>
   </main>

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>知识地图 · Cognitive Atlas</title>
+  <meta name="description" content="Cognitive Atlas 知识地图原型：8 个学科领域、20 个知识节点、28 条关系与证据支持的掌握等级。100 天模拟数据。">
+  <meta name="theme-color" content="#F4F0E6">
+  <link rel="icon" href="/preview/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/preview/assets/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="page-atlas " data-page="atlas" data-base="/preview/">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="demo-ribbon" role="note">
+    <span class="demo-dot" aria-hidden="true"></span>
+    <span><strong>原型预览</strong> · 你看到的是 100 天模拟运行：100 节课程、100 条反馈均为虚构演示</span>
+  </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/preview/" aria-label="Cognitive Atlas 首页">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+    <circle cx="16" cy="16" r="13.5" fill="none" stroke="currentColor" stroke-opacity=".28"/>
+    <path d="M16 4.8 19.4 12.6 27.2 16 19.4 19.4 16 27.2 12.6 19.4 4.8 16 12.6 12.6Z" fill="currentColor"/>
+    <circle cx="16" cy="16" r="2.2" fill="var(--paper, #F6F2E9)"/>
+  </svg>
+        <span class="brand-text"><strong>Cognitive Atlas</strong><small>认知图谱</small></span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="/preview/">每日一课</a><a href="/preview/atlas/" class="active" aria-current="page">知识地图</a><a href="/preview/profile/">学习档案</a><a href="/preview/archive/">课程档案</a>
+      </nav>
+      <span class="header-day" aria-label="模拟运行进度">第 100 天</span>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero atlas-hero">
+    <p class="eyebrow">知识地图 · Knowledge Map</p>
+    <h1>把学过的东西，<br>放回它们彼此之间。</h1>
+    <p class="page-lead">知识不是一张打勾清单。这里用 <strong>8 个学科领域</strong>、<strong>20 个知识节点</strong>和 <strong>28 条关系</strong>，记录这 100 天里反复出现的概念，以及它们怎样互相解释。图上的连线不代表固定学习顺序。</p>
+    <div class="stat-row">
+      <div class="stat-block"><strong>8</strong><span>学科领域</span><small>八个宏观视角</small></div>
+      <div class="stat-block"><strong>20</strong><span>知识节点</span><small>均已有学习记录</small></div>
+      <div class="stat-block"><strong>28</strong><span>关联关系</span><small>6 种关系类型</small></div>
+      <div class="stat-block"><strong>3.85</strong><span>平均掌握等级</span><small>L1–L5</small></div>
+    </div>
+  </section><section class="atlas-section" id="explorer">
+    <div class="section-bar">
+      <div><span class="section-kicker">图谱探索</span><h2>点一个节点，看它和谁相连</h2></div>
+      <p class="section-hint">点击节点或右侧关联节点即可切换；每个节点都连到真实课程。</p>
+    </div>
+    <div class="atlas-card">
+      <div class="atlas-toolbar">
+    <div class="chip-row" id="graph-domain-filters" role="group" aria-label="按领域筛选知识节点">
+      <button type="button" class="filter-chip active" data-graph-domain="all">全部节点</button>
+      <button type="button" class="filter-chip" data-graph-domain="lang"><i style="background:#B05B3B"></i>语言与表达</button><button type="button" class="filter-chip" data-graph-domain="math"><i style="background:#3E6FA3"></i>数学与逻辑</button><button type="button" class="filter-chip" data-graph-domain="science"><i style="background:#2F7A63"></i>自然科学</button><button type="button" class="filter-chip" data-graph-domain="society"><i style="background:#99682D"></i>社会与人</button><button type="button" class="filter-chip" data-graph-domain="tech"><i style="background:#4F5D95"></i>技术与工程</button><button type="button" class="filter-chip" data-graph-domain="art"><i style="background:#A34E79"></i>艺术与创造</button><button type="button" class="filter-chip" data-graph-domain="body"><i style="background:#B7493F"></i>身体与健康</button><button type="button" class="filter-chip" data-graph-domain="life"><i style="background:#687C37"></i>生活与实践</button>
+    </div>
+    <div class="atlas-legend">
+      <span><i class="legend-dot"></i>节点大小 = 掌握等级</span>
+      <span><i class="legend-line"></i>选中后高亮相关连线</span>
+    </div>
+  </div>
+      <div class="atlas-layout">
+        <div class="graph-stage">
+          <p class="graph-mobile-hint">地图较宽：左右滑动查看全貌，点击节点查看详情。</p>
+          <svg id="atlas-graph" viewBox="0 0 1080 760" role="img" aria-label="Cognitive Atlas 知识地图，展示 20 个知识节点及其关联关系">
+            <g id="graph-edges"></g>
+            <g id="graph-nodes"></g>
+          </svg>
+          <noscript><p class="graph-noscript">图谱交互需要启用 JavaScript。下方列出了全部学科与节点等级，你仍可阅读。</p></noscript>
+        </div>
+        <aside class="graph-panel" id="atlas-panel" aria-live="polite"><div class="panel-inner" style="--node-color:#3E6FA3">
+    <p class="panel-overline">知识节点 <span>bayes</span></p>
+    <h3>贝叶斯更新</h3>
+    <p class="panel-short">新证据不是结论，只是重新分配可能性</p>
+    <div class="panel-tags"><span class="domain-chips "><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></div>
+    <div class="panel-stats">
+      <div><span>掌握等级</span><span class="level-badge level-l5">L5 · 知识迁移</span></div>
+      <div><span>最近验证</span><strong>2026-12-31</strong></div>
+      <div><span>证据</span><strong>5 条</strong></div>
+      <div><span>课程</span><strong>5 节</strong></div>
+    </div>
+    <div class="panel-definition"><span>一句话理解</span><p>贝叶斯更新是用新证据调整原有判断：先有一个起点概率，再比较证据在“情况成立”和“不成立”时分别有多常见，算出新的概率。</p></div>
+    <h4>与它相连的节点 <span>4</span></h4>
+    <ul class="panel-related"><li><button type="button" data-select-node="base-rate"><span class="rel-badge">先修</span><b>基础比率</b><small>指向此节点</small></button></li><li><button type="button" data-select-node="regression"><span class="rel-badge">对比</span><b>回归均值</b><small>从此节点出发</small></button></li><li><button type="button" data-select-node="falsifiability"><span class="rel-badge">先修</span><b>可证伪性</b><small>指向此节点</small></button></li><li><button type="button" data-select-node="signal-noise"><span class="rel-badge">关联</span><b>信号与噪声</b><small>从此节点出发</small></button></li></ul>
+    <h4>相关课程 <span>5</span></h4>
+    <ul class="panel-lessons"><li><a href="/preview/lessons/2026-12-31.html"><span>12.31</span><b>体检查出阳性，就真的有病吗？</b></a></li><li><a href="/preview/lessons/2026-11-23.html"><span>11.23</span><b>垃圾邮件过滤器怎样“学会”判断一封陌生邮件？</b></a></li><li><a href="/preview/lessons/2026-11-02.html"><span>11.02</span><b>灵敏度、误报率、基础比率：三个数字，缺一不可</b></a></li></ul>
+  </div></aside>
+      </div>
+    </div>
+  </section><section class="domain-section" id="domains">
+    <div class="section-bar">
+      <div><span class="section-kicker">八大学科</span><h2>八个领域，不是八条赛道</h2></div>
+      <p class="section-hint">同一节点可以同时属于多个领域。点击卡片，在上方地图中筛选它。</p>
+    </div>
+    <div class="domain-grid">
+      <button type="button" class="domain-card" data-domain-jump="lang" style="--dot:#B05B3B">
+          <span class="domain-card-top"><i></i><small>5 个节点 · 25 节课</small></span>
+          <h3>语言与表达</h3>
+          <p>把想法说清楚、写准确，也识别话语里的框架与前提。</p>
+          <span class="domain-meter"><i style="width:55.99999999999999%"></i></span>
+          <span class="domain-foot"><span>平均掌握 2.80</span><b>查看节点 →</b></span>
+        </button><button type="button" class="domain-card" data-domain-jump="math" style="--dot:#3E6FA3">
+          <span class="domain-card-top"><i></i><small>7 个节点 · 35 节课</small></span>
+          <h3>数学与逻辑</h3>
+          <p>用定义、推理和数量关系，把模糊问题变成可检验的形式。</p>
+          <span class="domain-meter"><i style="width:80%"></i></span>
+          <span class="domain-foot"><span>平均掌握 4.00</span><b>查看节点 →</b></span>
+        </button><button type="button" class="domain-card" data-domain-jump="science" style="--dot:#2F7A63">
+          <span class="domain-card-top"><i></i><small>6 个节点 · 30 节课</small></span>
+          <h3>自然科学</h3>
+          <p>通过观察、对照和实验，理解世界如何运作。</p>
+          <span class="domain-meter"><i style="width:83.39999999999999%"></i></span>
+          <span class="domain-foot"><span>平均掌握 4.17</span><b>查看节点 →</b></span>
+        </button><button type="button" class="domain-card" data-domain-jump="society" style="--dot:#99682D">
+          <span class="domain-card-top"><i></i><small>6 个节点 · 30 节课</small></span>
+          <h3>社会与人</h3>
+          <p>理解个体选择、群体互动与制度带来的后果。</p>
+          <span class="domain-meter"><i style="width:76.6%"></i></span>
+          <span class="domain-foot"><span>平均掌握 3.83</span><b>查看节点 →</b></span>
+        </button><button type="button" class="domain-card" data-domain-jump="tech" style="--dot:#4F5D95">
+          <span class="domain-card-top"><i></i><small>6 个节点 · 30 节课</small></span>
+          <h3>技术与工程</h3>
+          <p>拆解系统、定位问题，并在约束下做出可靠设计。</p>
+          <span class="domain-meter"><i style="width:80%"></i></span>
+          <span class="domain-foot"><span>平均掌握 4.00</span><b>查看节点 →</b></span>
+        </button><button type="button" class="domain-card" data-domain-jump="art" style="--dot:#A34E79">
+          <span class="domain-card-top"><i></i><small>3 个节点 · 15 节课</small></span>
+          <h3>艺术与创造</h3>
+          <p>用形式、层次与限制，让表达变得可感。</p>
+          <span class="domain-meter"><i style="width:66.60000000000001%"></i></span>
+          <span class="domain-foot"><span>平均掌握 3.33</span><b>查看节点 →</b></span>
+        </button><button type="button" class="domain-card" data-domain-jump="body" style="--dot:#B7493F">
+          <span class="domain-card-top"><i></i><small>2 个节点 · 10 节课</small></span>
+          <h3>身体与健康</h3>
+          <p>认识身体、学习与习惯运行的规律。</p>
+          <span class="domain-meter"><i style="width:90%"></i></span>
+          <span class="domain-foot"><span>平均掌握 4.50</span><b>查看节点 →</b></span>
+        </button><button type="button" class="domain-card" data-domain-jump="life" style="--dot:#687C37">
+          <span class="domain-card-top"><i></i><small>4 个节点 · 20 节课</small></span>
+          <h3>生活与实践</h3>
+          <p>把知识带回日常决策与真实行动。</p>
+          <span class="domain-meter"><i style="width:85%"></i></span>
+          <span class="domain-foot"><span>平均掌握 4.25</span><b>查看节点 →</b></span>
+        </button>
+    </div>
+  </section><section class="level-legend-section">
+    <div class="section-bar">
+      <div><span class="section-kicker">掌握等级</span><h2>等级描述的是这个节点，不是整个人</h2></div>
+      <p class="section-hint">等级只依据反馈证据更新；阅读、打开页面或操作互动都不会自动升级。</p>
+    </div>
+    <div class="level-legend-grid">
+      <div class="level-legend-card is-zero">
+        <strong>L0</strong><h3>未接触</h3><p>目前没有可确认的接触记录。</p><span>尚未定级</span>
+      </div><div class="level-legend-card">
+        <strong>L1</strong><h3>已接触</h3><p>接触过这个节点，但还不能据此判断理解。</p><span>0 个节点当前在此等级</span>
+      </div><div class="level-legend-card">
+        <strong>L2</strong><h3>初步理解</h3><p>能用自己的话解释基本含义，应用仍不稳定。</p><span>2 个节点当前在此等级</span>
+      </div><div class="level-legend-card">
+        <strong>L3</strong><h3>辅助应用</h3><p>在提示、范例或工具辅助下能够应用。</p><span>2 个节点当前在此等级</span>
+      </div><div class="level-legend-card">
+        <strong>L4</strong><h3>独立应用</h3><p>不需要持续提示，能在熟悉情境中独立应用。</p><span>13 个节点当前在此等级</span>
+      </div><div class="level-legend-card">
+        <strong>L5</strong><h3>知识迁移</h3><p>能把方法带到新的情境、问题或领域。</p><span>3 个节点当前在此等级</span>
+      </div>
+    </div>
+  </section><script type="application/json" id="atlas-data">{"simulated":true,"base":"/preview/","todayNodeId":"bayes","domains":[{"id":"lang","name":"语言与表达","color":"#B05B3B","desc":"把想法说清楚、写准确，也识别话语里的框架与前提。"},{"id":"math","name":"数学与逻辑","color":"#3E6FA3","desc":"用定义、推理和数量关系，把模糊问题变成可检验的形式。"},{"id":"science","name":"自然科学","color":"#2F7A63","desc":"通过观察、对照和实验，理解世界如何运作。"},{"id":"society","name":"社会与人","color":"#99682D","desc":"理解个体选择、群体互动与制度带来的后果。"},{"id":"tech","name":"技术与工程","color":"#4F5D95","desc":"拆解系统、定位问题，并在约束下做出可靠设计。"},{"id":"art","name":"艺术与创造","color":"#A34E79","desc":"用形式、层次与限制，让表达变得可感。"},{"id":"body","name":"身体与健康","color":"#B7493F","desc":"认识身体、学习与习惯运行的规律。"},{"id":"life","name":"生活与实践","color":"#687C37","desc":"把知识带回日常决策与真实行动。"}],"nodes":[{"id":"control","title":"控制变量","short":"让比较变干净的思考方式","domains":["science","math"],"definition":"控制变量，是在比较两个条件时，尽量让除了目标因素以外的条件保持一致，或通过设计把其他因素的影响分开。","level":"L5","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-29","x":180,"y":222,"color":"#2F7A63","size":25.5},{"id":"confounding","title":"混杂因素","short":"那个同时推动两件事的第三变量","domains":["math","society"],"definition":"当一个外部因素既影响你研究的对象，又影响结果，并且它在两组之间分布不同，它就可能制造或掩盖表面上的关系。","level":"L4","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-17","x":286,"y":84,"color":"#3E6FA3","size":23.4},{"id":"sampling","title":"抽样偏差","short":"样本从哪来，比样本有多大更早决定答案","domains":["math","society"],"definition":"从总体中选来观察的那一部分，如果在与结果有关的特征上系统性偏离总体，样本再大也可能把结论带偏。","level":"L4","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-22","x":374,"y":166,"color":"#3E6FA3","size":23.4},{"id":"base-rate","title":"基础比率","short":"在一堆人里，这样的人本来有多少","domains":["math","society"],"definition":"基础比率是某类事情在总体中原本出现的比例。判断一个具体案例时，它决定“背景里本来有多少这样的人或事”。","level":"L4","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-16","x":104,"y":334,"color":"#3E6FA3","size":23.4},{"id":"bayes","title":"贝叶斯更新","short":"新证据不是结论，只是重新分配可能性","domains":["math","science"],"definition":"贝叶斯更新是用新证据调整原有判断：先有一个起点概率，再比较证据在“情况成立”和“不成立”时分别有多常见，算出新的概率。","level":"L5","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-31","x":302,"y":326,"color":"#3E6FA3","size":25.5},{"id":"regression","title":"回归均值","short":"特别高或特别低之后，下一次往往更靠近中间","domains":["math","science"],"definition":"当某次表现里混着不少偶然因素时，特别高或特别低的结果，下一次往往会向平均水平靠近。这不是魔法，也不一定说明干预有效。","level":"L4","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-24","x":166,"y":462,"color":"#3E6FA3","size":23.4},{"id":"falsifiability","title":"可证伪性","short":"先说出“看到什么算我错了”，主张才进入检验","domains":["science","lang"],"definition":"一个判断只有在你事先说得出“看到什么就会说明它错了”，它才真正参与了检验；否则它可能只是在事后解释一切。","level":"L3","performance":"辅助下完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-27","x":112,"y":122,"color":"#2F7A63","size":21.3},{"id":"signal-noise","title":"信号与噪声","short":"盯住一个数字之前，先知道它平时会晃多少","domains":["tech","science"],"definition":"信号是你想识别的真实变化或规律，噪声是让观察值上下波动的偶然因素。区分二者靠的是基线、重复和对照，而不是盯着一个漂亮数字。","level":"L4","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-13","x":402,"y":414,"color":"#4F5D95","size":23.4},{"id":"diagnosis","title":"故障定位","short":"不是猜最常见的毛病，而是设计能区分猜测的动作","domains":["tech"],"definition":"故障定位不是凭经验猜最可能的原因，而是设计能区分候选原因的动作，逐步缩小可能范围。","level":"L4","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-19","x":482,"y":86,"color":"#4F5D95","size":23.4},{"id":"feedback-loop","title":"反馈回路","short":"输出绕一圈回来，又成了下一次的输入","domains":["tech","science"],"definition":"当系统的输出又回来影响下一次的输入时，就形成了反馈回路。它可能放大变化（正反馈），也可能把系统拉回某个范围（负反馈）。","level":"L4","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-30","x":602,"y":148,"color":"#4F5D95","size":23.4},{"id":"network-effects","title":"网络效应","short":"用的人越多，它对你可能越有用","domains":["tech","society"],"definition":"一个产品或平台的价值，会随着使用它的人增多而提高，因为你能联系到的人、能交换的信息也更多了。","level":"L4","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-15","x":814,"y":104,"color":"#4F5D95","size":23.4},{"id":"abstraction","title":"抽象与分层","short":"有意忽略细节，才能看清当前这一层","domains":["tech","lang"],"definition":"抽象是有意忽略与当前问题无关的细节，只保留能解释或操作对象的特征；分层则是把不同细节放进不同层，约定每层对外只暴露必要接口。","level":"L4","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-20","x":566,"y":286,"color":"#4F5D95","size":23.4},{"id":"framing","title":"框架效应","short":"同一件事，换一种说法就换了你的选择","domains":["lang","society"],"definition":"同一个事实，换一种表述方式，会让人注意到不同的得失，从而做出不同选择。这就是框架。","level":"L3","performance":"辅助下完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-21","x":134,"y":594,"color":"#B05B3B","size":21.3},{"id":"argument","title":"论证结构","short":"分清主张、理由，还有那句没说出口的前提","domains":["lang","math"],"definition":"论证由主张、理由和隐含前提组成。一个论证成立，需要理由真实、前提可接受，并且理由确实能推出主张。","level":"L2","performance":"辅助下完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-18","x":314,"y":618,"color":"#B05B3B","size":19.2},{"id":"visual-hierarchy","title":"视觉层级","short":"让眼睛先看到重要的，再看到其次的","domains":["art","lang"],"definition":"视觉层级是通过大小、位置、颜色、留白和对比，告诉观看者先看什么、再看什么、最后看什么。","level":"L2","performance":"辅助下完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-23","x":796,"y":306,"color":"#A34E79","size":19.2},{"id":"constraints","title":"限制与创造","short":"限制不是敌人，它常常替你砍掉无关选项","domains":["art","tech"],"definition":"限制会缩小选择空间，却常常降低起步成本、逼出更有辨识度的解法。创造性不是无限自由，而是在约束里重新定义问题。","level":"L4","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-26","x":934,"y":206,"color":"#A34E79","size":23.4},{"id":"seating","title":"座椅舒适度比较","short":"坐垫、座高和靠背在同时影响你的身体","domains":["art","life"],"definition":"座椅舒适不是单一变量：坐垫软硬、坐下后的有效座高、腰部支撑、坐姿变化和任务时长共同决定体验。","level":"L4","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-14","x":958,"y":410,"color":"#A34E79","size":23.4},{"id":"sunk-cost","title":"沉没成本","short":"已经花掉、无法收回的，不该替未来做决定","domains":["society","life"],"definition":"沉没成本是已经付出且无法收回的时间、金钱或精力。理性决策应比较未来的新增成本与新增收益，而不是为过去的投入硬撑。","level":"L4","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-28","x":666,"y":432,"color":"#99682D","size":23.4},{"id":"spacing","title":"间隔练习","short":"稍微忘一点再想起来，记忆反而更牢","domains":["body","life"],"definition":"把同一内容的练习分散到不同时间，而不是一次集中练完，通常更有利于长期保持。这种安排叫间隔练习。","level":"L5","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-25","x":500,"y":618,"color":"#B7493F","size":25.5},{"id":"load","title":"渐进负荷","short":"刺激略高于当前水平，再用恢复把它变成能力","domains":["body","life"],"definition":"身体对训练的反应，取决于负荷是否略高于当前适应水平，并且有足够恢复。负荷太小没有刺激，太大则恢复不了。","level":"L4","performance":"独立完成","evidenceCount":5,"lessonCount":5,"lastVerified":"2026-12-12","x":672,"y":654,"color":"#B7493F","size":23.4}],"edges":[{"from":"control","relation":"对比","to":"confounding"},{"from":"control","relation":"应用","to":"diagnosis"},{"from":"control","relation":"迁移","to":"seating"},{"from":"confounding","relation":"关联","to":"sampling"},{"from":"confounding","relation":"关联","to":"falsifiability"},{"from":"sampling","relation":"先修","to":"base-rate"},{"from":"sampling","relation":"对比","to":"regression"},{"from":"base-rate","relation":"先修","to":"bayes"},{"from":"bayes","relation":"对比","to":"regression"},{"from":"falsifiability","relation":"先修","to":"bayes"},{"from":"signal-noise","relation":"关联","to":"sampling"},{"from":"signal-noise","relation":"对比","to":"diagnosis"},{"from":"feedback-loop","relation":"组成","to":"signal-noise"},{"from":"network-effects","relation":"应用","to":"feedback-loop"},{"from":"abstraction","relation":"先修","to":"feedback-loop"},{"from":"abstraction","relation":"迁移","to":"visual-hierarchy"},{"from":"visual-hierarchy","relation":"关联","to":"constraints"},{"from":"constraints","relation":"关联","to":"abstraction"},{"from":"seating","relation":"关联","to":"load"},{"from":"framing","relation":"关联","to":"argument"},{"from":"framing","relation":"关联","to":"sunk-cost"},{"from":"sunk-cost","relation":"对比","to":"constraints"},{"from":"argument","relation":"对比","to":"falsifiability"},{"from":"spacing","relation":"应用","to":"load"},{"from":"spacing","relation":"关联","to":"regression"},{"from":"load","relation":"关联","to":"feedback-loop"},{"from":"network-effects","relation":"对比","to":"sunk-cost"},{"from":"bayes","relation":"关联","to":"signal-noise"}],"lessonsByNode":{"control":[{"date":"2026-12-29","title":"控制得越多越好吗？有时候你只是把问题缩小了","href":"/preview/lessons/2026-12-29.html"},{"date":"2026-12-02","title":"给十个人试坐两把椅子，怎样才能知道是坐垫的功劳？","href":"/preview/lessons/2026-12-02.html"},{"date":"2026-11-07","title":"温度、顺序和心情：谁在偷偷跟着你的变量一起变？","href":"/preview/lessons/2026-11-07.html"},{"date":"2026-10-24","title":"同一款鞋，为什么穿在左脚和右脚上不能算两次测试？","href":"/preview/lessons/2026-10-24.html"},{"date":"2026-09-23","title":"备用机一夜没报错，能给原机的内存定罪吗？","href":"/preview/lessons/2026-09-23.html"}],"confounding":[{"date":"2026-12-17","title":"随机分组不是万能：为什么两组“平均一样”还不够？","href":"/preview/lessons/2026-12-17.html"},{"date":"2026-12-05","title":"“吃早餐的孩子成绩更好”，这份证据能支撑什么？","href":"/preview/lessons/2026-12-05.html"},{"date":"2026-11-12","title":"分组以后，结论为什么会翻脸？","href":"/preview/lessons/2026-11-12.html"},{"date":"2026-10-30","title":"治愈率第一的医院，为什么你可能不敢去？","href":"/preview/lessons/2026-10-30.html"},{"date":"2026-09-29","title":"冰淇淋卖得越多，溺水的人也越多：谁在背后同时推了两把？","href":"/preview/lessons/2026-09-29.html"}],"sampling":[{"date":"2026-12-22","title":"抽样框的盲区：那些永远不可能被抽中的人","href":"/preview/lessons/2026-12-22.html"},{"date":"2026-12-04","title":"评分 4.8 的餐厅，和评分 4.6 的街边店","href":"/preview/lessons/2026-12-04.html"},{"date":"2026-11-14","title":"为什么样本量翻四倍，误差只缩小一半？","href":"/preview/lessons/2026-11-14.html"},{"date":"2026-10-19","title":"在图书馆门口问睡眠，会问出什么？","href":"/preview/lessons/2026-10-19.html"},{"date":"2026-10-10","title":"调研了十万人，为什么还不如随机问一千人？","href":"/preview/lessons/2026-10-10.html"}],"base-rate":[{"date":"2026-12-16","title":"先用人数想，再用概率说：自然频数为什么更好懂？","href":"/preview/lessons/2026-12-16.html"},{"date":"2026-11-26","title":"同一句“准确率 99%”，为什么换个场景就变了？","href":"/preview/lessons/2026-11-26.html"},{"date":"2026-11-04","title":"基础比率不是命运：什么新证据能改变它？","href":"/preview/lessons/2026-11-04.html"},{"date":"2026-10-27","title":"被安检拦下的人，大多其实没问题？","href":"/preview/lessons/2026-10-27.html"},{"date":"2026-10-08","title":"体检阳性，为什么医生没有你那么紧张？","href":"/preview/lessons/2026-10-08.html"}],"bayes":[{"date":"2026-12-31","title":"体检查出阳性，就真的有病吗？","href":"/preview/lessons/2026-12-31.html"},{"date":"2026-11-23","title":"垃圾邮件过滤器怎样“学会”判断一封陌生邮件？","href":"/preview/lessons/2026-11-23.html"},{"date":"2026-11-02","title":"灵敏度、误报率、基础比率：三个数字，缺一不可","href":"/preview/lessons/2026-11-02.html"},{"date":"2026-10-16","title":"从“出租车问题”看懂：为什么眼见不一定为实？","href":"/preview/lessons/2026-10-16.html"},{"date":"2026-10-07","title":"一个 99% 准确的检测，为什么还会让你白担心？","href":"/preview/lessons/2026-10-07.html"}],"regression":[{"date":"2026-12-24","title":"给最差门店派教练：怎样知道改善不是“本来就会发生”？","href":"/preview/lessons/2026-12-24.html"},{"date":"2026-12-07","title":"极端之后：回归均值不等于所有人都会变成平均","href":"/preview/lessons/2026-12-07.html"},{"date":"2026-11-08","title":"体育比赛里的“封面魔咒”，有多少只是统计？","href":"/preview/lessons/2026-11-08.html"},{"date":"2026-10-31","title":"年度最佳员工，为什么第二年容易“退步”？","href":"/preview/lessons/2026-10-31.html"},{"date":"2026-09-25","title":"被老师批评后进步了，真是批评的功劳吗？","href":"/preview/lessons/2026-09-25.html"}],"falsifiability":[{"date":"2026-12-27","title":"给自己设一个反例：怎样让计划不再永远“有道理”？","href":"/preview/lessons/2026-12-27.html"},{"date":"2026-11-30","title":"星座、复盘与“事后诸葛亮”：解释一切等于什么都没说","href":"/preview/lessons/2026-11-30.html"},{"date":"2026-11-20","title":"“只是你没坚持够”：这句话怎样才能算一种可检验的解释？","href":"/preview/lessons/2026-11-20.html"},{"date":"2026-10-17","title":"车库里的龙：为什么“无法反驳”不是一种胜利？","href":"/preview/lessons/2026-10-17.html"},{"date":"2026-10-06","title":"“所有天鹅都是白的”：一句能被反驳的话，为什么更有用？","href":"/preview/lessons/2026-10-06.html"}],"signal-noise":[{"date":"2026-12-13","title":"把噪声摆到桌面上：一条基线能救回多少误判？","href":"/preview/lessons/2026-12-13.html"},{"date":"2026-12-03","title":"为什么“平均值”也会骗你：基线漂移与同期对照","href":"/preview/lessons/2026-12-03.html"},{"date":"2026-11-03","title":"两个传感器都报警，就一定是真的泄漏吗？","href":"/preview/lessons/2026-11-03.html"},{"date":"2026-10-29","title":"体重涨了半公斤，不代表你胖了半公斤","href":"/preview/lessons/2026-10-29.html"},{"date":"2026-10-12","title":"接口慢了一天，是真变慢还是它在正常晃动？","href":"/preview/lessons/2026-10-12.html"}],"diagnosis":[{"date":"2026-12-19","title":"排查的优先级：先止血，还是先查明真相？","href":"/preview/lessons/2026-12-19.html"},{"date":"2026-11-22","title":"“未复现”为什么不等于“已修复”？","href":"/preview/lessons/2026-11-22.html"},{"date":"2026-11-10","title":"网站偶发白屏：怎样用一步切开前端和后端？","href":"/preview/lessons/2026-11-10.html"},{"date":"2026-10-26","title":"换了零件就好了，真的找到原因了吗？","href":"/preview/lessons/2026-10-26.html"},{"date":"2026-10-11","title":"电脑偶尔蓝屏：为什么先别急着重装系统？","href":"/preview/lessons/2026-10-11.html"}],"feedback-loop":[{"date":"2026-12-30","title":"给孩子糖让他不哭：谁在奖励谁？","href":"/preview/lessons/2026-12-30.html"},{"date":"2026-12-01","title":"KPI 是怎样把反馈回路带偏的？","href":"/preview/lessons/2026-12-01.html"},{"date":"2026-11-11","title":"为什么“越加班，活越干不完”？","href":"/preview/lessons/2026-11-11.html"},{"date":"2026-10-28","title":"麦克风一靠近音箱就啸叫：正反馈怎样把小事放大？","href":"/preview/lessons/2026-10-28.html"},{"date":"2026-10-03","title":"空调为什么会忽冷忽热？一个延迟反馈的经典现场","href":"/preview/lessons/2026-10-03.html"}],"network-effects":[{"date":"2026-12-15","title":"多平台并用：当用户可以“脚踏两条船”时","href":"/preview/lessons/2026-12-15.html"},{"date":"2026-11-24","title":"免费补贴来的用户，算不算网络效应？","href":"/preview/lessons/2026-11-24.html"},{"date":"2026-11-15","title":"人越多越好吗？网络效应的暗面","href":"/preview/lessons/2026-11-15.html"},{"date":"2026-10-20","title":"电话和社交网络：都是“用户越多越值钱”，为什么不是一回事？","href":"/preview/lessons/2026-10-20.html"},{"date":"2026-10-09","title":"为什么人多的平台更难被取代？","href":"/preview/lessons/2026-10-09.html"}],"abstraction":[{"date":"2026-12-20","title":"每层都对，合起来却错了：分层系统的接口盲区","href":"/preview/lessons/2026-12-20.html"},{"date":"2026-11-25","title":"写说明给谁看：同一台洗衣机，两套说法都算“完整”吗？","href":"/preview/lessons/2026-11-25.html"},{"date":"2026-11-16","title":"抽象不是含糊：怎样把一句空话变成可行动的模型？","href":"/preview/lessons/2026-11-16.html"},{"date":"2026-10-22","title":"“把细节藏起来”不是偷懒：接口为什么让系统更可靠？","href":"/preview/lessons/2026-10-22.html"},{"date":"2026-10-04","title":"同一张地图，为什么导航、司机和规划师看到的不是一回事？","href":"/preview/lessons/2026-10-04.html"}],"framing":[{"date":"2026-12-21","title":"换一种说法，反而更接近真实：框架效应也能帮我们做对选择","href":"/preview/lessons/2026-12-21.html"},{"date":"2026-11-29","title":"默认选项的力量：为什么“不选”也会替你选？","href":"/preview/lessons/2026-11-29.html"},{"date":"2026-11-19","title":"“95% 无脂肪”的心智魔法：商家在利用框架吗？","href":"/preview/lessons/2026-11-19.html"},{"date":"2026-10-14","title":"亚洲疾病问题：为什么人会在等价选项前“自相矛盾”？","href":"/preview/lessons/2026-10-14.html"},{"date":"2026-10-02","title":"“90% 存活”和“10% 死亡”，差的真的只是一个词吗？","href":"/preview/lessons/2026-10-02.html"}],"argument":[{"date":"2026-12-18","title":"给自己写一段论证：主张、理由、限定，一个都别少","href":"/preview/lessons/2026-12-18.html"},{"date":"2026-12-06","title":"别只盯语气：怎样把一场争论从“你态度不好”拉回论证？","href":"/preview/lessons/2026-12-06.html"},{"date":"2026-11-21","title":"一个反例能推翻什么，不能推翻什么？","href":"/preview/lessons/2026-11-21.html"},{"date":"2026-10-25","title":"“大家都这么做”为什么说服不了你，却常常说服你？","href":"/preview/lessons/2026-10-25.html"},{"date":"2026-09-24","title":"“多数员工想远程办公，所以公司应该允许”——这句话少了什么？","href":"/preview/lessons/2026-09-24.html"}],"visual-hierarchy":[{"date":"2026-12-23","title":"给周报做一次“减法”：让老板三十秒抓住重点","href":"/preview/lessons/2026-12-23.html"},{"date":"2026-11-27","title":"红色按钮的悖论：越危险，越该低调吗？","href":"/preview/lessons/2026-11-27.html"},{"date":"2026-11-06","title":"留白不是浪费：为什么分开一点，反而更像一组？","href":"/preview/lessons/2026-11-06.html"},{"date":"2026-10-15","title":"“都重要”等于“都不重要”：层级是怎样排出来的？","href":"/preview/lessons/2026-10-15.html"},{"date":"2026-09-28","title":"一张活动海报，为什么你看了五秒还不知道地点？","href":"/preview/lessons/2026-09-28.html"}],"constraints":[{"date":"2026-12-26","title":"别把别人的限制当成自己的答案","href":"/preview/lessons/2026-12-26.html"},{"date":"2026-12-10","title":"截止日期的两面：它让你交稿，也可能让你交出最安全的东西","href":"/preview/lessons/2026-12-10.html"},{"date":"2026-11-09","title":"“只写 300 字”为什么比“随便写点”更难，也更有用？","href":"/preview/lessons/2026-11-09.html"},{"date":"2026-10-21","title":"三色海报：限制怎样逼出更好的设计？","href":"/preview/lessons/2026-10-21.html"},{"date":"2026-10-01","title":"无限选项为什么让人写不出来？","href":"/preview/lessons/2026-10-01.html"}],"seating":[{"date":"2026-12-14","title":"为谁买椅子？平均值背后的体型差异","href":"/preview/lessons/2026-12-14.html"},{"date":"2026-12-11","title":"软垫的好处，有多少是通过“改变姿态”实现的？","href":"/preview/lessons/2026-12-11.html"},{"date":"2026-11-18","title":"试坐顺序的陷阱：为什么每个人都该先坐旧椅再坐新椅？","href":"/preview/lessons/2026-11-18.html"},{"date":"2026-10-23","title":"“坐着真舒服”和“坐两小时还舒服”，是同一个问题吗？","href":"/preview/lessons/2026-10-23.html"},{"date":"2026-09-27","title":"两把椅子空着一样高，坐下为什么不一样？","href":"/preview/lessons/2026-09-27.html"}],"sunk-cost":[{"date":"2026-12-28","title":"把“已经花了”和“接下来更值”分开写：一张纸的决策法","href":"/preview/lessons/2026-12-28.html"},{"date":"2026-12-09","title":"“沉没成本谬误”不是叫你随时放弃","href":"/preview/lessons/2026-12-09.html"},{"date":"2026-11-13","title":"学了三年的专业不喜欢，还要不要继续？","href":"/preview/lessons/2026-11-13.html"},{"date":"2026-10-13","title":"“都投了这么多了”：一个项目怎样把理性的人拖住？","href":"/preview/lessons/2026-10-13.html"},{"date":"2026-09-26","title":"电影已经很难看了，为什么不走反而更亏？","href":"/preview/lessons/2026-09-26.html"}],"spacing":[{"date":"2026-12-25","title":"今晚就要考，还需要间隔练习吗？","href":"/preview/lessons/2026-12-25.html"},{"date":"2026-11-28","title":"“合上书想一想”为什么比重读更有效？","href":"/preview/lessons/2026-11-28.html"},{"date":"2026-11-05","title":"间隔多久才合适？太短没感觉，太长像重学","href":"/preview/lessons/2026-11-05.html"},{"date":"2026-10-18","title":"“越学越顺”的陷阱：熟悉感为什么不等于掌握？","href":"/preview/lessons/2026-10-18.html"},{"date":"2026-10-05","title":"同一批单词，为什么“每天一点”比“周末补完”记得更久？","href":"/preview/lessons/2026-10-05.html"}],"load":[{"date":"2026-12-12","title":"带新人第一天就丢大项目：是锻炼还是劝退？","href":"/preview/lessons/2026-12-12.html"},{"date":"2026-12-08","title":"只剩两周考试：怎样在不崩的情况下加量？","href":"/preview/lessons/2026-12-08.html"},{"date":"2026-11-17","title":"每周只加 10% 就够吗？适合别人的曲线未必适合你","href":"/preview/lessons/2026-11-17.html"},{"date":"2026-11-01","title":"酸痛不等于练到位：身体到底在哪里变强？","href":"/preview/lessons/2026-11-01.html"},{"date":"2026-09-30","title":"突然每天多跑两公里，为什么三周后反而跑不动了？","href":"/preview/lessons/2026-09-30.html"}]}}</script>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="/preview/">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+    <circle cx="16" cy="16" r="13.5" fill="none" stroke="currentColor" stroke-opacity=".28"/>
+    <path d="M16 4.8 19.4 12.6 27.2 16 19.4 19.4 16 27.2 12.6 19.4 4.8 16 12.6 12.6Z" fill="currentColor"/>
+    <circle cx="16" cy="16" r="2.2" fill="var(--paper, #F6F2E9)"/>
+  </svg>
+          <span class="brand-text"><strong>Cognitive Atlas</strong><small>认知图谱</small></span>
+        </a>
+        <p>把学过的东西，放回它们彼此之间。</p>
+      </div>
+      <div class="footer-meta">
+        <nav class="footer-nav" aria-label="页脚导航">
+          <a href="/preview/">每日一课</a><a href="/preview/atlas/">知识地图</a><a href="/preview/profile/">学习档案</a><a href="/preview/archive/">课程档案</a>
+        </nav>
+        <p>原型预览 · 100 天模拟数据，全部课程与反馈均为虚构演示。<br>静态页面，不设置账号、不采集访问数据。</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/preview/assets/app.js" defer></script>
+</body>
+</html>

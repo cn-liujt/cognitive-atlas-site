@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>排查的优先级：先止血，还是先查明真相？ · Cognitive Atlas</title>
+  <meta name="description" content="Cognitive Atlas 每日一课：排查的优先级：先止血，还是先查明真相？。原型预览，100 天模拟数据。">
+  <meta name="theme-color" content="#F4F0E6">
+  <link rel="icon" href="/preview/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/preview/assets/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="page-lesson " data-page="lesson" data-base="/preview/">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="demo-ribbon" role="note">
+    <span class="demo-dot" aria-hidden="true"></span>
+    <span><strong>原型预览</strong> · 你看到的是 100 天模拟运行：100 节课程、100 条反馈均为虚构演示</span>
+  </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/preview/" aria-label="Cognitive Atlas 首页">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+    <circle cx="16" cy="16" r="13.5" fill="none" stroke="currentColor" stroke-opacity=".28"/>
+    <path d="M16 4.8 19.4 12.6 27.2 16 19.4 19.4 16 27.2 12.6 19.4 4.8 16 12.6 12.6Z" fill="currentColor"/>
+    <circle cx="16" cy="16" r="2.2" fill="var(--paper, #F6F2E9)"/>
+  </svg>
+        <span class="brand-text"><strong>Cognitive Atlas</strong><small>认知图谱</small></span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="/preview/" class="active" aria-current="page">每日一课</a><a href="/preview/atlas/">知识地图</a><a href="/preview/profile/">学习档案</a><a href="/preview/archive/">课程档案</a>
+      </nav>
+      <span class="header-day" aria-label="模拟运行进度">第 100 天</span>
+    </div>
+  </header>
+  <main id="main">
+    <section class="lesson-hero">
+    <div class="lesson-hero-copy">
+      <nav class="crumbs" aria-label="面包屑"><a href="/preview/">每日一课</a><span>/</span><a href="/preview/archive/">课程档案</a><span>/</span><span>2026-12-19</span></nav>
+      <p class="eyebrow"><span>2026年12月19日 · 周六</span><i></i><span>第 88 天</span><i></i><span>历史课程</span></p>
+      <h1>排查的优先级：先止血，还是先查明真相？</h1>
+      <p class="hero-lead">凌晨两点，支付接口错误率飙升。你有一个五分钟能恢复服务的回滚方案，也有一个要四十分钟才能锁定根因的排查计划。现在该选哪个？这不是技术题，是决策题。</p>
+      <div class="hero-meta"><span class="domain-chips "><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span></span><span class="meta-pill">自由探索</span><span class="meta-pill">约 12 分钟</span></div>
+    </div>
+    <aside class="node-side-card" style="--node-color:#4F5D95" aria-label="本课知识节点">
+      <span class="index-card-top">本课知识节点</span>
+      <h2>故障定位</h2>
+      <p>不是猜最常见的毛病，而是设计能区分猜测的动作</p>
+      <span class="domain-chips "><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span></span>
+      <div class="node-side-state"><span>当前 L4 · 独立应用</span><a class="text-link" href="/preview/atlas/#diagnosis">地图 →</a></div>
+    </aside>
+  </section>
+  <div class="lesson-block">
+    <div class="lesson-block-head"><span></span><p>课程全文</p><span></span></div>
+    <div class="lesson-shell">
+    <aside class="lesson-rail" aria-label="本节目录">
+      <p class="rail-label">本节目录</p>
+      <ol class="toc"><li><a href="#s01" data-toc-link="s01"><span>01</span>情境</a></li><li><a href="#s02" data-toc-link="s02"><span>02</span>直觉</a></li><li><a href="#s03" data-toc-link="s03"><span>03</span>原理</a></li><li><a href="#s04" data-toc-link="s04"><span>04</span>实验</a></li><li><a href="#s05" data-toc-link="s05"><span>05</span>迁移</a></li><li><a href="#s06" data-toc-link="s06"><span>06</span>边界</a></li><li><a href="#s07" data-toc-link="s07"><span>07</span>关联</a></li><li><a href="#s08" data-toc-link="s08"><span>08</span>思考</a></li><li><a href="#s09" data-toc-link="s09"><span>09</span>阅读</a></li></ol>
+      <p class="rail-note">约 12 分钟<br>一个概念 · 九个小节</p>
+    </aside>
+    <article class="lesson-article" id="lesson-article">
+      <section class="lesson-section" id="s01" data-section>
+        <header class="section-head"><span class="section-no">01</span><h2>先别急着下结论</h2></header>
+        <div class="prose">
+          <p class="lead">凌晨两点，支付接口错误率飙升。你有一个五分钟能恢复服务的回滚方案，也有一个要四十分钟才能锁定根因的排查计划。现在该选哪个？这不是技术题，是决策题。</p>
+          <p>先停十秒：不查资料，凭直觉你会怎么回答标题里的问题？把答案留在心里。后面的表和图，会给你一次重新检查它的机会。</p>
+        </div>
+        <blockquote class="lesson-quote"><span>今天要练的本领</span><p>好的排查动作，能让两个猜测给出不同的结果。</p></blockquote>
+      </section>
+
+      <section class="lesson-section" id="s02" data-section>
+        <header class="section-head"><span class="section-no">02</span><h2>先看哪里，再比较什么？</h2></header>
+        <div class="prose"><p>一台电脑偶尔崩溃。你怀疑内存松动、驱动冲突、电源老化。现在有人建议“先重装系统”，有人说“先摸一下机箱热不热”。哪一步更能缩小范围？</p></div>
+        <div class="table-wrap"><table class="data-table"><thead><tr><th>读法 / 观察</th><th>实际发生了什么</th><th>先别急着推出</th></tr></thead><tbody><tr><td>先列出候选原因</td><td>内存、驱动、电源、系统盘……</td><td>知道自己在哪些可能之间选择</td></tr><tr><td>为每个原因写下不同预测</td><td>换到备用机仍崩 → 更像系统或设置；不崩 → 更像原机硬件</td><td>同一个动作能切开两类可能</td></tr><tr><td>选成本低、区分度高的动作先做</td><td>不改任何东西，先记录崩溃前的事件与时间</td><td>避免“换了零件但没验证”</td></tr></tbody></table></div>
+        <p class="table-note">排查不是证明自己懂，而是让下一步比上一步少一个可能。</p>
+      </section>
+
+      <section class="lesson-section" id="s03" data-section>
+        <header class="section-head"><span class="section-no">03</span><h2>它到底在说什么？</h2></header>
+        <div class="prose">
+          <p><strong>故障定位</strong>，简单说：故障定位不是凭经验猜最可能的原因，而是设计能区分候选原因的动作，逐步缩小可能范围。</p>
+          <p>一个排查动作的价值，不在于它看起来专业，而在于不同原因会给出不同结果。先列出仍然可能的假设，再选一个成本低、区分度高的测试；否则容易在同一层反复换零件。</p>
+        </div>
+        <div class="formula-card"><span class="formula-label">把它写成一句话</span><p class="formula-expr">好的排查步骤 = 能在两个主要假设之间给出不同结果的测试</p><p class="formula-note">如果两种猜测会预测完全相同的测试结果，这个测试对当前判断帮助有限。</p></div>
+      </section>
+
+      <section class="lesson-section" id="s04" data-section>
+        <header class="section-head"><span class="section-no">04</span><h2>只改一个条件，结果会怎样？</h2></header>
+        <div class="prose"><p class="lab-prompt">电脑偶尔蓝屏。现有三个候选：内存、驱动、系统盘。你做了一个动作：把系统盘原样换到备用机跑两天，没有崩溃。怎么更新判断？</p></div>
+        <div class="lab-static">
+      <div class="table-wrap"><table class="data-table lab-table"><thead><tr><th>候选原因</th><th>换盘到备用机后“不崩”的预测</th><th>观察相符吗</th><th>判断变化</th></tr></thead><tbody><tr><td>系统盘或软件环境</td><td>大概率不再崩</td><td>相符</td><td>嫌疑下降，但不能完全排除偶发</td></tr><tr><td>原机内存或电源</td><td>仍可能在备用机上出现，也可能因环境变化暂时不出现</td><td>不直接矛盾</td><td>嫌疑仍在</td></tr><tr><td>备用机特有的硬件问题</td><td>在备用机上不崩几乎不提供信息</td><td>无关</td><td>不因这次测试改变</td></tr></tbody></table></div>
+      <p class="table-note">换盘测试没有“抓住凶手”，它只是让系统盘/软件这一支的嫌疑下降。若想继续，应选择能更好区分“原机内存”与“电源”的测试。</p>
+    </div>
+      </section>
+
+      <section class="lesson-section" id="s05" data-section>
+        <header class="section-head"><span class="section-no">05</span><h2>离开原场景，还能用在哪？</h2></header>
+        <div class="transfer-grid">
+    <article class="transfer-card">
+      <span class="transfer-no">案例 1</span>
+      <h3>网站首页偶尔白屏：先查 CDN、后端还是前端？</h3>
+      <dl class="transfer-dl">
+        <div><dt>要做的决定</dt><dd>团队应该先回滚哪一层？</dd></div>
+        <div><dt>手里的证据</dt><dd>白屏时接口其实返回 200，但静态资源加载超时；换一个网络环境后复现率明显降低。</dd></div>
+        <div><dt>能迁移的部分</dt><dd>先找能切开“资源层 vs 应用层”的观察，再决定在哪一层投入。</dd></div>
+        <div class="transfer-limit"><dt>不能照搬的部分</dt><dd>线上问题时间紧，不能每次等待完美实验；需要按影响面和可逆性决定先止血还是先定位。</dd></div>
+      </dl>
+    </article>
+    <article class="transfer-card">
+      <span class="transfer-no">案例 2</span>
+      <h3>最近总是犯困：是睡眠不足、饮食还是压力？</h3>
+      <dl class="transfer-dl">
+        <div><dt>要做的决定</dt><dd>先改哪一项，才最可能知道原因？</dd></div>
+        <div><dt>手里的证据</dt><dd>连续一周记录入睡时间、咖啡因和午后状态，发现犯困只出现在睡眠不足 6 小时的第二天。</dd></div>
+        <div><dt>能迁移的部分</dt><dd>用记录把同时变化的因素拆开，而不是凭印象认定“一定是咖啡喝多了”。</dd></div>
+        <div class="transfer-limit"><dt>不能照搬的部分</dt><dd>自我记录本身会改变行为，而且多个因素可能叠加；它适合生成假设，不总是给出定论。</dd></div>
+      </dl>
+    </article>
+  </div>
+      </section>
+
+      <section class="lesson-section" id="s06" data-section>
+        <header class="section-head"><span class="section-no">06</span><h2>哪些说法看似成立，证据却不够？</h2></header>
+        <div class="table-wrap"><table class="data-table boundary-table"><thead><tr><th>一个看似成立的判断</th><th>还缺什么证据</th><th>先补哪一步</th></tr></thead><tbody><tr><td>修好了，所以就是那个零件坏了</td><td>可能只是重新插拔改变了接触，或故障暂时没发作</td><td>复现、交替测试或保留观察期</td></tr><tr><td>经验越丰富，越可以跳过假设清单</td><td>经验能提高假设排序的效率，但不能替代验证</td><td>先猜，但让测试有否决你的机会</td></tr><tr><td>一次测试没复现，就排除该原因</td><td>偶发故障可能只是恰好没出现</td><td>估计它本该多常出现，以及测试覆盖了什么条件</td></tr></tbody></table></div>
+    <div class="counter-card">
+      <span class="counter-label">换个条件想一想</span>
+      <p>你重装了系统，电脑两周没蓝屏。可蓝屏原本一个月才出现一两次；两周平静很可能是时间不够，而不是系统盘一定是元凶。未复现不等于已修复。</p>
+    </div>
+      </section>
+
+      <section class="lesson-section" id="s07" data-section>
+        <header class="section-head"><span class="section-no">07</span><h2>把它放回知识地图</h2></header>
+        <ul class="related-list"><li class="related-item">
+      <div class="related-chain" aria-label="指向本节点"><span class="rel-node">控制变量</span><span class="rel-badge">应用</span><span class="rel-node rel-home">故障定位</span></div>
+      <p>把前者的方法带进后者的具体问题里。</p>
+      <a class="text-link" href="/preview/atlas/#control" data-node-link="control">在地图中查看「控制变量」→</a>
+    </li><li class="related-item">
+      <div class="related-chain" aria-label="指向本节点"><span class="rel-node">信号与噪声</span><span class="rel-badge">对比</span><span class="rel-node rel-home">故障定位</span></div>
+      <p>放在一起比较，更容易看清各自的边界。</p>
+      <a class="text-link" href="/preview/atlas/#signal-noise" data-node-link="signal-noise">在地图中查看「信号与噪声」→</a>
+    </li></ul>
+    <p class="table-note">这些连线表示知识之间的关系或迁移方向，不是必须依次走完的路线，也不表示你已经掌握相邻节点。</p>
+      </section>
+
+      <section class="lesson-section" id="s08" data-section>
+        <header class="section-head"><span class="section-no">08</span><h2>任选一个问题，或者带着自己的例子来</h2></header>
+        <ol class="question-list"><li><span class="question-tag">解释</span><p>给一台“有时连不上 Wi-Fi”的电脑列三个候选原因，并为每个写一句能把它与另外两个区分开的测试。</p></li><li><span class="question-tag">迁移</span><p>有人修好设备后说“就是电源的问题”。请列出至少两种“换了电源后好了，但原因并不是电源”的可能。</p></li><li><span class="question-tag">挑战</span><p>你是更倾向于先做“最快能恢复使用”的动作，还是“最能查明原因”的动作？在什么情况下会选另一个？</p></li></ol>
+        <p class="table-note">问题不要求提交，也没有标准答案。你可以带着自己的例子回到下一课。</p>
+      </section>
+
+      <section class="lesson-section" id="s09" data-section>
+        <header class="section-head"><span class="section-no">09</span><h2>再往前走一步</h2></header>
+        <ol class="source-list"><li>
+    <span class="source-glyph" aria-hidden="true">↗</span>
+    <div><span class="source-text">Donald A. Norman, The Design of Everyday Things (Revised 2013) · 第 5 章 Human Error? No, Bad Design</span>
+    <p>看“把错误归给人”为什么常常会掩盖真正可排查的设计问题。</p></div>
+  </li><li>
+    <span class="source-glyph" aria-hidden="true">↗</span>
+    <div><span class="source-text">James Reason, Human Error (1990) · 第 1–3 章</span>
+    <p>选读关于失误与系统条件如何共同作用的部分，配合故障假设清单阅读。</p></div>
+  </li></ol>
+    <p class="table-note">来源用于核对与继续阅读；课文不跳转也能独立学完。模拟数据中的数值是推演示例，不是文献原数据。</p>
+      </section>
+    </article>
+  </div>
+  </div>
+  <section class="after-feedback" aria-labelledby="after-feedback-title">
+    <div class="after-feedback-head">
+      <div>
+        <p class="eyebrow">本课之后的反馈</p>
+        <h2 id="after-feedback-title">一次学习，留下了一条可回查的证据</h2>
+      </div>
+      <span class="pending-pill">模拟反馈 · 错因 AI 归纳待确认</span>
+    </div>
+    <div class="after-feedback-body">
+      <div class="after-feedback-main">
+        <p class="after-summary">再独立处理一次熟悉情境，能独立组织一次排查，只是在多个故障同时出现时，还需要更好地切分优先级。</p>
+        <p class="after-next"><span>下一步想试试</span>下次排查前，先写下三个候选原因，再各写一句“它会怎样表现”。</p>
+      </div>
+      <dl class="after-meta">
+        <div><dt>知识节点</dt><dd><a class="text-link" href="/preview/atlas/#diagnosis">故障定位</a></dd></div>
+        <div><dt>学习表现</dt><dd>独立应用 · 独立完成</dd></div>
+        <div><dt>掌握等级</dt><dd><span class="level-hold">本次未调整等级 · 仍为 L4</span></dd></div>
+        <div><dt>错因标签</dt><dd><span class="tag-pill">遗漏隐藏变量</span></dd></div>
+        <div><dt>记录时间</dt><dd>2026年12月19日 · 周六 20:58</dd></div>
+        <div><dt>证据编号</dt><dd><code>ev-76588198c4879830</code></dd></div>
+      </dl>
+    </div>
+    <a class="after-archive-link" href="/preview/profile/#history">在学习档案中查看这条记录 →</a>
+  </section>
+  <nav class="lesson-pager" aria-label="课程翻页">
+    <a class="pager-prev" href="/preview/lessons/2026-12-18.html"><span>← 上一课 · 12.18</span><strong>给自己写一段论证：主张、理由、限定，一个都别少</strong></a>
+    <a class="pager-next" href="/preview/lessons/2026-12-20.html"><span>下一课 · 12.20 →</span><strong>每层都对，合起来却错了：分层系统的接口盲区</strong></a>
+  </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="/preview/">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+    <circle cx="16" cy="16" r="13.5" fill="none" stroke="currentColor" stroke-opacity=".28"/>
+    <path d="M16 4.8 19.4 12.6 27.2 16 19.4 19.4 16 27.2 12.6 19.4 4.8 16 12.6 12.6Z" fill="currentColor"/>
+    <circle cx="16" cy="16" r="2.2" fill="var(--paper, #F6F2E9)"/>
+  </svg>
+          <span class="brand-text"><strong>Cognitive Atlas</strong><small>认知图谱</small></span>
+        </a>
+        <p>把学过的东西，放回它们彼此之间。</p>
+      </div>
+      <div class="footer-meta">
+        <nav class="footer-nav" aria-label="页脚导航">
+          <a href="/preview/">每日一课</a><a href="/preview/atlas/">知识地图</a><a href="/preview/profile/">学习档案</a><a href="/preview/archive/">课程档案</a>
+        </nav>
+        <p>原型预览 · 100 天模拟数据，全部课程与反馈均为虚构演示。<br>静态页面，不设置账号、不采集访问数据。</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/preview/assets/app.js" defer></script>
+</body>
+</html>

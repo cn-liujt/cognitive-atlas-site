@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>课程档案 · Cognitive Atlas</title>
+  <meta name="description" content="Cognitive Atlas 课程档案原型：100 节模拟课程，支持关键词检索与学科、模式筛选。">
+  <meta name="theme-color" content="#F4F0E6">
+  <link rel="icon" href="/preview/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/preview/assets/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="page-archive " data-page="archive" data-base="/preview/">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="demo-ribbon" role="note">
+    <span class="demo-dot" aria-hidden="true"></span>
+    <span><strong>原型预览</strong> · 你看到的是 100 天模拟运行：100 节课程、100 条反馈均为虚构演示</span>
+  </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/preview/" aria-label="Cognitive Atlas 首页">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+    <circle cx="16" cy="16" r="13.5" fill="none" stroke="currentColor" stroke-opacity=".28"/>
+    <path d="M16 4.8 19.4 12.6 27.2 16 19.4 19.4 16 27.2 12.6 19.4 4.8 16 12.6 12.6Z" fill="currentColor"/>
+    <circle cx="16" cy="16" r="2.2" fill="var(--paper, #F6F2E9)"/>
+  </svg>
+        <span class="brand-text"><strong>Cognitive Atlas</strong><small>认知图谱</small></span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="/preview/">每日一课</a><a href="/preview/atlas/">知识地图</a><a href="/preview/profile/">学习档案</a><a href="/preview/archive/" class="active" aria-current="page">课程档案</a>
+      </nav>
+      <span class="header-day" aria-label="模拟运行进度">第 100 天</span>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero archive-hero">
+    <p class="eyebrow">课程档案 · Course Archive</p>
+    <h1>100 节课，<br>一条可以被搜索的来路。</h1>
+    <p class="page-lead">从第一天的“控制变量”到第 100 天的“贝叶斯更新”，每一节都完整保存。按关键词、学科或课程模式检索，随时回到任何一个概念第一次出现的地方。</p>
+    <p class="archive-range">2026-09-23 — 2026-12-31 · 共 100 节 · 全部为模拟演示课程</p>
+  </section><section class="archive-explorer" aria-label="课程检索与筛选">
+    <div class="archive-searchbar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.6 4.6"/></svg>
+      <input id="archive-search" type="search" placeholder="搜索课题、知识点或关键词，例如：贝叶斯、抽样、椅子…" aria-label="搜索课程" autocomplete="off">
+      <button type="button" class="search-clear" id="archive-search-clear" hidden aria-label="清除搜索">×</button>
+    </div>
+    <div class="filter-block"><span class="filter-label">学科领域</span><div class="chip-row" id="archive-domain-filters" role="group" aria-label="按学科领域筛选课程"><button type="button" class="filter-chip active" data-archive-domain="all">全部</button><button type="button" class="filter-chip" data-archive-domain="lang"><i style="background:#B05B3B"></i>语言与表达</button><button type="button" class="filter-chip" data-archive-domain="math"><i style="background:#3E6FA3"></i>数学与逻辑</button><button type="button" class="filter-chip" data-archive-domain="science"><i style="background:#2F7A63"></i>自然科学</button><button type="button" class="filter-chip" data-archive-domain="society"><i style="background:#99682D"></i>社会与人</button><button type="button" class="filter-chip" data-archive-domain="tech"><i style="background:#4F5D95"></i>技术与工程</button><button type="button" class="filter-chip" data-archive-domain="art"><i style="background:#A34E79"></i>艺术与创造</button><button type="button" class="filter-chip" data-archive-domain="body"><i style="background:#B7493F"></i>身体与健康</button><button type="button" class="filter-chip" data-archive-domain="life"><i style="background:#687C37"></i>生活与实践</button></div></div>
+    <div class="filter-block"><span class="filter-label">课程模式</span><div class="chip-row" id="archive-mode-filters" role="group" aria-label="按课程模式筛选课程"><button type="button" class="filter-chip active" data-archive-mode="all">全部</button><button type="button" class="filter-chip" data-archive-mode="纵向深入">纵向深入</button><button type="button" class="filter-chip" data-archive-mode="认知巩固">认知巩固</button><button type="button" class="filter-chip" data-archive-mode="横向拓展">横向拓展</button><button type="button" class="filter-chip" data-archive-mode="自由探索">自由探索</button></div></div>
+    <div class="archive-result-bar"><p id="archive-count">共 100 节课程</p><button type="button" class="text-button" id="archive-reset" hidden>清除全部筛选</button></div>
+  </section><div id="archive-groups"><section class="month-group" data-month-group data-month="2026-12">
+    <header class="month-head"><h2>2026 年 12 月</h2><span><b data-month-count>31</b> 节</span></header>
+    <div class="course-grid">
+      <a class="course-card is-today" href="/preview/lessons/2026-12-31.html" data-lesson-card data-date="2026-12-31" data-node="bayes" data-domains="math science" data-mode="自由探索" data-search="体检查出阳性，就真的有病吗？ 一次体检阳性，医生说这种检测准确率有九成。你的第一反应可能是“那我九成有病”，也可能相反：“我平时挺健康，大概是误报吧”。这节课我们不靠猜——把一万人排成一支队伍，看看阳性结果里到底混进了多少假警报。 2026-12-31 第 100 天 贝叶斯更新 新证据不是结论，只是重新分配可能性 数学与逻辑 自然科学 自由探索 忽视基础比率 混淆条件概率 只凭直觉判断 过度外推 把灵敏度从 90% 降到 70%，其他不变，同样 5% 的患病比例下，阳性后患病概率会变成多少？先估再算。 连续两次独立检测都呈阳性，为什么第二次阳性后概率会更高？如果两次用的是同一台可能漂移的仪器，还能这样乘吗？ 在“ai 检测工具判定作文是 ai 写的”这个场景里，先验、灵敏度和误报率分别是什么？哪一个最难知道？">
+          <span class="course-card-top"><span class="course-date">12.31</span><span class="course-day">第 100 天</span><span class="today-badge">今日</span></span>
+          <h3>体检查出阳性，就真的有病吗？</h3>
+          <p class="course-hook">一次体检阳性，医生说这种检测准确率有九成。你的第一反应可能是“那我九成有病”，也可能相反：“我平时挺健康，大概是误报吧”。这节课我们不靠猜——把一万人排成一支队伍，看看阳性结果里到底混进了多少假警报。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>13 分钟</span><b>贝叶斯更新</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-30.html" data-lesson-card data-date="2026-12-30" data-node="feedback-loop" data-domains="tech science" data-mode="自由探索" data-search="给孩子糖让他不哭：谁在奖励谁？ 孩子一哭，大人递糖，哭声停了。当下看，这是一个有效的负反馈。可如果把镜头拉远一点，就会发现被奖励的不只是“停止哭闹”——还有孩子下一次开始哭的时机。 2026-12-30 第 99 天 反馈回路 输出绕一圈回来，又成了下一次的输入 技术与工程 自然科学 自由探索 把相关当因果 单次观察下结论 过度外推 忽略样本与波动 找一件你最近“越纠正越糟”的小事：是反馈方向错了，还是结果回来得太晚？ 一个团队用“代码行数”衡量生产力。请画出它可能带来的两个反馈回路，一个正向、一个负向。 如果空调的传感器有延迟，你会把目标温度设得更低、调小制冷强度，还是换一种控制方式？为什么？">
+          <span class="course-card-top"><span class="course-date">12.30</span><span class="course-day">第 99 天</span></span>
+          <h3>给孩子糖让他不哭：谁在奖励谁？</h3>
+          <p class="course-hook">孩子一哭，大人递糖，哭声停了。当下看，这是一个有效的负反馈。可如果把镜头拉远一点，就会发现被奖励的不只是“停止哭闹”——还有孩子下一次开始哭的时机。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>13 分钟</span><b>反馈回路</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-29.html" data-lesson-card data-date="2026-12-29" data-node="control" data-domains="science math" data-mode="自由探索" data-search="控制得越多越好吗？有时候你只是把问题缩小了 为了比较软垫的手感，你把坐下后的有效高度也锁死了——可软垫的一部分舒服，恰恰来自人陷下去的那两厘米。控制的边界在哪里？这是控制变量最后一层，也最容易被跳过。 2026-12-29 第 98 天 控制变量 让比较变干净的思考方式 自然科学 数学与逻辑 自由探索 缺少对照 单次观察下结论 遗漏隐藏变量 过度外推 给同事写一句交接说明：既讲清今晚可以继续用什么配置，又不把“内存坏了”写成结论。 客户说新会议椅更舒服，但新椅同时换了靠背和坐垫。只有一次打样机会，你会先问什么、做哪种组合？ 如果工作室有九台平台甲、一台平台乙，只能统一采购一种内存，你的判断会变化吗？还缺什么信息？">
+          <span class="course-card-top"><span class="course-date">12.29</span><span class="course-day">第 98 天</span></span>
+          <h3>控制得越多越好吗？有时候你只是把问题缩小了</h3>
+          <p class="course-hook">为了比较软垫的手感，你把坐下后的有效高度也锁死了——可软垫的一部分舒服，恰恰来自人陷下去的那两厘米。控制的边界在哪里？这是控制变量最后一层，也最容易被跳过。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>14 分钟</span><b>控制变量</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-28.html" data-lesson-card data-date="2026-12-28" data-node="sunk-cost" data-domains="society life" data-mode="自由探索" data-search="把“已经花了”和“接下来更值”分开写：一张纸的决策法 你不需要记住所有经济学名词，只要在纸上画一条线：左边写已经回不来的钱和时间，右边写从今天起每条路还要付出什么、能得到什么。下次犹豫时，先看哪一边？ 2026-12-28 第 97 天 沉没成本 已经花掉、无法收回的，不该替未来做决定 社会与人 生活与实践 自由探索 混淆手段与目标 只凭直觉判断 过度外推 单次观察下结论 找一件你“因为都投入这么多了”而还在坚持的事：把已投入划掉，只看未来，你还会继续吗？ 一家店已经装修了一半，发现选址有硬伤。续租装修要再投 8 万，换址要赔 2 万再花 10 万。你会怎么列决策表？还缺什么信息？ 沉没成本谬误是否意味着“随时放弃都更理性”？请给出一个“继续坚持是合理的”的反例。">
+          <span class="course-card-top"><span class="course-date">12.28</span><span class="course-day">第 97 天</span></span>
+          <h3>把“已经花了”和“接下来更值”分开写：一张纸的决策法</h3>
+          <p class="course-hook">你不需要记住所有经济学名词，只要在纸上画一条线：左边写已经回不来的钱和时间，右边写从今天起每条路还要付出什么、能得到什么。下次犹豫时，先看哪一边？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>11 分钟</span><b>沉没成本</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-27.html" data-lesson-card data-date="2026-12-27" data-node="falsifiability" data-domains="science lang" data-mode="自由探索" data-search="给自己设一个反例：怎样让计划不再永远“有道理”？ 你决定每天早起学习，坚持了三天。第四天没起来，你说是太累；第五天没起来，你说是方法不适合早起。有没有可能，在开始之前就给自己一句话，让计划有机会诚实地失败？ 2026-12-27 第 96 天 可证伪性 先说出“看到什么算我错了”，主张才进入检验 自然科学 语言与表达 自由探索 忽略反例 事后合理化 只凭直觉判断 过度外推 把一个你最近听过的“万能解释”改写成至少一个具体、可能失败的预测。 有人说“这套方法有效，只是你还不够努力”。请为它设计一个公平的检验：观察多久、看什么指标、出现什么结果才算无效？ “存在外星生命”是可证伪的吗？“外星人正以任何现有手段都探测不到的方式访问地球”呢？两者差别在哪？">
+          <span class="course-card-top"><span class="course-date">12.27</span><span class="course-day">第 96 天</span></span>
+          <h3>给自己设一个反例：怎样让计划不再永远“有道理”？</h3>
+          <p class="course-hook">你决定每天早起学习，坚持了三天。第四天没起来，你说是太累；第五天没起来，你说是方法不适合早起。有没有可能，在开始之前就给自己一句话，让计划有机会诚实地失败？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>15 分钟</span><b>可证伪性</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-26.html" data-lesson-card data-date="2026-12-26" data-node="constraints" data-domains="art tech" data-mode="自由探索" data-search="别把别人的限制当成自己的答案 你听说某位作家每天只写 500 字、某位设计师只用黑白，于是也照做了。坚持一周后，你只得到挫败感。不是限制无效，而是你还没问：它原来是为哪一个问题服务的？ 2026-12-26 第 95 天 限制与创造 限制不是敌人，它常常替你砍掉无关选项 艺术与创造 技术与工程 自由探索 过度外推 只凭直觉判断 混淆手段与目标 缺少对照 你最近拖延的一件事，可以加上哪一条“不大不小”的限制，让它更容易开始？ 一个团队在头脑风暴前说“先不设预算、不做取舍”。这样做的好处和风险分别是什么？什么时候应该先加约束？ 请为一份你熟悉的文档设计一条限制（例如长度、读者或格式），并说明它可能迫使你做出什么更好的取舍。">
+          <span class="course-card-top"><span class="course-date">12.26</span><span class="course-day">第 95 天</span></span>
+          <h3>别把别人的限制当成自己的答案</h3>
+          <p class="course-hook">你听说某位作家每天只写 500 字、某位设计师只用黑白，于是也照做了。坚持一周后，你只得到挫败感。不是限制无效，而是你还没问：它原来是为哪一个问题服务的？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>14 分钟</span><b>限制与创造</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-25.html" data-lesson-card data-date="2026-12-25" data-node="spacing" data-domains="body life" data-mode="自由探索" data-search="今晚就要考，还需要间隔练习吗？ 明天上午考试，你还有今晚三小时。朋友说间隔练习好，建议你“分几天复习”——可你根本没有几天了。好原则也要看时间尺度：今晚怎么安排，才不矛盾？ 2026-12-25 第 94 天 间隔练习 稍微忘一点再想起来，记忆反而更牢 身体与健康 生活与实践 自由探索 把熟悉当掌握 只凭直觉判断 过度外推 缺少对照 把下周要学的一项内容放进间隔计划：你会在第几天、第几天、第几天各做一次主动回忆？每次用什么方式回想？ 为什么“重读一遍讲义”通常不如“合上讲义写下来”有效？请用提取和熟悉感来解释。 如果一门技能需要长期保持，但你的间隔拉得太长导致每次都像重学，你会缩短间隔还是增加提示？为什么？">
+          <span class="course-card-top"><span class="course-date">12.25</span><span class="course-day">第 94 天</span></span>
+          <h3>今晚就要考，还需要间隔练习吗？</h3>
+          <p class="course-hook">明天上午考试，你还有今晚三小时。朋友说间隔练习好，建议你“分几天复习”——可你根本没有几天了。好原则也要看时间尺度：今晚怎么安排，才不矛盾？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B7493F"><i></i>身体与健康</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>12 分钟</span><b>间隔练习</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-24.html" data-lesson-card data-date="2026-12-24" data-node="regression" data-domains="math science" data-mode="自由探索" data-search="给最差门店派教练：怎样知道改善不是“本来就会发生”？ 一家公司给上季度垫底的二十家门店派了教练，三个月后十六家改善。这个结果很漂亮，但缺了哪一块，你就不能把它归功于教练？ 2026-12-24 第 93 天 回归均值 特别高或特别低之后，下一次往往更靠近中间 数学与逻辑 自然科学 自由探索 单次观察下结论 忽略样本与波动 把相关当因果 过度外推 某次考试全班平均 60 分，你考了 95 分，下次预期约 77.5 分（假设相关系数 0.5）。如果老师说“你退步了”，你会怎样更准确地描述这次变化？ 一家公司只给“上季度业绩最差的门店”派教练，结果多数门店下季度改善。这个结果本身能证明教练有效吗？还需要什么？ 在什么情况下，高绩效者下一次仍然可能保持高位，让回归均值不明显？">
+          <span class="course-card-top"><span class="course-date">12.24</span><span class="course-day">第 93 天</span></span>
+          <h3>给最差门店派教练：怎样知道改善不是“本来就会发生”？</h3>
+          <p class="course-hook">一家公司给上季度垫底的二十家门店派了教练，三个月后十六家改善。这个结果很漂亮，但缺了哪一块，你就不能把它归功于教练？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>14 分钟</span><b>回归均值</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-23.html" data-lesson-card data-date="2026-12-23" data-node="visual-hierarchy" data-domains="art lang" data-mode="自由探索" data-search="给周报做一次“减法”：让老板三十秒抓住重点 一份周报写了三页，过程详细、数据齐全，老板读了半分钟还没看到结论。其实内容不用少，只要把“完成了什么、卡在哪里、需要你做什么”放到第一眼的位置。 2026-12-23 第 92 天 视觉层级 让眼睛先看到重要的，再看到其次的 艺术与创造 语言与表达 自由探索 只凭直觉判断 混淆手段与目标 把熟悉当掌握 缺少对照 找一张你手机里觉得“看着很乱”的截图，用三句话标出：第一眼是什么、应该先是什么、为什么没做到。 如果只能用大小和留白、不能用颜色，你会怎样给一张活动海报排出三个层级？ 一个“删除账号”按钮应该更显眼还是更不显眼？请从“容易找到”和“避免误触”两个目标出发，说明你的取舍。">
+          <span class="course-card-top"><span class="course-date">12.23</span><span class="course-day">第 92 天</span></span>
+          <h3>给周报做一次“减法”：让老板三十秒抓住重点</h3>
+          <p class="course-hook">一份周报写了三页，过程详细、数据齐全，老板读了半分钟还没看到结论。其实内容不用少，只要把“完成了什么、卡在哪里、需要你做什么”放到第一眼的位置。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>13 分钟</span><b>视觉层级</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-22.html" data-lesson-card data-date="2026-12-22" data-node="sampling" data-domains="math society" data-mode="自由探索" data-search="抽样框的盲区：那些永远不可能被抽中的人 一家公司给全体员工发满意度问卷，回收率 92%，看起来漂亮极了。但上个月离职的 30 个人，根本没有收到问卷。这个调查测的到底是谁的满意度？ 2026-12-22 第 91 天 抽样偏差 样本从哪来，比样本有多大更早决定答案 数学与逻辑 社会与人 自由探索 忽略样本与波动 过度外推 单次观察下结论 只凭直觉判断 如果一项校园调查只在午休时发了问卷，哪些人的声音最可能被漏掉？这对结论会有什么方向的影响？ 一家公司说“满意度高达 94%”，但只公布了有效问卷 120 份。你会追问哪三个问题？ 你更相信“10 万人的自愿网络投票”还是“800 人的随机抽样”？请说明在什么条件下你的选择会反过来。">
+          <span class="course-card-top"><span class="course-date">12.22</span><span class="course-day">第 91 天</span></span>
+          <h3>抽样框的盲区：那些永远不可能被抽中的人</h3>
+          <p class="course-hook">一家公司给全体员工发满意度问卷，回收率 92%，看起来漂亮极了。但上个月离职的 30 个人，根本没有收到问卷。这个调查测的到底是谁的满意度？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>11 分钟</span><b>抽样偏差</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-21.html" data-lesson-card data-date="2026-12-21" data-node="framing" data-domains="lang society" data-mode="自由探索" data-search="换一种说法，反而更接近真实：框架效应也能帮我们做对选择 框架不总是坏事。医生把“存活率 90%”和“死亡率 10%”都说出来，团队把“节省 20 万”改写成“多花 80 万”，你对同一件事的判断，可能第一次变得完整。 2026-12-21 第 90 天 框架效应 同一件事，换一种说法就换了你的选择 语言与表达 社会与人 自由探索 只凭直觉判断 混淆手段与目标 缺少对照 单次观察下结论 找一则广告，把它的宣传语改写成事实等价但框架相反的句子。你的购买意愿变了吗？ 同一份体检报告，医生先说“正常范围”还是先说“有项偏高”，会影响你接下来的行动吗？怎样的顺序既诚实又不误导？ “默认自动续费”与“默认不续费”都是一种设计。请写出支持默认续费的一个理由和反对它的一个理由。">
+          <span class="course-card-top"><span class="course-date">12.21</span><span class="course-day">第 90 天</span></span>
+          <h3>换一种说法，反而更接近真实：框架效应也能帮我们做对选择</h3>
+          <p class="course-hook">框架不总是坏事。医生把“存活率 90%”和“死亡率 10%”都说出来，团队把“节省 20 万”改写成“多花 80 万”，你对同一件事的判断，可能第一次变得完整。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>11 分钟</span><b>框架效应</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-20.html" data-lesson-card data-date="2026-12-20" data-node="abstraction" data-domains="tech lang" data-mode="自由探索" data-search="每层都对，合起来却错了：分层系统的接口盲区 前端说数据没问题，后端说接口返回正常，网络说没有丢包，数据库说记录写进去了。每一层都在说真话，可用户还是看到了错页。问题往往不在层内，而在两层握手的那条缝里。 2026-12-20 第 89 天 抽象与分层 有意忽略细节，才能看清当前这一层 技术与工程 语言与表达 自由探索 混淆手段与目标 只凭直觉判断 过度外推 把熟悉当掌握 同一家咖啡店，对顾客、店员和店长，各自最重要的三个要素是什么？请为其中一位画一个“只保留三个框”的抽象。 你在一次讨论中说过“归根结底就是管理问题”。这句话隐藏了哪些细节？换到哪一层才能让它变成可行动的判断？ 如果两个系统每一层都检查过没问题，合在一起却会出错，你会怎样排查跨层的接口约定？">
+          <span class="course-card-top"><span class="course-date">12.20</span><span class="course-day">第 89 天</span></span>
+          <h3>每层都对，合起来却错了：分层系统的接口盲区</h3>
+          <p class="course-hook">前端说数据没问题，后端说接口返回正常，网络说没有丢包，数据库说记录写进去了。每一层都在说真话，可用户还是看到了错页。问题往往不在层内，而在两层握手的那条缝里。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>15 分钟</span><b>抽象与分层</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-19.html" data-lesson-card data-date="2026-12-19" data-node="diagnosis" data-domains="tech" data-mode="自由探索" data-search="排查的优先级：先止血，还是先查明真相？ 凌晨两点，支付接口错误率飙升。你有一个五分钟能恢复服务的回滚方案，也有一个要四十分钟才能锁定根因的排查计划。现在该选哪个？这不是技术题，是决策题。 2026-12-19 第 88 天 故障定位 不是猜最常见的毛病，而是设计能区分猜测的动作 技术与工程 自由探索 遗漏隐藏变量 单次观察下结论 只凭直觉判断 缺少对照 给一台“有时连不上 wi-fi”的电脑列三个候选原因，并为每个写一句能把它与另外两个区分开的测试。 有人修好设备后说“就是电源的问题”。请列出至少两种“换了电源后好了，但原因并不是电源”的可能。 你是更倾向于先做“最快能恢复使用”的动作，还是“最能查明原因”的动作？在什么情况下会选另一个？">
+          <span class="course-card-top"><span class="course-date">12.19</span><span class="course-day">第 88 天</span></span>
+          <h3>排查的优先级：先止血，还是先查明真相？</h3>
+          <p class="course-hook">凌晨两点，支付接口错误率飙升。你有一个五分钟能恢复服务的回滚方案，也有一个要四十分钟才能锁定根因的排查计划。现在该选哪个？这不是技术题，是决策题。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>12 分钟</span><b>故障定位</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-18.html" data-lesson-card data-date="2026-12-18" data-node="argument" data-domains="lang math" data-mode="自由探索" data-search="给自己写一段论证：主张、理由、限定，一个都别少 平时我们很会挑别人论证的漏洞，轮到自己表达时却只剩一句“我觉得就是”。如果把你的主张、最强理由、关键前提和一个限定条件都写出来，会不会反而更有说服力？ 2026-12-18 第 87 天 论证结构 分清主张、理由，还有那句没说出口的前提 语言与表达 数学与逻辑 自由探索 把相关当因果 忽略反例 混淆手段与目标 只凭直觉判断 把“我朋友用了这个方法成绩提高了，所以这个方法一定有效”拆成主张、理由、隐含前提，并各写一句可能的质疑。 网上有人说：“你说这个方法有局限，那你找到一个完全没局限的方法再说。”这个回应要求合理吗？它悄悄改变了什么举证责任？ 为你最近的一个决定写三句话：主张、最硬的理由、别人最可能质疑的隐含前提。">
+          <span class="course-card-top"><span class="course-date">12.18</span><span class="course-day">第 87 天</span></span>
+          <h3>给自己写一段论证：主张、理由、限定，一个都别少</h3>
+          <p class="course-hook">平时我们很会挑别人论证的漏洞，轮到自己表达时却只剩一句“我觉得就是”。如果把你的主张、最强理由、关键前提和一个限定条件都写出来，会不会反而更有说服力？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>12 分钟</span><b>论证结构</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-17.html" data-lesson-card data-date="2026-12-17" data-node="confounding" data-domains="math society" data-mode="自由探索" data-search="随机分组不是万能：为什么两组“平均一样”还不够？ 你让一百个人抛硬币决定是否参加新方案，看起来够公平了。可如果参加组里恰好多了几位睡眠不足的人，结果还能直接归给方案吗？随机化保证了什么，又没保证什么？ 2026-12-17 第 86 天 混杂因素 那个同时推动两件事的第三变量 数学与逻辑 社会与人 自由探索 把相关当因果 遗漏隐藏变量 过度外推 单次观察下结论 你最近看到过哪条“a 越…，b 就越…”的说法？请写出至少一个可能同时推动 a、b 的第三变量。 某健身房说会员平均体脂下降更快。要知道是锻炼有效还是“本来就更自律的人更愿意办卡”，你会怎么分组或设计比较？ 如果研究报告已经“控制了年龄、性别、收入”，你还会追问哪些没有测到的因素？">
+          <span class="course-card-top"><span class="course-date">12.17</span><span class="course-day">第 86 天</span></span>
+          <h3>随机分组不是万能：为什么两组“平均一样”还不够？</h3>
+          <p class="course-hook">你让一百个人抛硬币决定是否参加新方案，看起来够公平了。可如果参加组里恰好多了几位睡眠不足的人，结果还能直接归给方案吗？随机化保证了什么，又没保证什么？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>15 分钟</span><b>混杂因素</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-16.html" data-lesson-card data-date="2026-12-16" data-node="base-rate" data-domains="math society" data-mode="自由探索" data-search="先用人数想，再用概率说：自然频数为什么更好懂？ “阳性后患病概率 15.4%”读起来抽象，“每 585 个阳性者里约有 90 个真患者”却一下子清楚了。同一件事，换一种数法，大脑就愿意合作。 2026-12-16 第 85 天 基础比率 在一堆人里，这样的人本来有多少 数学与逻辑 社会与人 自由探索 忽视基础比率 只凭直觉判断 忽略样本与波动 过度外推 一项罕见病的检测准确率 99%，误报率 1%，人群患病率 0.1%。用 10000 人算一算，阳性者里大约有多少真患者？ 为什么同样一条“某地破案率 90%”的新闻，在犯罪率很高和很低的两个城市，含义完全不同？ 如果你要评价“被 ai 检测工具判定为抄袭”的可信度，你会向学校索要哪两个基础数字？">
+          <span class="course-card-top"><span class="course-date">12.16</span><span class="course-day">第 85 天</span></span>
+          <h3>先用人数想，再用概率说：自然频数为什么更好懂？</h3>
+          <p class="course-hook">“阳性后患病概率 15.4%”读起来抽象，“每 585 个阳性者里约有 90 个真患者”却一下子清楚了。同一件事，换一种数法，大脑就愿意合作。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>12 分钟</span><b>基础比率</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-15.html" data-lesson-card data-date="2026-12-15" data-node="network-effects" data-domains="tech society" data-mode="自由探索" data-search="多平台并用：当用户可以“脚踏两条船”时 平台以为自己锁住了用户，直到发现大家只是“不得不用”，私下早已在两个竞品之间来回切换。网络效应的护城河，什么时候会变成一条很浅的小水沟？ 2026-12-15 第 84 天 网络效应 用的人越多，它对你可能越有用 技术与工程 社会与人 自由探索 过度外推 单次观察下结论 把熟悉当掌握 忽略样本与波动 你常用的一个工具，价值中有多少来自功能本身，有多少来自“别人也在用”？如果朋友全部搬走，你还会留下吗？ 一个二手交易平台想对卖家涨佣金。网络效应会让卖家留下，还是多平台并用会让它失效？请给出两个判断依据。 请设计一个指标，用来区分“网络效应带来的真实价值”与“只是补贴买来的用户数”。">
+          <span class="course-card-top"><span class="course-date">12.15</span><span class="course-day">第 84 天</span></span>
+          <h3>多平台并用：当用户可以“脚踏两条船”时</h3>
+          <p class="course-hook">平台以为自己锁住了用户，直到发现大家只是“不得不用”，私下早已在两个竞品之间来回切换。网络效应的护城河，什么时候会变成一条很浅的小水沟？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>14 分钟</span><b>网络效应</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-14.html" data-lesson-card data-date="2026-12-14" data-node="seating" data-domains="art life" data-mode="自由探索" data-search="为谁买椅子？平均值背后的体型差异 试坐报告写着“新椅平均分更高”，于是公司统一定了这款。三周后，个子较矮和体重较大的同事都开始自带靠垫。一个平均值，究竟掩盖了哪些人的体验？ 2026-12-14 第 83 天 座椅舒适度比较 坐垫、座高和靠背在同时影响你的身体 艺术与创造 生活与实践 自由探索 缺少对照 遗漏隐藏变量 单次观察下结论 把熟悉当掌握 如果你想比较两把椅子的“腰部支撑”，但它们的坐垫软硬不同，你会怎样安排试坐顺序和测量指标？ “第一坐很舒服”和“坐两小时后还舒服”，你更相信哪一个？各自适合用来回答什么问题？ 一项试坐实验让每个人都先坐旧椅、再坐新椅。这个顺序可能带来什么偏差？怎样改进？">
+          <span class="course-card-top"><span class="course-date">12.14</span><span class="course-day">第 83 天</span></span>
+          <h3>为谁买椅子？平均值背后的体型差异</h3>
+          <p class="course-hook">试坐报告写着“新椅平均分更高”，于是公司统一定了这款。三周后，个子较矮和体重较大的同事都开始自带靠垫。一个平均值，究竟掩盖了哪些人的体验？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>15 分钟</span><b>座椅舒适度比较</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-13.html" data-lesson-card data-date="2026-12-13" data-node="signal-noise" data-domains="tech science" data-mode="自由探索" data-search="把噪声摆到桌面上：一条基线能救回多少误判？ 团队每周都在追一个“新发现”：留存涨了、转化跌了、延迟飙了。若每个人先贴出一张带波动范围的基线图，多少故事会安静下来？又有多少真正值得追的信号会被留下？ 2026-12-13 第 82 天 信号与噪声 盯住一个数字之前，先知道它平时会晃多少 技术与工程 自然科学 自由探索 单次观察下结论 忽略样本与波动 只凭直觉判断 过度外推 你每天看到的哪一项数字，其实正常波动比你想的大？请说出两个会影响它的“噪声源”。 某产品改版后首日转化率提高 0.3 个百分点，历史日波动约 ±0.5 个百分点。你会对老板说什么？ 如果两个监测器都由同一个团队校准，它们的读数一致为什么仍可能不能当作独立验证？">
+          <span class="course-card-top"><span class="course-date">12.13</span><span class="course-day">第 82 天</span></span>
+          <h3>把噪声摆到桌面上：一条基线能救回多少误判？</h3>
+          <p class="course-hook">团队每周都在追一个“新发现”：留存涨了、转化跌了、延迟飙了。若每个人先贴出一张带波动范围的基线图，多少故事会安静下来？又有多少真正值得追的信号会被留下？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>11 分钟</span><b>信号与噪声</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-12.html" data-lesson-card data-date="2026-12-12" data-node="load" data-domains="body life" data-mode="自由探索" data-search="带新人第一天就丢大项目：是锻炼还是劝退？ 新同事第一周报到，你想着“给他一个最有挑战的项目，成长最快”。挑战确实能促人成长，但前提是它有梯子。难度超出多少，才会从“够得着”变成“够不着”？ 2026-12-12 第 81 天 渐进负荷 刺激略高于当前水平，再用恢复把它变成能力 身体与健康 生活与实践 自由探索 过度外推 单次观察下结论 把熟悉当掌握 缺少对照 你最近一次“突然加量”是什么？当时的恢复条件（睡眠、休息日、压力）跟得上吗？ 如果这周状态很差，你会怎样调整训练或学习计划：减少强度、减少总量，还是改变内容？分别适合什么情况？ “适度超负荷”听起来很合理，但你怎么知道自己当前的水平在哪里？需要记录哪些信号？">
+          <span class="course-card-top"><span class="course-date">12.12</span><span class="course-day">第 81 天</span></span>
+          <h3>带新人第一天就丢大项目：是锻炼还是劝退？</h3>
+          <p class="course-hook">新同事第一周报到，你想着“给他一个最有挑战的项目，成长最快”。挑战确实能促人成长，但前提是它有梯子。难度超出多少，才会从“够得着”变成“够不着”？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B7493F"><i></i>身体与健康</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>自由探索</span><span>13 分钟</span><b>渐进负荷</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-11.html" data-lesson-card data-date="2026-12-11" data-node="seating" data-domains="art life" data-mode="横向拓展" data-search="软垫的好处，有多少是通过“改变姿态”实现的？ 更软的坐垫直接改善了接触感，也让你陷得更深、脚底更有着落。若只留下“材料软硬”来比，把下沉量锁住，你测到的还是采购想知道的“整椅舒服”吗？ 2026-12-11 第 80 天 座椅舒适度比较 坐垫、座高和靠背在同时影响你的身体 艺术与创造 生活与实践 横向拓展 缺少对照 遗漏隐藏变量 单次观察下结论 把熟悉当掌握 如果你想比较两把椅子的“腰部支撑”，但它们的坐垫软硬不同，你会怎样安排试坐顺序和测量指标？ “第一坐很舒服”和“坐两小时后还舒服”，你更相信哪一个？各自适合用来回答什么问题？ 一项试坐实验让每个人都先坐旧椅、再坐新椅。这个顺序可能带来什么偏差？怎样改进？">
+          <span class="course-card-top"><span class="course-date">12.11</span><span class="course-day">第 80 天</span></span>
+          <h3>软垫的好处，有多少是通过“改变姿态”实现的？</h3>
+          <p class="course-hook">更软的坐垫直接改善了接触感，也让你陷得更深、脚底更有着落。若只留下“材料软硬”来比，把下沉量锁住，你测到的还是采购想知道的“整椅舒服”吗？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>13 分钟</span><b>座椅舒适度比较</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-10.html" data-lesson-card data-date="2026-12-10" data-node="constraints" data-domains="art tech" data-mode="横向拓展" data-search="截止日期的两面：它让你交稿，也可能让你交出最安全的东西 “今晚之前必须交”确实治好了拖延，可你最后交出来的，是三个月前就想到的那个无聊方案。限制什么时候是推进器，什么时候变成了窄轨道？ 2026-12-10 第 79 天 限制与创造 限制不是敌人，它常常替你砍掉无关选项 艺术与创造 技术与工程 横向拓展 过度外推 只凭直觉判断 混淆手段与目标 缺少对照 你最近拖延的一件事，可以加上哪一条“不大不小”的限制，让它更容易开始？ 一个团队在头脑风暴前说“先不设预算、不做取舍”。这样做的好处和风险分别是什么？什么时候应该先加约束？ 请为一份你熟悉的文档设计一条限制（例如长度、读者或格式），并说明它可能迫使你做出什么更好的取舍。">
+          <span class="course-card-top"><span class="course-date">12.10</span><span class="course-day">第 79 天</span></span>
+          <h3>截止日期的两面：它让你交稿，也可能让你交出最安全的东西</h3>
+          <p class="course-hook">“今晚之前必须交”确实治好了拖延，可你最后交出来的，是三个月前就想到的那个无聊方案。限制什么时候是推进器，什么时候变成了窄轨道？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>12 分钟</span><b>限制与创造</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-09.html" data-lesson-card data-date="2026-12-09" data-node="sunk-cost" data-domains="society life" data-mode="横向拓展" data-search="“沉没成本谬误”不是叫你随时放弃 听完沉没成本这节课，你可能想立刻退出所有让自己不舒服的事。但承诺、关系、信誉和正在积累的能力，都是真实的未来成本。什么时候坚持是理性，什么时候只是舍不得？ 2026-12-09 第 78 天 沉没成本 已经花掉、无法收回的，不该替未来做决定 社会与人 生活与实践 横向拓展 混淆手段与目标 只凭直觉判断 过度外推 单次观察下结论 找一件你“因为都投入这么多了”而还在坚持的事：把已投入划掉，只看未来，你还会继续吗？ 一家店已经装修了一半，发现选址有硬伤。续租装修要再投 8 万，换址要赔 2 万再花 10 万。你会怎么列决策表？还缺什么信息？ 沉没成本谬误是否意味着“随时放弃都更理性”？请给出一个“继续坚持是合理的”的反例。">
+          <span class="course-card-top"><span class="course-date">12.09</span><span class="course-day">第 78 天</span></span>
+          <h3>“沉没成本谬误”不是叫你随时放弃</h3>
+          <p class="course-hook">听完沉没成本这节课，你可能想立刻退出所有让自己不舒服的事。但承诺、关系、信誉和正在积累的能力，都是真实的未来成本。什么时候坚持是理性，什么时候只是舍不得？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>14 分钟</span><b>沉没成本</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-08.html" data-lesson-card data-date="2026-12-08" data-node="load" data-domains="body life" data-mode="横向拓展" data-search="只剩两周考试：怎样在不崩的情况下加量？ 平时每天学三小时，离考试只剩两周。你打算直接拉到每天十小时，可第三天就困得读不进去。时间不够时，怎样加负荷才不至于“加多少、崩多少”？ 2026-12-08 第 77 天 渐进负荷 刺激略高于当前水平，再用恢复把它变成能力 身体与健康 生活与实践 横向拓展 过度外推 单次观察下结论 把熟悉当掌握 缺少对照 你最近一次“突然加量”是什么？当时的恢复条件（睡眠、休息日、压力）跟得上吗？ 如果这周状态很差，你会怎样调整训练或学习计划：减少强度、减少总量，还是改变内容？分别适合什么情况？ “适度超负荷”听起来很合理，但你怎么知道自己当前的水平在哪里？需要记录哪些信号？">
+          <span class="course-card-top"><span class="course-date">12.08</span><span class="course-day">第 77 天</span></span>
+          <h3>只剩两周考试：怎样在不崩的情况下加量？</h3>
+          <p class="course-hook">平时每天学三小时，离考试只剩两周。你打算直接拉到每天十小时，可第三天就困得读不进去。时间不够时，怎样加负荷才不至于“加多少、崩多少”？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B7493F"><i></i>身体与健康</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>11 分钟</span><b>渐进负荷</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-07.html" data-lesson-card data-date="2026-12-07" data-node="regression" data-domains="math science" data-mode="横向拓展" data-search="极端之后：回归均值不等于所有人都会变成平均 既然会回归均值，是不是第一名下次大概就考平均分？如果两项测试的相关系数是 0.8，而不是 0，预期又会怎样变化？ 2026-12-07 第 76 天 回归均值 特别高或特别低之后，下一次往往更靠近中间 数学与逻辑 自然科学 横向拓展 单次观察下结论 忽略样本与波动 把相关当因果 过度外推 某次考试全班平均 60 分，你考了 95 分，下次预期约 77.5 分（假设相关系数 0.5）。如果老师说“你退步了”，你会怎样更准确地描述这次变化？ 一家公司只给“上季度业绩最差的门店”派教练，结果多数门店下季度改善。这个结果本身能证明教练有效吗？还需要什么？ 在什么情况下，高绩效者下一次仍然可能保持高位，让回归均值不明显？">
+          <span class="course-card-top"><span class="course-date">12.07</span><span class="course-day">第 76 天</span></span>
+          <h3>极端之后：回归均值不等于所有人都会变成平均</h3>
+          <p class="course-hook">既然会回归均值，是不是第一名下次大概就考平均分？如果两项测试的相关系数是 0.8，而不是 0，预期又会怎样变化？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>12 分钟</span><b>回归均值</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-06.html" data-lesson-card data-date="2026-12-06" data-node="argument" data-domains="lang math" data-mode="横向拓展" data-search="别只盯语气：怎样把一场争论从“你态度不好”拉回论证？ 对方语气很冲，你很想直接宣布“他说的都不成立”。可语气和推理是两件事。拆开它们，你会发现有些地方确实该反驳，有些地方其实值得吸收。 2026-12-06 第 75 天 论证结构 分清主张、理由，还有那句没说出口的前提 语言与表达 数学与逻辑 横向拓展 把相关当因果 忽略反例 混淆手段与目标 只凭直觉判断 把“我朋友用了这个方法成绩提高了，所以这个方法一定有效”拆成主张、理由、隐含前提，并各写一句可能的质疑。 网上有人说：“你说这个方法有局限，那你找到一个完全没局限的方法再说。”这个回应要求合理吗？它悄悄改变了什么举证责任？ 为你最近的一个决定写三句话：主张、最硬的理由、别人最可能质疑的隐含前提。">
+          <span class="course-card-top"><span class="course-date">12.06</span><span class="course-day">第 75 天</span></span>
+          <h3>别只盯语气：怎样把一场争论从“你态度不好”拉回论证？</h3>
+          <p class="course-hook">对方语气很冲，你很想直接宣布“他说的都不成立”。可语气和推理是两件事。拆开它们，你会发现有些地方确实该反驳，有些地方其实值得吸收。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>15 分钟</span><b>论证结构</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-05.html" data-lesson-card data-date="2026-12-05" data-node="confounding" data-domains="math society" data-mode="横向拓展" data-search="“吃早餐的孩子成绩更好”，这份证据能支撑什么？ 老师发现每天吃早餐的学生平均分更高，于是提议学校统一加早餐。出发点很好，但这一条证据最多能说明什么？还缺哪一步，才能判断“早餐本身”有效？ 2026-12-05 第 74 天 混杂因素 那个同时推动两件事的第三变量 数学与逻辑 社会与人 横向拓展 把相关当因果 遗漏隐藏变量 过度外推 单次观察下结论 你最近看到过哪条“a 越…，b 就越…”的说法？请写出至少一个可能同时推动 a、b 的第三变量。 某健身房说会员平均体脂下降更快。要知道是锻炼有效还是“本来就更自律的人更愿意办卡”，你会怎么分组或设计比较？ 如果研究报告已经“控制了年龄、性别、收入”，你还会追问哪些没有测到的因素？">
+          <span class="course-card-top"><span class="course-date">12.05</span><span class="course-day">第 74 天</span></span>
+          <h3>“吃早餐的孩子成绩更好”，这份证据能支撑什么？</h3>
+          <p class="course-hook">老师发现每天吃早餐的学生平均分更高，于是提议学校统一加早餐。出发点很好，但这一条证据最多能说明什么？还缺哪一步，才能判断“早餐本身”有效？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>13 分钟</span><b>混杂因素</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-04.html" data-lesson-card data-date="2026-12-04" data-node="sampling" data-domains="math society" data-mode="横向拓展" data-search="评分 4.8 的餐厅，和评分 4.6 的街边店 一家店有 120 条评价，另一家只有 15 条。两者都写着“高分”，但你对它们的信心应该一样吗？先别急着说“样本小就不准”，我们来算清楚它到底有多不确定。 2026-12-04 第 73 天 抽样偏差 样本从哪来，比样本有多大更早决定答案 数学与逻辑 社会与人 横向拓展 忽略样本与波动 过度外推 单次观察下结论 只凭直觉判断 如果一项校园调查只在午休时发了问卷，哪些人的声音最可能被漏掉？这对结论会有什么方向的影响？ 一家公司说“满意度高达 94%”，但只公布了有效问卷 120 份。你会追问哪三个问题？ 你更相信“10 万人的自愿网络投票”还是“800 人的随机抽样”？请说明在什么条件下你的选择会反过来。">
+          <span class="course-card-top"><span class="course-date">12.04</span><span class="course-day">第 73 天</span></span>
+          <h3>评分 4.8 的餐厅，和评分 4.6 的街边店</h3>
+          <p class="course-hook">一家店有 120 条评价，另一家只有 15 条。两者都写着“高分”，但你对它们的信心应该一样吗？先别急着说“样本小就不准”，我们来算清楚它到底有多不确定。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>14 分钟</span><b>抽样偏差</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-03.html" data-lesson-card data-date="2026-12-03" data-node="signal-noise" data-domains="tech science" data-mode="横向拓展" data-search="为什么“平均值”也会骗你：基线漂移与同期对照 你对比了优化前一周和优化后一周的平均响应时间，发现快了 15 毫秒。可那一周正好赶上机房换路由，所有服务都变快了。只看前后，你怎样知道这 15 毫秒里有多少是自己的功劳？ 2026-12-03 第 72 天 信号与噪声 盯住一个数字之前，先知道它平时会晃多少 技术与工程 自然科学 横向拓展 单次观察下结论 忽略样本与波动 只凭直觉判断 过度外推 你每天看到的哪一项数字，其实正常波动比你想的大？请说出两个会影响它的“噪声源”。 某产品改版后首日转化率提高 0.3 个百分点，历史日波动约 ±0.5 个百分点。你会对老板说什么？ 如果两个监测器都由同一个团队校准，它们的读数一致为什么仍可能不能当作独立验证？">
+          <span class="course-card-top"><span class="course-date">12.03</span><span class="course-day">第 72 天</span></span>
+          <h3>为什么“平均值”也会骗你：基线漂移与同期对照</h3>
+          <p class="course-hook">你对比了优化前一周和优化后一周的平均响应时间，发现快了 15 毫秒。可那一周正好赶上机房换路由，所有服务都变快了。只看前后，你怎样知道这 15 毫秒里有多少是自己的功劳？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>14 分钟</span><b>信号与噪声</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-02.html" data-lesson-card data-date="2026-12-02" data-node="control" data-domains="science math" data-mode="横向拓展" data-search="给十个人试坐两把椅子，怎样才能知道是坐垫的功劳？ 新椅子的坐垫更软，靠背也换了。大家都说新椅子舒服，可采购只想为“软”这一个改动付钱。只做一次整体对比，你能回答的其实只是“整套改版值不值”。 2026-12-02 第 71 天 控制变量 让比较变干净的思考方式 自然科学 数学与逻辑 横向拓展 缺少对照 单次观察下结论 遗漏隐藏变量 过度外推 给同事写一句交接说明：既讲清今晚可以继续用什么配置，又不把“内存坏了”写成结论。 客户说新会议椅更舒服，但新椅同时换了靠背和坐垫。只有一次打样机会，你会先问什么、做哪种组合？ 如果工作室有九台平台甲、一台平台乙，只能统一采购一种内存，你的判断会变化吗？还缺什么信息？">
+          <span class="course-card-top"><span class="course-date">12.02</span><span class="course-day">第 71 天</span></span>
+          <h3>给十个人试坐两把椅子，怎样才能知道是坐垫的功劳？</h3>
+          <p class="course-hook">新椅子的坐垫更软，靠背也换了。大家都说新椅子舒服，可采购只想为“软”这一个改动付钱。只做一次整体对比，你能回答的其实只是“整套改版值不值”。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>12 分钟</span><b>控制变量</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-12-01.html" data-lesson-card data-date="2026-12-01" data-node="feedback-loop" data-domains="tech science" data-mode="横向拓展" data-search="kpi 是怎样把反馈回路带偏的？ 投诉太多，于是考核“24 小时内关闭投诉”。关闭率漂亮地升到 98%，客户却说问题根本没解决。指标本来想纠正系统，结果系统学会了纠正指标。 2026-12-01 第 70 天 反馈回路 输出绕一圈回来，又成了下一次的输入 技术与工程 自然科学 横向拓展 把相关当因果 单次观察下结论 过度外推 忽略样本与波动 找一件你最近“越纠正越糟”的小事：是反馈方向错了，还是结果回来得太晚？ 一个团队用“代码行数”衡量生产力。请画出它可能带来的两个反馈回路，一个正向、一个负向。 如果空调的传感器有延迟，你会把目标温度设得更低、调小制冷强度，还是换一种控制方式？为什么？">
+          <span class="course-card-top"><span class="course-date">12.01</span><span class="course-day">第 70 天</span></span>
+          <h3>KPI 是怎样把反馈回路带偏的？</h3>
+          <p class="course-hook">投诉太多，于是考核“24 小时内关闭投诉”。关闭率漂亮地升到 98%，客户却说问题根本没解决。指标本来想纠正系统，结果系统学会了纠正指标。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>11 分钟</span><b>反馈回路</b><i aria-hidden="true">→</i></span>
+        </a>
+    </div>
+  </section><section class="month-group" data-month-group data-month="2026-11">
+    <header class="month-head"><h2>2026 年 11 月</h2><span><b data-month-count>30</b> 节</span></header>
+    <div class="course-grid">
+      <a class="course-card" href="/preview/lessons/2026-11-30.html" data-lesson-card data-date="2026-11-30" data-node="falsifiability" data-domains="science lang" data-mode="横向拓展" data-search="星座、复盘与“事后诸葛亮”：解释一切等于什么都没说 “你这个月会有点小波折，但也有意外惊喜。”这句话无论发生什么都能对上。把同样的检验放到工作复盘里——那句“用户就是不习惯”，是不是也有点像星座？ 2026-11-30 第 69 天 可证伪性 先说出“看到什么算我错了”，主张才进入检验 自然科学 语言与表达 横向拓展 忽略反例 事后合理化 只凭直觉判断 过度外推 把一个你最近听过的“万能解释”改写成至少一个具体、可能失败的预测。 有人说“这套方法有效，只是你还不够努力”。请为它设计一个公平的检验：观察多久、看什么指标、出现什么结果才算无效？ “存在外星生命”是可证伪的吗？“外星人正以任何现有手段都探测不到的方式访问地球”呢？两者差别在哪？">
+          <span class="course-card-top"><span class="course-date">11.30</span><span class="course-day">第 69 天</span></span>
+          <h3>星座、复盘与“事后诸葛亮”：解释一切等于什么都没说</h3>
+          <p class="course-hook">“你这个月会有点小波折，但也有意外惊喜。”这句话无论发生什么都能对上。把同样的检验放到工作复盘里——那句“用户就是不习惯”，是不是也有点像星座？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>13 分钟</span><b>可证伪性</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-29.html" data-lesson-card data-date="2026-11-29" data-node="framing" data-domains="lang society" data-mode="横向拓展" data-search="默认选项的力量：为什么“不选”也会替你选？ 你办了一张会员卡，首月免费，到期自动续费。你明明随时可以取消，却过了一年才发现一直在扣款。不是你懒，而是“默认”替你走完了那条阻力最小的路。 2026-11-29 第 68 天 框架效应 同一件事，换一种说法就换了你的选择 语言与表达 社会与人 横向拓展 只凭直觉判断 混淆手段与目标 缺少对照 单次观察下结论 找一则广告，把它的宣传语改写成事实等价但框架相反的句子。你的购买意愿变了吗？ 同一份体检报告，医生先说“正常范围”还是先说“有项偏高”，会影响你接下来的行动吗？怎样的顺序既诚实又不误导？ “默认自动续费”与“默认不续费”都是一种设计。请写出支持默认续费的一个理由和反对它的一个理由。">
+          <span class="course-card-top"><span class="course-date">11.29</span><span class="course-day">第 68 天</span></span>
+          <h3>默认选项的力量：为什么“不选”也会替你选？</h3>
+          <p class="course-hook">你办了一张会员卡，首月免费，到期自动续费。你明明随时可以取消，却过了一年才发现一直在扣款。不是你懒，而是“默认”替你走完了那条阻力最小的路。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>14 分钟</span><b>框架效应</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-28.html" data-lesson-card data-date="2026-11-28" data-node="spacing" data-domains="body life" data-mode="横向拓展" data-search="“合上书想一想”为什么比重读更有效？ 复习时，大多数人的第一反应是把书再翻一遍。可真正让记忆变牢的，常常是那次有点卡壳的回想：先自己想，想不出再看。这一下“吃力”，价值在哪里？ 2026-11-28 第 67 天 间隔练习 稍微忘一点再想起来，记忆反而更牢 身体与健康 生活与实践 横向拓展 把熟悉当掌握 只凭直觉判断 过度外推 缺少对照 把下周要学的一项内容放进间隔计划：你会在第几天、第几天、第几天各做一次主动回忆？每次用什么方式回想？ 为什么“重读一遍讲义”通常不如“合上讲义写下来”有效？请用提取和熟悉感来解释。 如果一门技能需要长期保持，但你的间隔拉得太长导致每次都像重学，你会缩短间隔还是增加提示？为什么？">
+          <span class="course-card-top"><span class="course-date">11.28</span><span class="course-day">第 67 天</span></span>
+          <h3>“合上书想一想”为什么比重读更有效？</h3>
+          <p class="course-hook">复习时，大多数人的第一反应是把书再翻一遍。可真正让记忆变牢的，常常是那次有点卡壳的回想：先自己想，想不出再看。这一下“吃力”，价值在哪里？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B7493F"><i></i>身体与健康</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>15 分钟</span><b>间隔练习</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-27.html" data-lesson-card data-date="2026-11-27" data-node="visual-hierarchy" data-domains="art lang" data-mode="横向拓展" data-search="红色按钮的悖论：越危险，越该低调吗？ “恢复出厂设置”和“保存修改”并排放在屏幕底部，字号一样，颜色一样。产品经理说“都要容易找到”，可每次误触的代价并不一样。视觉层级也要懂风险。 2026-11-27 第 66 天 视觉层级 让眼睛先看到重要的，再看到其次的 艺术与创造 语言与表达 横向拓展 只凭直觉判断 混淆手段与目标 把熟悉当掌握 缺少对照 找一张你手机里觉得“看着很乱”的截图，用三句话标出：第一眼是什么、应该先是什么、为什么没做到。 如果只能用大小和留白、不能用颜色，你会怎样给一张活动海报排出三个层级？ 一个“删除账号”按钮应该更显眼还是更不显眼？请从“容易找到”和“避免误触”两个目标出发，说明你的取舍。">
+          <span class="course-card-top"><span class="course-date">11.27</span><span class="course-day">第 66 天</span></span>
+          <h3>红色按钮的悖论：越危险，越该低调吗？</h3>
+          <p class="course-hook">“恢复出厂设置”和“保存修改”并排放在屏幕底部，字号一样，颜色一样。产品经理说“都要容易找到”，可每次误触的代价并不一样。视觉层级也要懂风险。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>11 分钟</span><b>视觉层级</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-26.html" data-lesson-card data-date="2026-11-26" data-node="base-rate" data-domains="math society" data-mode="横向拓展" data-search="同一句“准确率 99%”，为什么换个场景就变了？ “准确率 99%”的检测，用在罕见病筛查和用在常见病复诊里，阳性结果的含义可以差出好几倍。数字没变，变的是排队的人。 2026-11-26 第 65 天 基础比率 在一堆人里，这样的人本来有多少 数学与逻辑 社会与人 横向拓展 忽视基础比率 只凭直觉判断 忽略样本与波动 过度外推 一项罕见病的检测准确率 99%，误报率 1%，人群患病率 0.1%。用 10000 人算一算，阳性者里大约有多少真患者？ 为什么同样一条“某地破案率 90%”的新闻，在犯罪率很高和很低的两个城市，含义完全不同？ 如果你要评价“被 ai 检测工具判定为抄袭”的可信度，你会向学校索要哪两个基础数字？">
+          <span class="course-card-top"><span class="course-date">11.26</span><span class="course-day">第 65 天</span></span>
+          <h3>同一句“准确率 99%”，为什么换个场景就变了？</h3>
+          <p class="course-hook">“准确率 99%”的检测，用在罕见病筛查和用在常见病复诊里，阳性结果的含义可以差出好几倍。数字没变，变的是排队的人。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>15 分钟</span><b>基础比率</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-25.html" data-lesson-card data-date="2026-11-25" data-node="abstraction" data-domains="tech lang" data-mode="横向拓展" data-search="写说明给谁看：同一台洗衣机，两套说法都算“完整”吗？ 给刚搬来的室友写三行操作说明，给维修师傅写三行型号和错误码。对前者，后者是噪音；对后者，前者远远不够。所谓“写清楚”，先从选对读者和层开始。 2026-11-25 第 64 天 抽象与分层 有意忽略细节，才能看清当前这一层 技术与工程 语言与表达 横向拓展 混淆手段与目标 只凭直觉判断 过度外推 把熟悉当掌握 同一家咖啡店，对顾客、店员和店长，各自最重要的三个要素是什么？请为其中一位画一个“只保留三个框”的抽象。 你在一次讨论中说过“归根结底就是管理问题”。这句话隐藏了哪些细节？换到哪一层才能让它变成可行动的判断？ 如果两个系统每一层都检查过没问题，合在一起却会出错，你会怎样排查跨层的接口约定？">
+          <span class="course-card-top"><span class="course-date">11.25</span><span class="course-day">第 64 天</span></span>
+          <h3>写说明给谁看：同一台洗衣机，两套说法都算“完整”吗？</h3>
+          <p class="course-hook">给刚搬来的室友写三行操作说明，给维修师傅写三行型号和错误码。对前者，后者是噪音；对后者，前者远远不够。所谓“写清楚”，先从选对读者和层开始。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>13 分钟</span><b>抽象与分层</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-24.html" data-lesson-card data-date="2026-11-24" data-node="network-effects" data-domains="tech society" data-mode="横向拓展" data-search="免费补贴来的用户，算不算网络效应？ 某平台一年拉新一千万，人人都说它有强大的网络效应。可补贴一停，用户也走得差不多了。拉新数字和“别人也在用”的价值之间，还差哪一步？ 2026-11-24 第 63 天 网络效应 用的人越多，它对你可能越有用 技术与工程 社会与人 横向拓展 过度外推 单次观察下结论 把熟悉当掌握 忽略样本与波动 你常用的一个工具，价值中有多少来自功能本身，有多少来自“别人也在用”？如果朋友全部搬走，你还会留下吗？ 一个二手交易平台想对卖家涨佣金。网络效应会让卖家留下，还是多平台并用会让它失效？请给出两个判断依据。 请设计一个指标，用来区分“网络效应带来的真实价值”与“只是补贴买来的用户数”。">
+          <span class="course-card-top"><span class="course-date">11.24</span><span class="course-day">第 63 天</span></span>
+          <h3>免费补贴来的用户，算不算网络效应？</h3>
+          <p class="course-hook">某平台一年拉新一千万，人人都说它有强大的网络效应。可补贴一停，用户也走得差不多了。拉新数字和“别人也在用”的价值之间，还差哪一步？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>12 分钟</span><b>网络效应</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-23.html" data-lesson-card data-date="2026-11-23" data-node="bayes" data-domains="math science" data-mode="横向拓展" data-search="垃圾邮件过滤器怎样“学会”判断一封陌生邮件？ 一封标题写着“免费领取”的邮件躺在收件箱里。它是不是垃圾邮件？你心里的判断其实像一场拉锯：平时垃圾邮件本来就不少，而“免费”这个词在垃圾邮件里更常见。 2026-11-23 第 62 天 贝叶斯更新 新证据不是结论，只是重新分配可能性 数学与逻辑 自然科学 横向拓展 忽视基础比率 混淆条件概率 只凭直觉判断 过度外推 把灵敏度从 90% 降到 70%，其他不变，同样 5% 的患病比例下，阳性后患病概率会变成多少？先估再算。 连续两次独立检测都呈阳性，为什么第二次阳性后概率会更高？如果两次用的是同一台可能漂移的仪器，还能这样乘吗？ 在“ai 检测工具判定作文是 ai 写的”这个场景里，先验、灵敏度和误报率分别是什么？哪一个最难知道？">
+          <span class="course-card-top"><span class="course-date">11.23</span><span class="course-day">第 62 天</span></span>
+          <h3>垃圾邮件过滤器怎样“学会”判断一封陌生邮件？</h3>
+          <p class="course-hook">一封标题写着“免费领取”的邮件躺在收件箱里。它是不是垃圾邮件？你心里的判断其实像一场拉锯：平时垃圾邮件本来就不少，而“免费”这个词在垃圾邮件里更常见。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>11 分钟</span><b>贝叶斯更新</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-22.html" data-lesson-card data-date="2026-11-22" data-node="diagnosis" data-domains="tech" data-mode="横向拓展" data-search="“未复现”为什么不等于“已修复”？ 你改了一行配置，之后两天故障没再出现。可它原本就是一周才来一次。两天平静能说明多少？如果这时候就通知全员结案，你冒的是什么风险？ 2026-11-22 第 61 天 故障定位 不是猜最常见的毛病，而是设计能区分猜测的动作 技术与工程 横向拓展 遗漏隐藏变量 单次观察下结论 只凭直觉判断 缺少对照 给一台“有时连不上 wi-fi”的电脑列三个候选原因，并为每个写一句能把它与另外两个区分开的测试。 有人修好设备后说“就是电源的问题”。请列出至少两种“换了电源后好了，但原因并不是电源”的可能。 你是更倾向于先做“最快能恢复使用”的动作，还是“最能查明原因”的动作？在什么情况下会选另一个？">
+          <span class="course-card-top"><span class="course-date">11.22</span><span class="course-day">第 61 天</span></span>
+          <h3>“未复现”为什么不等于“已修复”？</h3>
+          <p class="course-hook">你改了一行配置，之后两天故障没再出现。可它原本就是一周才来一次。两天平静能说明多少？如果这时候就通知全员结案，你冒的是什么风险？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span></span></span>
+          <span class="course-card-foot"><span>横向拓展</span><span>15 分钟</span><b>故障定位</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-21.html" data-lesson-card data-date="2026-11-21" data-node="argument" data-domains="lang math" data-mode="纵向深入" data-search="一个反例能推翻什么，不能推翻什么？ “所有天鹅都是白的”被一只黑天鹅推翻；“这家店的招牌菜好吃”却不会因为你吃到一次不好吃就彻底破产。反例的力量，取决于对方的主张到底说得多宽。 2026-11-21 第 60 天 论证结构 分清主张、理由，还有那句没说出口的前提 语言与表达 数学与逻辑 纵向深入 把相关当因果 忽略反例 混淆手段与目标 只凭直觉判断 把“我朋友用了这个方法成绩提高了，所以这个方法一定有效”拆成主张、理由、隐含前提，并各写一句可能的质疑。 网上有人说：“你说这个方法有局限，那你找到一个完全没局限的方法再说。”这个回应要求合理吗？它悄悄改变了什么举证责任？ 为你最近的一个决定写三句话：主张、最硬的理由、别人最可能质疑的隐含前提。">
+          <span class="course-card-top"><span class="course-date">11.21</span><span class="course-day">第 60 天</span></span>
+          <h3>一个反例能推翻什么，不能推翻什么？</h3>
+          <p class="course-hook">“所有天鹅都是白的”被一只黑天鹅推翻；“这家店的招牌菜好吃”却不会因为你吃到一次不好吃就彻底破产。反例的力量，取决于对方的主张到底说得多宽。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>13 分钟</span><b>论证结构</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-20.html" data-lesson-card data-date="2026-11-20" data-node="falsifiability" data-domains="science lang" data-mode="纵向深入" data-search="“只是你没坚持够”：这句话怎样才能算一种可检验的解释？ 一个方法没效果，支持者说“你才练了两周”；练了两个月，他说“你方法不对”；练了一年，他说“你不够相信它”。如果永远有一个退路，什么结果才能让它认输？ 2026-11-20 第 59 天 可证伪性 先说出“看到什么算我错了”，主张才进入检验 自然科学 语言与表达 纵向深入 忽略反例 事后合理化 只凭直觉判断 过度外推 把一个你最近听过的“万能解释”改写成至少一个具体、可能失败的预测。 有人说“这套方法有效，只是你还不够努力”。请为它设计一个公平的检验：观察多久、看什么指标、出现什么结果才算无效？ “存在外星生命”是可证伪的吗？“外星人正以任何现有手段都探测不到的方式访问地球”呢？两者差别在哪？">
+          <span class="course-card-top"><span class="course-date">11.20</span><span class="course-day">第 59 天</span></span>
+          <h3>“只是你没坚持够”：这句话怎样才能算一种可检验的解释？</h3>
+          <p class="course-hook">一个方法没效果，支持者说“你才练了两周”；练了两个月，他说“你方法不对”；练了一年，他说“你不够相信它”。如果永远有一个退路，什么结果才能让它认输？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>11 分钟</span><b>可证伪性</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-19.html" data-lesson-card data-date="2026-11-19" data-node="framing" data-domains="lang society" data-mode="纵向深入" data-search="“95% 无脂肪”的心智魔法：商家在利用框架吗？ 货架上两盒酸奶，一盒写“95% 无脂肪”，另一盒写“含 5% 脂肪”。你伸手拿第一盒时，是真的比较了成分，还是只是更愿意看到“无”这个字？ 2026-11-19 第 58 天 框架效应 同一件事，换一种说法就换了你的选择 语言与表达 社会与人 纵向深入 只凭直觉判断 混淆手段与目标 缺少对照 单次观察下结论 找一则广告，把它的宣传语改写成事实等价但框架相反的句子。你的购买意愿变了吗？ 同一份体检报告，医生先说“正常范围”还是先说“有项偏高”，会影响你接下来的行动吗？怎样的顺序既诚实又不误导？ “默认自动续费”与“默认不续费”都是一种设计。请写出支持默认续费的一个理由和反对它的一个理由。">
+          <span class="course-card-top"><span class="course-date">11.19</span><span class="course-day">第 58 天</span></span>
+          <h3>“95% 无脂肪”的心智魔法：商家在利用框架吗？</h3>
+          <p class="course-hook">货架上两盒酸奶，一盒写“95% 无脂肪”，另一盒写“含 5% 脂肪”。你伸手拿第一盒时，是真的比较了成分，还是只是更愿意看到“无”这个字？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>12 分钟</span><b>框架效应</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-18.html" data-lesson-card data-date="2026-11-18" data-node="seating" data-domains="art life" data-mode="纵向深入" data-search="试坐顺序的陷阱：为什么每个人都该先坐旧椅再坐新椅？ 你请十位同事先坐旧椅子打分，再坐新椅子打分。新椅子平均高了 0.8 分。可如果大家只是坐久了、放松了，或者对新东西更宽容，这 0.8 分还能归给椅子吗？ 2026-11-18 第 57 天 座椅舒适度比较 坐垫、座高和靠背在同时影响你的身体 艺术与创造 生活与实践 纵向深入 缺少对照 遗漏隐藏变量 单次观察下结论 把熟悉当掌握 如果你想比较两把椅子的“腰部支撑”，但它们的坐垫软硬不同，你会怎样安排试坐顺序和测量指标？ “第一坐很舒服”和“坐两小时后还舒服”，你更相信哪一个？各自适合用来回答什么问题？ 一项试坐实验让每个人都先坐旧椅、再坐新椅。这个顺序可能带来什么偏差？怎样改进？">
+          <span class="course-card-top"><span class="course-date">11.18</span><span class="course-day">第 57 天</span></span>
+          <h3>试坐顺序的陷阱：为什么每个人都该先坐旧椅再坐新椅？</h3>
+          <p class="course-hook">你请十位同事先坐旧椅子打分，再坐新椅子打分。新椅子平均高了 0.8 分。可如果大家只是坐久了、放松了，或者对新东西更宽容，这 0.8 分还能归给椅子吗？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>11 分钟</span><b>座椅舒适度比较</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-17.html" data-lesson-card data-date="2026-11-17" data-node="load" data-domains="body life" data-mode="纵向深入" data-search="每周只加 10% 就够吗？适合别人的曲线未必适合你 你看到一份训练计划写着“每周跑量增加不超过 10%”，于是严格照做。可你是刚开始跑步，还是已经训练了三年？是只跑轻松跑，还是每周还有强度课？同一个百分比，落在不同人身上，重量完全不同。 2026-11-17 第 56 天 渐进负荷 刺激略高于当前水平，再用恢复把它变成能力 身体与健康 生活与实践 纵向深入 过度外推 单次观察下结论 把熟悉当掌握 缺少对照 你最近一次“突然加量”是什么？当时的恢复条件（睡眠、休息日、压力）跟得上吗？ 如果这周状态很差，你会怎样调整训练或学习计划：减少强度、减少总量，还是改变内容？分别适合什么情况？ “适度超负荷”听起来很合理，但你怎么知道自己当前的水平在哪里？需要记录哪些信号？">
+          <span class="course-card-top"><span class="course-date">11.17</span><span class="course-day">第 56 天</span></span>
+          <h3>每周只加 10% 就够吗？适合别人的曲线未必适合你</h3>
+          <p class="course-hook">你看到一份训练计划写着“每周跑量增加不超过 10%”，于是严格照做。可你是刚开始跑步，还是已经训练了三年？是只跑轻松跑，还是每周还有强度课？同一个百分比，落在不同人身上，重量完全不同。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B7493F"><i></i>身体与健康</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>14 分钟</span><b>渐进负荷</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-16.html" data-lesson-card data-date="2026-11-16" data-node="abstraction" data-domains="tech lang" data-mode="纵向深入" data-search="抽象不是含糊：怎样把一句空话变成可行动的模型？ “公司要提升效率”——这句话什么都能装进去，等于什么也没说。要把它变成能指导行动的抽象，必须先决定：为了回答哪个问题，我们此刻要忽略什么？ 2026-11-16 第 55 天 抽象与分层 有意忽略细节，才能看清当前这一层 技术与工程 语言与表达 纵向深入 混淆手段与目标 只凭直觉判断 过度外推 把熟悉当掌握 同一家咖啡店，对顾客、店员和店长，各自最重要的三个要素是什么？请为其中一位画一个“只保留三个框”的抽象。 你在一次讨论中说过“归根结底就是管理问题”。这句话隐藏了哪些细节？换到哪一层才能让它变成可行动的判断？ 如果两个系统每一层都检查过没问题，合在一起却会出错，你会怎样排查跨层的接口约定？">
+          <span class="course-card-top"><span class="course-date">11.16</span><span class="course-day">第 55 天</span></span>
+          <h3>抽象不是含糊：怎样把一句空话变成可行动的模型？</h3>
+          <p class="course-hook">“公司要提升效率”——这句话什么都能装进去，等于什么也没说。要把它变成能指导行动的抽象，必须先决定：为了回答哪个问题，我们此刻要忽略什么？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>11 分钟</span><b>抽象与分层</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-15.html" data-lesson-card data-date="2026-11-15" data-node="network-effects" data-domains="tech society" data-mode="纵向深入" data-search="人越多越好吗？网络效应的暗面 一个兴趣小组从 50 人涨到 5000 人，帖子突然多了，可认真回复也跟着消失了。规模带来了连接机会，也带来了噪音。什么时候“更多”反而在赶走核心用户？ 2026-11-15 第 54 天 网络效应 用的人越多，它对你可能越有用 技术与工程 社会与人 纵向深入 过度外推 单次观察下结论 把熟悉当掌握 忽略样本与波动 你常用的一个工具，价值中有多少来自功能本身，有多少来自“别人也在用”？如果朋友全部搬走，你还会留下吗？ 一个二手交易平台想对卖家涨佣金。网络效应会让卖家留下，还是多平台并用会让它失效？请给出两个判断依据。 请设计一个指标，用来区分“网络效应带来的真实价值”与“只是补贴买来的用户数”。">
+          <span class="course-card-top"><span class="course-date">11.15</span><span class="course-day">第 54 天</span></span>
+          <h3>人越多越好吗？网络效应的暗面</h3>
+          <p class="course-hook">一个兴趣小组从 50 人涨到 5000 人，帖子突然多了，可认真回复也跟着消失了。规模带来了连接机会，也带来了噪音。什么时候“更多”反而在赶走核心用户？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>15 分钟</span><b>网络效应</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-14.html" data-lesson-card data-date="2026-11-14" data-node="sampling" data-domains="math society" data-mode="纵向深入" data-search="为什么样本量翻四倍，误差只缩小一半？ 把样本从 100 人加到 400 人，误差大约减半；想再减半，却要加到 1600 人。这个不太符合直觉的规律，藏在一个平方根里。 2026-11-14 第 53 天 抽样偏差 样本从哪来，比样本有多大更早决定答案 数学与逻辑 社会与人 纵向深入 忽略样本与波动 过度外推 单次观察下结论 只凭直觉判断 如果一项校园调查只在午休时发了问卷，哪些人的声音最可能被漏掉？这对结论会有什么方向的影响？ 一家公司说“满意度高达 94%”，但只公布了有效问卷 120 份。你会追问哪三个问题？ 你更相信“10 万人的自愿网络投票”还是“800 人的随机抽样”？请说明在什么条件下你的选择会反过来。">
+          <span class="course-card-top"><span class="course-date">11.14</span><span class="course-day">第 53 天</span></span>
+          <h3>为什么样本量翻四倍，误差只缩小一半？</h3>
+          <p class="course-hook">把样本从 100 人加到 400 人，误差大约减半；想再减半，却要加到 1600 人。这个不太符合直觉的规律，藏在一个平方根里。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>12 分钟</span><b>抽样偏差</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-13.html" data-lesson-card data-date="2026-11-13" data-node="sunk-cost" data-domains="society life" data-mode="纵向深入" data-search="学了三年的专业不喜欢，还要不要继续？ 你发现自己不适合现在的专业，可转方向意味着晚毕业、重新适应。有人说“别浪费前三年”，也有人说“及时止损”。两种说法都像道理，差别在于你在数哪一段时间的账。 2026-11-13 第 52 天 沉没成本 已经花掉、无法收回的，不该替未来做决定 社会与人 生活与实践 纵向深入 混淆手段与目标 只凭直觉判断 过度外推 单次观察下结论 找一件你“因为都投入这么多了”而还在坚持的事：把已投入划掉，只看未来，你还会继续吗？ 一家店已经装修了一半，发现选址有硬伤。续租装修要再投 8 万，换址要赔 2 万再花 10 万。你会怎么列决策表？还缺什么信息？ 沉没成本谬误是否意味着“随时放弃都更理性”？请给出一个“继续坚持是合理的”的反例。">
+          <span class="course-card-top"><span class="course-date">11.13</span><span class="course-day">第 52 天</span></span>
+          <h3>学了三年的专业不喜欢，还要不要继续？</h3>
+          <p class="course-hook">你发现自己不适合现在的专业，可转方向意味着晚毕业、重新适应。有人说“别浪费前三年”，也有人说“及时止损”。两种说法都像道理，差别在于你在数哪一段时间的账。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>12 分钟</span><b>沉没成本</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-12.html" data-lesson-card data-date="2026-11-12" data-node="confounding" data-domains="math society" data-mode="纵向深入" data-search="分组以后，结论为什么会翻脸？ 汇总数据里 a 明显赢，拆成两组后 b 却组组领先。这不是算错账，而是权重被某个第三变量悄悄调了包。看懂这张表，你就摸到了混杂因素最反直觉的一面。 2026-11-12 第 51 天 混杂因素 那个同时推动两件事的第三变量 数学与逻辑 社会与人 纵向深入 把相关当因果 遗漏隐藏变量 过度外推 单次观察下结论 你最近看到过哪条“a 越…，b 就越…”的说法？请写出至少一个可能同时推动 a、b 的第三变量。 某健身房说会员平均体脂下降更快。要知道是锻炼有效还是“本来就更自律的人更愿意办卡”，你会怎么分组或设计比较？ 如果研究报告已经“控制了年龄、性别、收入”，你还会追问哪些没有测到的因素？">
+          <span class="course-card-top"><span class="course-date">11.12</span><span class="course-day">第 51 天</span></span>
+          <h3>分组以后，结论为什么会翻脸？</h3>
+          <p class="course-hook">汇总数据里 A 明显赢，拆成两组后 B 却组组领先。这不是算错账，而是权重被某个第三变量悄悄调了包。看懂这张表，你就摸到了混杂因素最反直觉的一面。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>11 分钟</span><b>混杂因素</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-11.html" data-lesson-card data-date="2026-11-11" data-node="feedback-loop" data-domains="tech science" data-mode="纵向深入" data-search="为什么“越加班，活越干不完”？ 项目延期，大家决定每晚多干两小时。第一周交付确实快了，第三周错误率却上去了，返工吃掉了省下的时间。如果把时间轴拉长，会看到一个带着延迟的回路。 2026-11-11 第 50 天 反馈回路 输出绕一圈回来，又成了下一次的输入 技术与工程 自然科学 纵向深入 把相关当因果 单次观察下结论 过度外推 忽略样本与波动 找一件你最近“越纠正越糟”的小事：是反馈方向错了，还是结果回来得太晚？ 一个团队用“代码行数”衡量生产力。请画出它可能带来的两个反馈回路，一个正向、一个负向。 如果空调的传感器有延迟，你会把目标温度设得更低、调小制冷强度，还是换一种控制方式？为什么？">
+          <span class="course-card-top"><span class="course-date">11.11</span><span class="course-day">第 50 天</span></span>
+          <h3>为什么“越加班，活越干不完”？</h3>
+          <p class="course-hook">项目延期，大家决定每晚多干两小时。第一周交付确实快了，第三周错误率却上去了，返工吃掉了省下的时间。如果把时间轴拉长，会看到一个带着延迟的回路。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>14 分钟</span><b>反馈回路</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-10.html" data-lesson-card data-date="2026-11-10" data-node="diagnosis" data-domains="tech" data-mode="纵向深入" data-search="网站偶发白屏：怎样用一步切开前端和后端？ 用户说页面白屏，开发说接口正常，运维说网络没丢包。人人都在说真话，问题还是没解决。有没有一个动作，能让其中两方的猜测给出不同结果？ 2026-11-10 第 49 天 故障定位 不是猜最常见的毛病，而是设计能区分猜测的动作 技术与工程 纵向深入 遗漏隐藏变量 单次观察下结论 只凭直觉判断 缺少对照 给一台“有时连不上 wi-fi”的电脑列三个候选原因，并为每个写一句能把它与另外两个区分开的测试。 有人修好设备后说“就是电源的问题”。请列出至少两种“换了电源后好了，但原因并不是电源”的可能。 你是更倾向于先做“最快能恢复使用”的动作，还是“最能查明原因”的动作？在什么情况下会选另一个？">
+          <span class="course-card-top"><span class="course-date">11.10</span><span class="course-day">第 49 天</span></span>
+          <h3>网站偶发白屏：怎样用一步切开前端和后端？</h3>
+          <p class="course-hook">用户说页面白屏，开发说接口正常，运维说网络没丢包。人人都在说真话，问题还是没解决。有没有一个动作，能让其中两方的猜测给出不同结果？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>13 分钟</span><b>故障定位</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-09.html" data-lesson-card data-date="2026-11-09" data-node="constraints" data-domains="art tech" data-mode="纵向深入" data-search="“只写 300 字”为什么比“随便写点”更难，也更有用？ 老板说“写个介绍，多长都行”。你写了三页，他还是不知道重点在哪。如果改成只给 300 字，你立刻被迫回答一个更关键的问题：读者只需要带走哪一句？ 2026-11-09 第 48 天 限制与创造 限制不是敌人，它常常替你砍掉无关选项 艺术与创造 技术与工程 纵向深入 过度外推 只凭直觉判断 混淆手段与目标 缺少对照 你最近拖延的一件事，可以加上哪一条“不大不小”的限制，让它更容易开始？ 一个团队在头脑风暴前说“先不设预算、不做取舍”。这样做的好处和风险分别是什么？什么时候应该先加约束？ 请为一份你熟悉的文档设计一条限制（例如长度、读者或格式），并说明它可能迫使你做出什么更好的取舍。">
+          <span class="course-card-top"><span class="course-date">11.09</span><span class="course-day">第 48 天</span></span>
+          <h3>“只写 300 字”为什么比“随便写点”更难，也更有用？</h3>
+          <p class="course-hook">老板说“写个介绍，多长都行”。你写了三页，他还是不知道重点在哪。如果改成只给 300 字，你立刻被迫回答一个更关键的问题：读者只需要带走哪一句？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>15 分钟</span><b>限制与创造</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-08.html" data-lesson-card data-date="2026-11-08" data-node="regression" data-domains="math science" data-mode="纵向深入" data-search="体育比赛里的“封面魔咒”，有多少只是统计？ 上了杂志封面的运动员，下个赛季数据往往下滑。人们说是压力或骄傲惹的祸。可“能上封面”本身就是一个极端筛选——下一次，他们还该被期待保持同样夸张吗？ 2026-11-08 第 47 天 回归均值 特别高或特别低之后，下一次往往更靠近中间 数学与逻辑 自然科学 纵向深入 单次观察下结论 忽略样本与波动 把相关当因果 过度外推 某次考试全班平均 60 分，你考了 95 分，下次预期约 77.5 分（假设相关系数 0.5）。如果老师说“你退步了”，你会怎样更准确地描述这次变化？ 一家公司只给“上季度业绩最差的门店”派教练，结果多数门店下季度改善。这个结果本身能证明教练有效吗？还需要什么？ 在什么情况下，高绩效者下一次仍然可能保持高位，让回归均值不明显？">
+          <span class="course-card-top"><span class="course-date">11.08</span><span class="course-day">第 47 天</span></span>
+          <h3>体育比赛里的“封面魔咒”，有多少只是统计？</h3>
+          <p class="course-hook">上了杂志封面的运动员，下个赛季数据往往下滑。人们说是压力或骄傲惹的祸。可“能上封面”本身就是一个极端筛选——下一次，他们还该被期待保持同样夸张吗？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>15 分钟</span><b>回归均值</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-07.html" data-lesson-card data-date="2026-11-07" data-node="control" data-domains="science math" data-mode="纵向深入" data-search="温度、顺序和心情：谁在偷偷跟着你的变量一起变？ 实验里最容易被忽略的，不是没控制的变量，而是你根本没写进表格的那个。同一批任务放在下午和深夜跑两次，结果截然不同——先别改参数，先看看还有什么也改了。 2026-11-07 第 46 天 控制变量 让比较变干净的思考方式 自然科学 数学与逻辑 纵向深入 缺少对照 单次观察下结论 遗漏隐藏变量 过度外推 给同事写一句交接说明：既讲清今晚可以继续用什么配置，又不把“内存坏了”写成结论。 客户说新会议椅更舒服，但新椅同时换了靠背和坐垫。只有一次打样机会，你会先问什么、做哪种组合？ 如果工作室有九台平台甲、一台平台乙，只能统一采购一种内存，你的判断会变化吗？还缺什么信息？">
+          <span class="course-card-top"><span class="course-date">11.07</span><span class="course-day">第 46 天</span></span>
+          <h3>温度、顺序和心情：谁在偷偷跟着你的变量一起变？</h3>
+          <p class="course-hook">实验里最容易被忽略的，不是没控制的变量，而是你根本没写进表格的那个。同一批任务放在下午和深夜跑两次，结果截然不同——先别改参数，先看看还有什么也改了。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>15 分钟</span><b>控制变量</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-06.html" data-lesson-card data-date="2026-11-06" data-node="visual-hierarchy" data-domains="art lang" data-mode="纵向深入" data-search="留白不是浪费：为什么分开一点，反而更像一组？ 两个按钮靠得近，我们会觉得它们是一组；隔开一大片空白，就自然觉得该分开看。你还没写一个字，位置和距离已经替读者分好类了。 2026-11-06 第 45 天 视觉层级 让眼睛先看到重要的，再看到其次的 艺术与创造 语言与表达 纵向深入 只凭直觉判断 混淆手段与目标 把熟悉当掌握 缺少对照 找一张你手机里觉得“看着很乱”的截图，用三句话标出：第一眼是什么、应该先是什么、为什么没做到。 如果只能用大小和留白、不能用颜色，你会怎样给一张活动海报排出三个层级？ 一个“删除账号”按钮应该更显眼还是更不显眼？请从“容易找到”和“避免误触”两个目标出发，说明你的取舍。">
+          <span class="course-card-top"><span class="course-date">11.06</span><span class="course-day">第 45 天</span></span>
+          <h3>留白不是浪费：为什么分开一点，反而更像一组？</h3>
+          <p class="course-hook">两个按钮靠得近，我们会觉得它们是一组；隔开一大片空白，就自然觉得该分开看。你还没写一个字，位置和距离已经替读者分好类了。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>14 分钟</span><b>视觉层级</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-05.html" data-lesson-card data-date="2026-11-05" data-node="spacing" data-domains="body life" data-mode="纵向深入" data-search="间隔多久才合适？太短没感觉，太长像重学 今天刚学完就立刻复习，感觉“都会”，没挑战；隔一个月再看，又像从没学过。复习间隔不是越长越好，它有一个让人“稍微费点劲”的区间。 2026-11-05 第 44 天 间隔练习 稍微忘一点再想起来，记忆反而更牢 身体与健康 生活与实践 纵向深入 把熟悉当掌握 只凭直觉判断 过度外推 缺少对照 把下周要学的一项内容放进间隔计划：你会在第几天、第几天、第几天各做一次主动回忆？每次用什么方式回想？ 为什么“重读一遍讲义”通常不如“合上讲义写下来”有效？请用提取和熟悉感来解释。 如果一门技能需要长期保持，但你的间隔拉得太长导致每次都像重学，你会缩短间隔还是增加提示？为什么？">
+          <span class="course-card-top"><span class="course-date">11.05</span><span class="course-day">第 44 天</span></span>
+          <h3>间隔多久才合适？太短没感觉，太长像重学</h3>
+          <p class="course-hook">今天刚学完就立刻复习，感觉“都会”，没挑战；隔一个月再看，又像从没学过。复习间隔不是越长越好，它有一个让人“稍微费点劲”的区间。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B7493F"><i></i>身体与健康</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>13 分钟</span><b>间隔练习</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-04.html" data-lesson-card data-date="2026-11-04" data-node="base-rate" data-domains="math society" data-mode="纵向深入" data-search="基础比率不是命运：什么新证据能改变它？ “这类项目九成会失败”，这句话对一个具体的团队意味着什么？是该立刻放弃，还是先看看手里有什么真正能改变起点的证据？ 2026-11-04 第 43 天 基础比率 在一堆人里，这样的人本来有多少 数学与逻辑 社会与人 纵向深入 忽视基础比率 只凭直觉判断 忽略样本与波动 过度外推 一项罕见病的检测准确率 99%，误报率 1%，人群患病率 0.1%。用 10000 人算一算，阳性者里大约有多少真患者？ 为什么同样一条“某地破案率 90%”的新闻，在犯罪率很高和很低的两个城市，含义完全不同？ 如果你要评价“被 ai 检测工具判定为抄袭”的可信度，你会向学校索要哪两个基础数字？">
+          <span class="course-card-top"><span class="course-date">11.04</span><span class="course-day">第 43 天</span></span>
+          <h3>基础比率不是命运：什么新证据能改变它？</h3>
+          <p class="course-hook">“这类项目九成会失败”，这句话对一个具体的团队意味着什么？是该立刻放弃，还是先看看手里有什么真正能改变起点的证据？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>13 分钟</span><b>基础比率</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-03.html" data-lesson-card data-date="2026-11-03" data-node="signal-noise" data-domains="tech science" data-mode="纵向深入" data-search="两个传感器都报警，就一定是真的泄漏吗？ 中控室连续收到两条报警，值班员准备启动应急预案。但这两条报警来自同一品牌、同一批校准的传感器。多一个来源，不一定多一份独立证据。 2026-11-03 第 42 天 信号与噪声 盯住一个数字之前，先知道它平时会晃多少 技术与工程 自然科学 纵向深入 单次观察下结论 忽略样本与波动 只凭直觉判断 过度外推 你每天看到的哪一项数字，其实正常波动比你想的大？请说出两个会影响它的“噪声源”。 某产品改版后首日转化率提高 0.3 个百分点，历史日波动约 ±0.5 个百分点。你会对老板说什么？ 如果两个监测器都由同一个团队校准，它们的读数一致为什么仍可能不能当作独立验证？">
+          <span class="course-card-top"><span class="course-date">11.03</span><span class="course-day">第 42 天</span></span>
+          <h3>两个传感器都报警，就一定是真的泄漏吗？</h3>
+          <p class="course-hook">中控室连续收到两条报警，值班员准备启动应急预案。但这两条报警来自同一品牌、同一批校准的传感器。多一个来源，不一定多一份独立证据。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>12 分钟</span><b>信号与噪声</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-02.html" data-lesson-card data-date="2026-11-02" data-node="bayes" data-domains="math science" data-mode="纵向深入" data-search="灵敏度、误报率、基础比率：三个数字，缺一不可 有人只告诉你灵敏度 90%，有人说误报率也很低，还有人补了一句“这个人群里本来没几个患者”。谁在改变答案？还是三者都在？ 2026-11-02 第 41 天 贝叶斯更新 新证据不是结论，只是重新分配可能性 数学与逻辑 自然科学 纵向深入 忽视基础比率 混淆条件概率 只凭直觉判断 过度外推 把灵敏度从 90% 降到 70%，其他不变，同样 5% 的患病比例下，阳性后患病概率会变成多少？先估再算。 连续两次独立检测都呈阳性，为什么第二次阳性后概率会更高？如果两次用的是同一台可能漂移的仪器，还能这样乘吗？ 在“ai 检测工具判定作文是 ai 写的”这个场景里，先验、灵敏度和误报率分别是什么？哪一个最难知道？">
+          <span class="course-card-top"><span class="course-date">11.02</span><span class="course-day">第 41 天</span></span>
+          <h3>灵敏度、误报率、基础比率：三个数字，缺一不可</h3>
+          <p class="course-hook">有人只告诉你灵敏度 90%，有人说误报率也很低，还有人补了一句“这个人群里本来没几个患者”。谁在改变答案？还是三者都在？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>14 分钟</span><b>贝叶斯更新</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-11-01.html" data-lesson-card data-date="2026-11-01" data-node="load" data-domains="body life" data-mode="认知巩固" data-search="酸痛不等于练到位：身体到底在哪里变强？ 运动后第二天下楼腿发软，你心想“这下有效果了”。可酸痛最明显的那一天，真的就是能力增长最多的时候吗？还是说，变化发生在你看不见的恢复期？ 2026-11-01 第 40 天 渐进负荷 刺激略高于当前水平，再用恢复把它变成能力 身体与健康 生活与实践 认知巩固 过度外推 单次观察下结论 把熟悉当掌握 缺少对照 你最近一次“突然加量”是什么？当时的恢复条件（睡眠、休息日、压力）跟得上吗？ 如果这周状态很差，你会怎样调整训练或学习计划：减少强度、减少总量，还是改变内容？分别适合什么情况？ “适度超负荷”听起来很合理，但你怎么知道自己当前的水平在哪里？需要记录哪些信号？">
+          <span class="course-card-top"><span class="course-date">11.01</span><span class="course-day">第 40 天</span></span>
+          <h3>酸痛不等于练到位：身体到底在哪里变强？</h3>
+          <p class="course-hook">运动后第二天下楼腿发软，你心想“这下有效果了”。可酸痛最明显的那一天，真的就是能力增长最多的时候吗？还是说，变化发生在你看不见的恢复期？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B7493F"><i></i>身体与健康</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>12 分钟</span><b>渐进负荷</b><i aria-hidden="true">→</i></span>
+        </a>
+    </div>
+  </section><section class="month-group" data-month-group data-month="2026-10">
+    <header class="month-head"><h2>2026 年 10 月</h2><span><b data-month-count>31</b> 节</span></header>
+    <div class="course-grid">
+      <a class="course-card" href="/preview/lessons/2026-10-31.html" data-lesson-card data-date="2026-10-31" data-node="regression" data-domains="math science" data-mode="认知巩固" data-search="年度最佳员工，为什么第二年容易“退步”？ 去年评上最佳的人，今年看起来没那么亮眼了；反倒是去年垫底的人进步明显。公司想据此改变奖励方式。先别急，这可能只是数字在“回家”。 2026-10-31 第 39 天 回归均值 特别高或特别低之后，下一次往往更靠近中间 数学与逻辑 自然科学 认知巩固 单次观察下结论 忽略样本与波动 把相关当因果 过度外推 某次考试全班平均 60 分，你考了 95 分，下次预期约 77.5 分（假设相关系数 0.5）。如果老师说“你退步了”，你会怎样更准确地描述这次变化？ 一家公司只给“上季度业绩最差的门店”派教练，结果多数门店下季度改善。这个结果本身能证明教练有效吗？还需要什么？ 在什么情况下，高绩效者下一次仍然可能保持高位，让回归均值不明显？">
+          <span class="course-card-top"><span class="course-date">10.31</span><span class="course-day">第 39 天</span></span>
+          <h3>年度最佳员工，为什么第二年容易“退步”？</h3>
+          <p class="course-hook">去年评上最佳的人，今年看起来没那么亮眼了；反倒是去年垫底的人进步明显。公司想据此改变奖励方式。先别急，这可能只是数字在“回家”。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>13 分钟</span><b>回归均值</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-30.html" data-lesson-card data-date="2026-10-30" data-node="confounding" data-domains="math society" data-mode="认知巩固" data-search="治愈率第一的医院，为什么你可能不敢去？ 两家医院公布的数据：a 院治愈率 90%，b 院 80%。可仔细一看，a 院收的大多是轻症。若把危重病人都转去 a 院，90% 这个数字还站得住吗？ 2026-10-30 第 38 天 混杂因素 那个同时推动两件事的第三变量 数学与逻辑 社会与人 认知巩固 把相关当因果 遗漏隐藏变量 过度外推 单次观察下结论 你最近看到过哪条“a 越…，b 就越…”的说法？请写出至少一个可能同时推动 a、b 的第三变量。 某健身房说会员平均体脂下降更快。要知道是锻炼有效还是“本来就更自律的人更愿意办卡”，你会怎么分组或设计比较？ 如果研究报告已经“控制了年龄、性别、收入”，你还会追问哪些没有测到的因素？">
+          <span class="course-card-top"><span class="course-date">10.30</span><span class="course-day">第 38 天</span></span>
+          <h3>治愈率第一的医院，为什么你可能不敢去？</h3>
+          <p class="course-hook">两家医院公布的数据：A 院治愈率 90%，B 院 80%。可仔细一看，A 院收的大多是轻症。若把危重病人都转去 A 院，90% 这个数字还站得住吗？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>14 分钟</span><b>混杂因素</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-29.html" data-lesson-card data-date="2026-10-29" data-node="signal-noise" data-domains="tech science" data-mode="认知巩固" data-search="体重涨了半公斤，不代表你胖了半公斤 昨晚多喝了点汤，今早体重多了 0.6 公斤，你决定今天只吃一顿。先停一下：一天之内的体重里，有多少是脂肪，又有多少只是水分和时间的回声？ 2026-10-29 第 37 天 信号与噪声 盯住一个数字之前，先知道它平时会晃多少 技术与工程 自然科学 认知巩固 单次观察下结论 忽略样本与波动 只凭直觉判断 过度外推 你每天看到的哪一项数字，其实正常波动比你想的大？请说出两个会影响它的“噪声源”。 某产品改版后首日转化率提高 0.3 个百分点，历史日波动约 ±0.5 个百分点。你会对老板说什么？ 如果两个监测器都由同一个团队校准，它们的读数一致为什么仍可能不能当作独立验证？">
+          <span class="course-card-top"><span class="course-date">10.29</span><span class="course-day">第 37 天</span></span>
+          <h3>体重涨了半公斤，不代表你胖了半公斤</h3>
+          <p class="course-hook">昨晚多喝了点汤，今早体重多了 0.6 公斤，你决定今天只吃一顿。先停一下：一天之内的体重里，有多少是脂肪，又有多少只是水分和时间的回声？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>15 分钟</span><b>信号与噪声</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-28.html" data-lesson-card data-date="2026-10-28" data-node="feedback-loop" data-domains="tech science" data-mode="认知巩固" data-search="麦克风一靠近音箱就啸叫：正反馈怎样把小事放大？ 一声轻微的杂音，进麦克风、被放大、从音箱出来，再钻回麦克风。每一圈都大一点，半秒钟后变成刺耳啸叫。让系统失控的，不一定是多大的扰动，有时只是回路把同一个扰动数乘了几遍。 2026-10-28 第 36 天 反馈回路 输出绕一圈回来，又成了下一次的输入 技术与工程 自然科学 认知巩固 把相关当因果 单次观察下结论 过度外推 忽略样本与波动 找一件你最近“越纠正越糟”的小事：是反馈方向错了，还是结果回来得太晚？ 一个团队用“代码行数”衡量生产力。请画出它可能带来的两个反馈回路，一个正向、一个负向。 如果空调的传感器有延迟，你会把目标温度设得更低、调小制冷强度，还是换一种控制方式？为什么？">
+          <span class="course-card-top"><span class="course-date">10.28</span><span class="course-day">第 36 天</span></span>
+          <h3>麦克风一靠近音箱就啸叫：正反馈怎样把小事放大？</h3>
+          <p class="course-hook">一声轻微的杂音，进麦克风、被放大、从音箱出来，再钻回麦克风。每一圈都大一点，半秒钟后变成刺耳啸叫。让系统失控的，不一定是多大的扰动，有时只是回路把同一个扰动数乘了几遍。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>12 分钟</span><b>反馈回路</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-27.html" data-lesson-card data-date="2026-10-27" data-node="base-rate" data-domains="math society" data-mode="认知巩固" data-search="被安检拦下的人，大多其实没问题？ 机场的随机抽检很灵敏，可被请去旁边复查的旅客里，大多数人最终无事。这种“低命中率”说明安检没用吗？先别下结论，把人群摊开数一数。 2026-10-27 第 35 天 基础比率 在一堆人里，这样的人本来有多少 数学与逻辑 社会与人 认知巩固 忽视基础比率 只凭直觉判断 忽略样本与波动 过度外推 一项罕见病的检测准确率 99%，误报率 1%，人群患病率 0.1%。用 10000 人算一算，阳性者里大约有多少真患者？ 为什么同样一条“某地破案率 90%”的新闻，在犯罪率很高和很低的两个城市，含义完全不同？ 如果你要评价“被 ai 检测工具判定为抄袭”的可信度，你会向学校索要哪两个基础数字？">
+          <span class="course-card-top"><span class="course-date">10.27</span><span class="course-day">第 35 天</span></span>
+          <h3>被安检拦下的人，大多其实没问题？</h3>
+          <p class="course-hook">机场的随机抽检很灵敏，可被请去旁边复查的旅客里，大多数人最终无事。这种“低命中率”说明安检没用吗？先别下结论，把人群摊开数一数。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>11 分钟</span><b>基础比率</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-26.html" data-lesson-card data-date="2026-10-26" data-node="diagnosis" data-domains="tech" data-mode="认知巩固" data-search="换了零件就好了，真的找到原因了吗？ 你把内存条重新插紧，顺便清了灰，电脑一个月没再崩。朋友问你“到底哪里坏了”，你说是内存松动。可这中间其实改了三件事——哪一件才算数？ 2026-10-26 第 34 天 故障定位 不是猜最常见的毛病，而是设计能区分猜测的动作 技术与工程 认知巩固 遗漏隐藏变量 单次观察下结论 只凭直觉判断 缺少对照 给一台“有时连不上 wi-fi”的电脑列三个候选原因，并为每个写一句能把它与另外两个区分开的测试。 有人修好设备后说“就是电源的问题”。请列出至少两种“换了电源后好了，但原因并不是电源”的可能。 你是更倾向于先做“最快能恢复使用”的动作，还是“最能查明原因”的动作？在什么情况下会选另一个？">
+          <span class="course-card-top"><span class="course-date">10.26</span><span class="course-day">第 34 天</span></span>
+          <h3>换了零件就好了，真的找到原因了吗？</h3>
+          <p class="course-hook">你把内存条重新插紧，顺便清了灰，电脑一个月没再崩。朋友问你“到底哪里坏了”，你说是内存松动。可这中间其实改了三件事——哪一件才算数？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>11 分钟</span><b>故障定位</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-25.html" data-lesson-card data-date="2026-10-25" data-node="argument" data-domains="lang math" data-mode="认知巩固" data-search="“大家都这么做”为什么说服不了你，却常常说服你？ 排队最长的店、报名最多的课、转发最广的文章——我们一边知道“从众不一定对”，一边又忍不住把“人多”当成质量信号。多数人的选择，到底在什么时候算证据？ 2026-10-25 第 33 天 论证结构 分清主张、理由，还有那句没说出口的前提 语言与表达 数学与逻辑 认知巩固 把相关当因果 忽略反例 混淆手段与目标 只凭直觉判断 把“我朋友用了这个方法成绩提高了，所以这个方法一定有效”拆成主张、理由、隐含前提，并各写一句可能的质疑。 网上有人说：“你说这个方法有局限，那你找到一个完全没局限的方法再说。”这个回应要求合理吗？它悄悄改变了什么举证责任？ 为你最近的一个决定写三句话：主张、最硬的理由、别人最可能质疑的隐含前提。">
+          <span class="course-card-top"><span class="course-date">10.25</span><span class="course-day">第 33 天</span></span>
+          <h3>“大家都这么做”为什么说服不了你，却常常说服你？</h3>
+          <p class="course-hook">排队最长的店、报名最多的课、转发最广的文章——我们一边知道“从众不一定对”，一边又忍不住把“人多”当成质量信号。多数人的选择，到底在什么时候算证据？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>11 分钟</span><b>论证结构</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-24.html" data-lesson-card data-date="2026-10-24" data-node="control" data-domains="science math" data-mode="认知巩固" data-search="同一款鞋，为什么穿在左脚和右脚上不能算两次测试？ 你想比较两双跑鞋，却让第一双总在上午跑、第二双总在傍晚跑。若第二双更累，问题出在鞋，还是出在时间？这节课只做一件事：把“另一件事也跟着变了”揪出来。 2026-10-24 第 32 天 控制变量 让比较变干净的思考方式 自然科学 数学与逻辑 认知巩固 缺少对照 单次观察下结论 遗漏隐藏变量 过度外推 给同事写一句交接说明：既讲清今晚可以继续用什么配置，又不把“内存坏了”写成结论。 客户说新会议椅更舒服，但新椅同时换了靠背和坐垫。只有一次打样机会，你会先问什么、做哪种组合？ 如果工作室有九台平台甲、一台平台乙，只能统一采购一种内存，你的判断会变化吗？还缺什么信息？">
+          <span class="course-card-top"><span class="course-date">10.24</span><span class="course-day">第 32 天</span></span>
+          <h3>同一款鞋，为什么穿在左脚和右脚上不能算两次测试？</h3>
+          <p class="course-hook">你想比较两双跑鞋，却让第一双总在上午跑、第二双总在傍晚跑。若第二双更累，问题出在鞋，还是出在时间？这节课只做一件事：把“另一件事也跟着变了”揪出来。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>13 分钟</span><b>控制变量</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-23.html" data-lesson-card data-date="2026-10-23" data-node="seating" data-domains="art life" data-mode="认知巩固" data-search="“坐着真舒服”和“坐两小时还舒服”，是同一个问题吗？ 展厅里的沙发一坐下去像陷进云里，你差点当场下单。搬回家工作两小时后，腰开始发酸。第一坐和长久坐，评价的其实不是同一件事。 2026-10-23 第 31 天 座椅舒适度比较 坐垫、座高和靠背在同时影响你的身体 艺术与创造 生活与实践 认知巩固 缺少对照 遗漏隐藏变量 单次观察下结论 把熟悉当掌握 如果你想比较两把椅子的“腰部支撑”，但它们的坐垫软硬不同，你会怎样安排试坐顺序和测量指标？ “第一坐很舒服”和“坐两小时后还舒服”，你更相信哪一个？各自适合用来回答什么问题？ 一项试坐实验让每个人都先坐旧椅、再坐新椅。这个顺序可能带来什么偏差？怎样改进？">
+          <span class="course-card-top"><span class="course-date">10.23</span><span class="course-day">第 31 天</span></span>
+          <h3>“坐着真舒服”和“坐两小时还舒服”，是同一个问题吗？</h3>
+          <p class="course-hook">展厅里的沙发一坐下去像陷进云里，你差点当场下单。搬回家工作两小时后，腰开始发酸。第一坐和长久坐，评价的其实不是同一件事。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>14 分钟</span><b>座椅舒适度比较</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-22.html" data-lesson-card data-date="2026-10-22" data-node="abstraction" data-domains="tech lang" data-mode="认知巩固" data-search="“把细节藏起来”不是偷懒：接口为什么让系统更可靠？ 你每天刷卡、点按钮、发消息，从不需要知道电压怎么稳定、数据包走哪条线。如果每一次使用都要重新理解全部细节，你几乎什么也做不成。 2026-10-22 第 30 天 抽象与分层 有意忽略细节，才能看清当前这一层 技术与工程 语言与表达 认知巩固 混淆手段与目标 只凭直觉判断 过度外推 把熟悉当掌握 同一家咖啡店，对顾客、店员和店长，各自最重要的三个要素是什么？请为其中一位画一个“只保留三个框”的抽象。 你在一次讨论中说过“归根结底就是管理问题”。这句话隐藏了哪些细节？换到哪一层才能让它变成可行动的判断？ 如果两个系统每一层都检查过没问题，合在一起却会出错，你会怎样排查跨层的接口约定？">
+          <span class="course-card-top"><span class="course-date">10.22</span><span class="course-day">第 30 天</span></span>
+          <h3>“把细节藏起来”不是偷懒：接口为什么让系统更可靠？</h3>
+          <p class="course-hook">你每天刷卡、点按钮、发消息，从不需要知道电压怎么稳定、数据包走哪条线。如果每一次使用都要重新理解全部细节，你几乎什么也做不成。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>14 分钟</span><b>抽象与分层</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-21.html" data-lesson-card data-date="2026-10-21" data-node="constraints" data-domains="art tech" data-mode="认知巩固" data-search="三色海报：限制怎样逼出更好的设计？ 老师要求海报只能用黑、白、红三色。你起初觉得束手束脚，做了两版后却发现：不能再靠彩色堆气氛了，反而第一次认真想“我要让读者先看到什么”。 2026-10-21 第 29 天 限制与创造 限制不是敌人，它常常替你砍掉无关选项 艺术与创造 技术与工程 认知巩固 过度外推 只凭直觉判断 混淆手段与目标 缺少对照 你最近拖延的一件事，可以加上哪一条“不大不小”的限制，让它更容易开始？ 一个团队在头脑风暴前说“先不设预算、不做取舍”。这样做的好处和风险分别是什么？什么时候应该先加约束？ 请为一份你熟悉的文档设计一条限制（例如长度、读者或格式），并说明它可能迫使你做出什么更好的取舍。">
+          <span class="course-card-top"><span class="course-date">10.21</span><span class="course-day">第 29 天</span></span>
+          <h3>三色海报：限制怎样逼出更好的设计？</h3>
+          <p class="course-hook">老师要求海报只能用黑、白、红三色。你起初觉得束手束脚，做了两版后却发现：不能再靠彩色堆气氛了，反而第一次认真想“我要让读者先看到什么”。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>13 分钟</span><b>限制与创造</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-20.html" data-lesson-card data-date="2026-10-20" data-node="network-effects" data-domains="tech society" data-mode="认知巩固" data-search="电话和社交网络：都是“用户越多越值钱”，为什么不是一回事？ 传统电话多一个用户，你多一个可以打电话的人；社交网络多一个用户，其他人也可能多一个能联系的人。一个按人数涨，一个按组合涨，增长速度差在了哪里？ 2026-10-20 第 28 天 网络效应 用的人越多，它对你可能越有用 技术与工程 社会与人 认知巩固 过度外推 单次观察下结论 把熟悉当掌握 忽略样本与波动 你常用的一个工具，价值中有多少来自功能本身，有多少来自“别人也在用”？如果朋友全部搬走，你还会留下吗？ 一个二手交易平台想对卖家涨佣金。网络效应会让卖家留下，还是多平台并用会让它失效？请给出两个判断依据。 请设计一个指标，用来区分“网络效应带来的真实价值”与“只是补贴买来的用户数”。">
+          <span class="course-card-top"><span class="course-date">10.20</span><span class="course-day">第 28 天</span></span>
+          <h3>电话和社交网络：都是“用户越多越值钱”，为什么不是一回事？</h3>
+          <p class="course-hook">传统电话多一个用户，你多一个可以打电话的人；社交网络多一个用户，其他人也可能多一个能联系的人。一个按人数涨，一个按组合涨，增长速度差在了哪里？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>13 分钟</span><b>网络效应</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-19.html" data-lesson-card data-date="2026-10-19" data-node="sampling" data-domains="math society" data-mode="认知巩固" data-search="在图书馆门口问睡眠，会问出什么？ 你想知道全校学生的睡眠时间，发现图书馆门口特别方便。问卷收了一百份，数字很整齐。可那些凌晨三点才睡的人，此刻会在图书馆吗？ 2026-10-19 第 27 天 抽样偏差 样本从哪来，比样本有多大更早决定答案 数学与逻辑 社会与人 认知巩固 忽略样本与波动 过度外推 单次观察下结论 只凭直觉判断 如果一项校园调查只在午休时发了问卷，哪些人的声音最可能被漏掉？这对结论会有什么方向的影响？ 一家公司说“满意度高达 94%”，但只公布了有效问卷 120 份。你会追问哪三个问题？ 你更相信“10 万人的自愿网络投票”还是“800 人的随机抽样”？请说明在什么条件下你的选择会反过来。">
+          <span class="course-card-top"><span class="course-date">10.19</span><span class="course-day">第 27 天</span></span>
+          <h3>在图书馆门口问睡眠，会问出什么？</h3>
+          <p class="course-hook">你想知道全校学生的睡眠时间，发现图书馆门口特别方便。问卷收了一百份，数字很整齐。可那些凌晨三点才睡的人，此刻会在图书馆吗？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>15 分钟</span><b>抽样偏差</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-18.html" data-lesson-card data-date="2026-10-18" data-node="spacing" data-domains="body life" data-mode="认知巩固" data-search="“越学越顺”的陷阱：熟悉感为什么不等于掌握？ 一页笔记读了五遍，每遍都更流畅，你开始觉得“已经会了”。合上本子，第一句话却怎么也想不起来。刚才那种顺畅，到底是记忆变强了，还是识别变容易了？ 2026-10-18 第 26 天 间隔练习 稍微忘一点再想起来，记忆反而更牢 身体与健康 生活与实践 认知巩固 把熟悉当掌握 只凭直觉判断 过度外推 缺少对照 把下周要学的一项内容放进间隔计划：你会在第几天、第几天、第几天各做一次主动回忆？每次用什么方式回想？ 为什么“重读一遍讲义”通常不如“合上讲义写下来”有效？请用提取和熟悉感来解释。 如果一门技能需要长期保持，但你的间隔拉得太长导致每次都像重学，你会缩短间隔还是增加提示？为什么？">
+          <span class="course-card-top"><span class="course-date">10.18</span><span class="course-day">第 26 天</span></span>
+          <h3>“越学越顺”的陷阱：熟悉感为什么不等于掌握？</h3>
+          <p class="course-hook">一页笔记读了五遍，每遍都更流畅，你开始觉得“已经会了”。合上本子，第一句话却怎么也想不起来。刚才那种顺畅，到底是记忆变强了，还是识别变容易了？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B7493F"><i></i>身体与健康</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>11 分钟</span><b>间隔练习</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-17.html" data-lesson-card data-date="2026-10-17" data-node="falsifiability" data-domains="science lang" data-mode="认知巩固" data-search="车库里的龙：为什么“无法反驳”不是一种胜利？ 有人说他的车库里住着一条龙，但这条龙看不见、摸不着、不发出任何信号，也无法被任何仪器探测。你该怎么区分“车库里有一条隐形的龙”和“车库里什么都没有”？ 2026-10-17 第 25 天 可证伪性 先说出“看到什么算我错了”，主张才进入检验 自然科学 语言与表达 认知巩固 忽略反例 事后合理化 只凭直觉判断 过度外推 把一个你最近听过的“万能解释”改写成至少一个具体、可能失败的预测。 有人说“这套方法有效，只是你还不够努力”。请为它设计一个公平的检验：观察多久、看什么指标、出现什么结果才算无效？ “存在外星生命”是可证伪的吗？“外星人正以任何现有手段都探测不到的方式访问地球”呢？两者差别在哪？">
+          <span class="course-card-top"><span class="course-date">10.17</span><span class="course-day">第 25 天</span></span>
+          <h3>车库里的龙：为什么“无法反驳”不是一种胜利？</h3>
+          <p class="course-hook">有人说他的车库里住着一条龙，但这条龙看不见、摸不着、不发出任何信号，也无法被任何仪器探测。你该怎么区分“车库里有一条隐形的龙”和“车库里什么都没有”？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>14 分钟</span><b>可证伪性</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-16.html" data-lesson-card data-date="2026-10-16" data-node="bayes" data-domains="math science" data-mode="认知巩固" data-search="从“出租车问题”看懂：为什么眼见不一定为实？ 城里八成出租车是绿的，两成是蓝的。一起夜间事故的目击者说看到蓝车，辨认准确率八成。你信目击者，还是信城市里的车辆比例？两种证据打架时，先别选边。 2026-10-16 第 24 天 贝叶斯更新 新证据不是结论，只是重新分配可能性 数学与逻辑 自然科学 认知巩固 忽视基础比率 混淆条件概率 只凭直觉判断 过度外推 把灵敏度从 90% 降到 70%，其他不变，同样 5% 的患病比例下，阳性后患病概率会变成多少？先估再算。 连续两次独立检测都呈阳性，为什么第二次阳性后概率会更高？如果两次用的是同一台可能漂移的仪器，还能这样乘吗？ 在“ai 检测工具判定作文是 ai 写的”这个场景里，先验、灵敏度和误报率分别是什么？哪一个最难知道？">
+          <span class="course-card-top"><span class="course-date">10.16</span><span class="course-day">第 24 天</span></span>
+          <h3>从“出租车问题”看懂：为什么眼见不一定为实？</h3>
+          <p class="course-hook">城里八成出租车是绿的，两成是蓝的。一起夜间事故的目击者说看到蓝车，辨认准确率八成。你信目击者，还是信城市里的车辆比例？两种证据打架时，先别选边。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>12 分钟</span><b>贝叶斯更新</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-15.html" data-lesson-card data-date="2026-10-15" data-node="visual-hierarchy" data-domains="art lang" data-mode="认知巩固" data-search="“都重要”等于“都不重要”：层级是怎样排出来的？ 老板说这几条都要强调，客户说标题必须再大一点，同事又加了一句“顺便放个二维码”。当每个元素都要求 c 位时，你该先砍掉谁的音量？ 2026-10-15 第 23 天 视觉层级 让眼睛先看到重要的，再看到其次的 艺术与创造 语言与表达 认知巩固 只凭直觉判断 混淆手段与目标 把熟悉当掌握 缺少对照 找一张你手机里觉得“看着很乱”的截图，用三句话标出：第一眼是什么、应该先是什么、为什么没做到。 如果只能用大小和留白、不能用颜色，你会怎样给一张活动海报排出三个层级？ 一个“删除账号”按钮应该更显眼还是更不显眼？请从“容易找到”和“避免误触”两个目标出发，说明你的取舍。">
+          <span class="course-card-top"><span class="course-date">10.15</span><span class="course-day">第 23 天</span></span>
+          <h3>“都重要”等于“都不重要”：层级是怎样排出来的？</h3>
+          <p class="course-hook">老板说这几条都要强调，客户说标题必须再大一点，同事又加了一句“顺便放个二维码”。当每个元素都要求 C 位时，你该先砍掉谁的音量？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>12 分钟</span><b>视觉层级</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-14.html" data-lesson-card data-date="2026-10-14" data-node="framing" data-domains="lang society" data-mode="认知巩固" data-search="亚洲疾病问题：为什么人会在等价选项前“自相矛盾”？ 600 人面临生命危险。用“救活”来描述时，大多数人选稳妥方案；用“死亡”来描述时，大多数人却愿意赌一把。两个方案没有变，变的是哪几个字先出现在眼前。 2026-10-14 第 22 天 框架效应 同一件事，换一种说法就换了你的选择 语言与表达 社会与人 认知巩固 只凭直觉判断 混淆手段与目标 缺少对照 单次观察下结论 找一则广告，把它的宣传语改写成事实等价但框架相反的句子。你的购买意愿变了吗？ 同一份体检报告，医生先说“正常范围”还是先说“有项偏高”，会影响你接下来的行动吗？怎样的顺序既诚实又不误导？ “默认自动续费”与“默认不续费”都是一种设计。请写出支持默认续费的一个理由和反对它的一个理由。">
+          <span class="course-card-top"><span class="course-date">10.14</span><span class="course-day">第 22 天</span></span>
+          <h3>亚洲疾病问题：为什么人会在等价选项前“自相矛盾”？</h3>
+          <p class="course-hook">600 人面临生命危险。用“救活”来描述时，大多数人选稳妥方案；用“死亡”来描述时，大多数人却愿意赌一把。两个方案没有变，变的是哪几个字先出现在眼前。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>15 分钟</span><b>框架效应</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-13.html" data-lesson-card data-date="2026-10-13" data-node="sunk-cost" data-domains="society life" data-mode="认知巩固" data-search="“都投了这么多了”：一个项目怎样把理性的人拖住？ 团队花了一年做一个新功能，数据一直不好。现在有人说：“都做到这一步了，再给它三个月吧。”这三个月的新投入，和已经花掉的一年，该放在同一张表里比吗？ 2026-10-13 第 21 天 沉没成本 已经花掉、无法收回的，不该替未来做决定 社会与人 生活与实践 认知巩固 混淆手段与目标 只凭直觉判断 过度外推 单次观察下结论 找一件你“因为都投入这么多了”而还在坚持的事：把已投入划掉，只看未来，你还会继续吗？ 一家店已经装修了一半，发现选址有硬伤。续租装修要再投 8 万，换址要赔 2 万再花 10 万。你会怎么列决策表？还缺什么信息？ 沉没成本谬误是否意味着“随时放弃都更理性”？请给出一个“继续坚持是合理的”的反例。">
+          <span class="course-card-top"><span class="course-date">10.13</span><span class="course-day">第 21 天</span></span>
+          <h3>“都投了这么多了”：一个项目怎样把理性的人拖住？</h3>
+          <p class="course-hook">团队花了一年做一个新功能，数据一直不好。现在有人说：“都做到这一步了，再给它三个月吧。”这三个月的新投入，和已经花掉的一年，该放在同一张表里比吗？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>认知巩固</span><span>15 分钟</span><b>沉没成本</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-12.html" data-lesson-card data-date="2026-10-12" data-node="signal-noise" data-domains="tech science" data-mode="纵向深入" data-search="接口慢了一天，是真变慢还是它在正常晃动？ 早上打开监控，接口响应从 200 毫秒跳到 230 毫秒。群里立刻有人说“昨晚的服务拆分白做了”。可如果它本来每天就在 180–220 毫秒之间晃，这 30 毫秒值得被立案调查吗？ 2026-10-12 第 20 天 信号与噪声 盯住一个数字之前，先知道它平时会晃多少 技术与工程 自然科学 纵向深入 单次观察下结论 忽略样本与波动 只凭直觉判断 过度外推 你每天看到的哪一项数字，其实正常波动比你想的大？请说出两个会影响它的“噪声源”。 某产品改版后首日转化率提高 0.3 个百分点，历史日波动约 ±0.5 个百分点。你会对老板说什么？ 如果两个监测器都由同一个团队校准，它们的读数一致为什么仍可能不能当作独立验证？">
+          <span class="course-card-top"><span class="course-date">10.12</span><span class="course-day">第 20 天</span></span>
+          <h3>接口慢了一天，是真变慢还是它在正常晃动？</h3>
+          <p class="course-hook">早上打开监控，接口响应从 200 毫秒跳到 230 毫秒。群里立刻有人说“昨晚的服务拆分白做了”。可如果它本来每天就在 180–220 毫秒之间晃，这 30 毫秒值得被立案调查吗？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>13 分钟</span><b>信号与噪声</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-11.html" data-lesson-card data-date="2026-10-11" data-node="diagnosis" data-domains="tech" data-mode="纵向深入" data-search="电脑偶尔蓝屏：为什么先别急着重装系统？ 一台工作电脑一周蓝屏两次，同事说“重装吧，最快”。重装确实可能让问题消失，但它能告诉你原因是什么吗？如果下一次换个方式回来，你岂不是又从零开始？ 2026-10-11 第 19 天 故障定位 不是猜最常见的毛病，而是设计能区分猜测的动作 技术与工程 纵向深入 遗漏隐藏变量 单次观察下结论 只凭直觉判断 缺少对照 给一台“有时连不上 wi-fi”的电脑列三个候选原因，并为每个写一句能把它与另外两个区分开的测试。 有人修好设备后说“就是电源的问题”。请列出至少两种“换了电源后好了，但原因并不是电源”的可能。 你是更倾向于先做“最快能恢复使用”的动作，还是“最能查明原因”的动作？在什么情况下会选另一个？">
+          <span class="course-card-top"><span class="course-date">10.11</span><span class="course-day">第 19 天</span></span>
+          <h3>电脑偶尔蓝屏：为什么先别急着重装系统？</h3>
+          <p class="course-hook">一台工作电脑一周蓝屏两次，同事说“重装吧，最快”。重装确实可能让问题消失，但它能告诉你原因是什么吗？如果下一次换个方式回来，你岂不是又从零开始？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>14 分钟</span><b>故障定位</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-10.html" data-lesson-card data-date="2026-10-10" data-node="sampling" data-domains="math society" data-mode="纵向深入" data-search="调研了十万人，为什么还不如随机问一千人？ 一个线上投票有十万人参加，另一个电话访问只有一千人。结论相反时，你会信谁？答案不取决于人数，而取决于一个更早的问题：谁有机会被问到？ 2026-10-10 第 18 天 抽样偏差 样本从哪来，比样本有多大更早决定答案 数学与逻辑 社会与人 纵向深入 忽略样本与波动 过度外推 单次观察下结论 只凭直觉判断 如果一项校园调查只在午休时发了问卷，哪些人的声音最可能被漏掉？这对结论会有什么方向的影响？ 一家公司说“满意度高达 94%”，但只公布了有效问卷 120 份。你会追问哪三个问题？ 你更相信“10 万人的自愿网络投票”还是“800 人的随机抽样”？请说明在什么条件下你的选择会反过来。">
+          <span class="course-card-top"><span class="course-date">10.10</span><span class="course-day">第 18 天</span></span>
+          <h3>调研了十万人，为什么还不如随机问一千人？</h3>
+          <p class="course-hook">一个线上投票有十万人参加，另一个电话访问只有一千人。结论相反时，你会信谁？答案不取决于人数，而取决于一个更早的问题：谁有机会被问到？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>13 分钟</span><b>抽样偏差</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-09.html" data-lesson-card data-date="2026-10-09" data-node="network-effects" data-domains="tech society" data-mode="纵向深入" data-search="为什么人多的平台更难被取代？ 一个新社交 app 的界面更清爽、速度更快，可你和朋友试了三天还是回到了旧平台。不是新 app 做得差，而是你打开它时，里面找不到想找的人。 2026-10-09 第 17 天 网络效应 用的人越多，它对你可能越有用 技术与工程 社会与人 纵向深入 过度外推 单次观察下结论 把熟悉当掌握 忽略样本与波动 你常用的一个工具，价值中有多少来自功能本身，有多少来自“别人也在用”？如果朋友全部搬走，你还会留下吗？ 一个二手交易平台想对卖家涨佣金。网络效应会让卖家留下，还是多平台并用会让它失效？请给出两个判断依据。 请设计一个指标，用来区分“网络效应带来的真实价值”与“只是补贴买来的用户数”。">
+          <span class="course-card-top"><span class="course-date">10.09</span><span class="course-day">第 17 天</span></span>
+          <h3>为什么人多的平台更难被取代？</h3>
+          <p class="course-hook">一个新社交 App 的界面更清爽、速度更快，可你和朋友试了三天还是回到了旧平台。不是新 App 做得差，而是你打开它时，里面找不到想找的人。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>11 分钟</span><b>网络效应</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-08.html" data-lesson-card data-date="2026-10-08" data-node="base-rate" data-domains="math society" data-mode="纵向深入" data-search="体检阳性，为什么医生没有你那么紧张？ 一项筛查的检出率达到 90%，你拿到阳性报告。直觉告诉你“九成概率有问题”，医生却建议复查后再判断。谁算错了？还是你们数的根本不是同一批人？ 2026-10-08 第 16 天 基础比率 在一堆人里，这样的人本来有多少 数学与逻辑 社会与人 纵向深入 忽视基础比率 只凭直觉判断 忽略样本与波动 过度外推 一项罕见病的检测准确率 99%，误报率 1%，人群患病率 0.1%。用 10000 人算一算，阳性者里大约有多少真患者？ 为什么同样一条“某地破案率 90%”的新闻，在犯罪率很高和很低的两个城市，含义完全不同？ 如果你要评价“被 ai 检测工具判定为抄袭”的可信度，你会向学校索要哪两个基础数字？">
+          <span class="course-card-top"><span class="course-date">10.08</span><span class="course-day">第 16 天</span></span>
+          <h3>体检阳性，为什么医生没有你那么紧张？</h3>
+          <p class="course-hook">一项筛查的检出率达到 90%，你拿到阳性报告。直觉告诉你“九成概率有问题”，医生却建议复查后再判断。谁算错了？还是你们数的根本不是同一批人？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>14 分钟</span><b>基础比率</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-07.html" data-lesson-card data-date="2026-10-07" data-node="bayes" data-domains="math science" data-mode="纵向深入" data-search="一个 99% 准确的检测，为什么还会让你白担心？ 医生说这项检测“准确率 99%”，你拿到阳性结果，心一下沉了。可如果这种病在人群里只占千分之一，这一条阳性结果真的能把可能性推到 99% 吗？ 2026-10-07 第 15 天 贝叶斯更新 新证据不是结论，只是重新分配可能性 数学与逻辑 自然科学 纵向深入 忽视基础比率 混淆条件概率 只凭直觉判断 过度外推 把灵敏度从 90% 降到 70%，其他不变，同样 5% 的患病比例下，阳性后患病概率会变成多少？先估再算。 连续两次独立检测都呈阳性，为什么第二次阳性后概率会更高？如果两次用的是同一台可能漂移的仪器，还能这样乘吗？ 在“ai 检测工具判定作文是 ai 写的”这个场景里，先验、灵敏度和误报率分别是什么？哪一个最难知道？">
+          <span class="course-card-top"><span class="course-date">10.07</span><span class="course-day">第 15 天</span></span>
+          <h3>一个 99% 准确的检测，为什么还会让你白担心？</h3>
+          <p class="course-hook">医生说这项检测“准确率 99%”，你拿到阳性结果，心一下沉了。可如果这种病在人群里只占千分之一，这一条阳性结果真的能把可能性推到 99% 吗？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>15 分钟</span><b>贝叶斯更新</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-06.html" data-lesson-card data-date="2026-10-06" data-node="falsifiability" data-domains="science lang" data-mode="纵向深入" data-search="“所有天鹅都是白的”：一句能被反驳的话，为什么更有用？ 在澳大利亚发现黑天鹅之前，欧洲人已经看过上百万只白天鹅。每一只都在“支持”那句断言，可只要一只黑的，就足以把它推翻。这看起来很残酷，其实是主张最有价值的地方。 2026-10-06 第 14 天 可证伪性 先说出“看到什么算我错了”，主张才进入检验 自然科学 语言与表达 纵向深入 忽略反例 事后合理化 只凭直觉判断 过度外推 把一个你最近听过的“万能解释”改写成至少一个具体、可能失败的预测。 有人说“这套方法有效，只是你还不够努力”。请为它设计一个公平的检验：观察多久、看什么指标、出现什么结果才算无效？ “存在外星生命”是可证伪的吗？“外星人正以任何现有手段都探测不到的方式访问地球”呢？两者差别在哪？">
+          <span class="course-card-top"><span class="course-date">10.06</span><span class="course-day">第 14 天</span></span>
+          <h3>“所有天鹅都是白的”：一句能被反驳的话，为什么更有用？</h3>
+          <p class="course-hook">在澳大利亚发现黑天鹅之前，欧洲人已经看过上百万只白天鹅。每一只都在“支持”那句断言，可只要一只黑的，就足以把它推翻。这看起来很残酷，其实是主张最有价值的地方。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>12 分钟</span><b>可证伪性</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-05.html" data-lesson-card data-date="2026-10-05" data-node="spacing" data-domains="body life" data-mode="纵向深入" data-search="同一批单词，为什么“每天一点”比“周末补完”记得更久？ 周末你花了三小时背完 100 个单词，当晚自测几乎全对。另一个朋友每天只花二十分钟，一周后你们再测，他却记得更多。时间一样，差别藏在安排里。 2026-10-05 第 13 天 间隔练习 稍微忘一点再想起来，记忆反而更牢 身体与健康 生活与实践 纵向深入 把熟悉当掌握 只凭直觉判断 过度外推 缺少对照 把下周要学的一项内容放进间隔计划：你会在第几天、第几天、第几天各做一次主动回忆？每次用什么方式回想？ 为什么“重读一遍讲义”通常不如“合上讲义写下来”有效？请用提取和熟悉感来解释。 如果一门技能需要长期保持，但你的间隔拉得太长导致每次都像重学，你会缩短间隔还是增加提示？为什么？">
+          <span class="course-card-top"><span class="course-date">10.05</span><span class="course-day">第 13 天</span></span>
+          <h3>同一批单词，为什么“每天一点”比“周末补完”记得更久？</h3>
+          <p class="course-hook">周末你花了三小时背完 100 个单词，当晚自测几乎全对。另一个朋友每天只花二十分钟，一周后你们再测，他却记得更多。时间一样，差别藏在安排里。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B7493F"><i></i>身体与健康</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>14 分钟</span><b>间隔练习</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-04.html" data-lesson-card data-date="2026-10-04" data-node="abstraction" data-domains="tech lang" data-mode="纵向深入" data-search="同一张地图，为什么导航、司机和规划师看到的不是一回事？ 导航只让你左转，司机还要看限行，规划师关心的是整片街区的人流。三段描述都叫“地图”，却各自删掉了大量事实。删得对不对，取决于谁拿着它。 2026-10-04 第 12 天 抽象与分层 有意忽略细节，才能看清当前这一层 技术与工程 语言与表达 纵向深入 混淆手段与目标 只凭直觉判断 过度外推 把熟悉当掌握 同一家咖啡店，对顾客、店员和店长，各自最重要的三个要素是什么？请为其中一位画一个“只保留三个框”的抽象。 你在一次讨论中说过“归根结底就是管理问题”。这句话隐藏了哪些细节？换到哪一层才能让它变成可行动的判断？ 如果两个系统每一层都检查过没问题，合在一起却会出错，你会怎样排查跨层的接口约定？">
+          <span class="course-card-top"><span class="course-date">10.04</span><span class="course-day">第 12 天</span></span>
+          <h3>同一张地图，为什么导航、司机和规划师看到的不是一回事？</h3>
+          <p class="course-hook">导航只让你左转，司机还要看限行，规划师关心的是整片街区的人流。三段描述都叫“地图”，却各自删掉了大量事实。删得对不对，取决于谁拿着它。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>12 分钟</span><b>抽象与分层</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-03.html" data-lesson-card data-date="2026-10-03" data-node="feedback-loop" data-domains="tech science" data-mode="纵向深入" data-search="空调为什么会忽冷忽热？一个延迟反馈的经典现场 设定 26℃，房间却冻得人找外套，过一会儿又热回来。空调没坏，温度计也没坏。问题出在“看到结果”和“采取行动”之间的那十分钟。 2026-10-03 第 11 天 反馈回路 输出绕一圈回来，又成了下一次的输入 技术与工程 自然科学 纵向深入 把相关当因果 单次观察下结论 过度外推 忽略样本与波动 找一件你最近“越纠正越糟”的小事：是反馈方向错了，还是结果回来得太晚？ 一个团队用“代码行数”衡量生产力。请画出它可能带来的两个反馈回路，一个正向、一个负向。 如果空调的传感器有延迟，你会把目标温度设得更低、调小制冷强度，还是换一种控制方式？为什么？">
+          <span class="course-card-top"><span class="course-date">10.03</span><span class="course-day">第 11 天</span></span>
+          <h3>空调为什么会忽冷忽热？一个延迟反馈的经典现场</h3>
+          <p class="course-hook">设定 26℃，房间却冻得人找外套，过一会儿又热回来。空调没坏，温度计也没坏。问题出在“看到结果”和“采取行动”之间的那十分钟。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>15 分钟</span><b>反馈回路</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-02.html" data-lesson-card data-date="2026-10-02" data-node="framing" data-domains="lang society" data-mode="纵向深入" data-search="“90% 存活”和“10% 死亡”，差的真的只是一个词吗？ 同一台手术，同一组数据。a 医生说“存活率 90%”，b 医生说“死亡率 10%”。如果只能听一句话就签字，你的犹豫程度会一样吗？ 2026-10-02 第 10 天 框架效应 同一件事，换一种说法就换了你的选择 语言与表达 社会与人 纵向深入 只凭直觉判断 混淆手段与目标 缺少对照 单次观察下结论 找一则广告，把它的宣传语改写成事实等价但框架相反的句子。你的购买意愿变了吗？ 同一份体检报告，医生先说“正常范围”还是先说“有项偏高”，会影响你接下来的行动吗？怎样的顺序既诚实又不误导？ “默认自动续费”与“默认不续费”都是一种设计。请写出支持默认续费的一个理由和反对它的一个理由。">
+          <span class="course-card-top"><span class="course-date">10.02</span><span class="course-day">第 10 天</span></span>
+          <h3>“90% 存活”和“10% 死亡”，差的真的只是一个词吗？</h3>
+          <p class="course-hook">同一台手术，同一组数据。A 医生说“存活率 90%”，B 医生说“死亡率 10%”。如果只能听一句话就签字，你的犹豫程度会一样吗？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>13 分钟</span><b>框架效应</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-10-01.html" data-lesson-card data-date="2026-10-01" data-node="constraints" data-domains="art tech" data-mode="纵向深入" data-search="无限选项为什么让人写不出来？ 你想写点东西，坐在空白文档前，光标闪了五分钟。没有字数要求，没有主题，没有截止日期——理论上你什么都能写。可正是“什么都能写”，让你一个字也写不出来。 2026-10-01 第 9 天 限制与创造 限制不是敌人，它常常替你砍掉无关选项 艺术与创造 技术与工程 纵向深入 过度外推 只凭直觉判断 混淆手段与目标 缺少对照 你最近拖延的一件事，可以加上哪一条“不大不小”的限制，让它更容易开始？ 一个团队在头脑风暴前说“先不设预算、不做取舍”。这样做的好处和风险分别是什么？什么时候应该先加约束？ 请为一份你熟悉的文档设计一条限制（例如长度、读者或格式），并说明它可能迫使你做出什么更好的取舍。">
+          <span class="course-card-top"><span class="course-date">10.01</span><span class="course-day">第 9 天</span></span>
+          <h3>无限选项为什么让人写不出来？</h3>
+          <p class="course-hook">你想写点东西，坐在空白文档前，光标闪了五分钟。没有字数要求，没有主题，没有截止日期——理论上你什么都能写。可正是“什么都能写”，让你一个字也写不出来。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>11 分钟</span><b>限制与创造</b><i aria-hidden="true">→</i></span>
+        </a>
+    </div>
+  </section><section class="month-group" data-month-group data-month="2026-09">
+    <header class="month-head"><h2>2026 年 9 月</h2><span><b data-month-count>8</b> 节</span></header>
+    <div class="course-grid">
+      <a class="course-card" href="/preview/lessons/2026-09-30.html" data-lesson-card data-date="2026-09-30" data-node="load" data-domains="body life" data-mode="纵向深入" data-search="突然每天多跑两公里，为什么三周后反而跑不动了？ 你决定认真练跑步：平时每周跑三次，这次直接改成每天五公里。前五天很有成就感，第二周腿开始沉，第三周连下楼都疼。明明“更努力”了，身体为什么不领情？ 2026-09-30 第 8 天 渐进负荷 刺激略高于当前水平，再用恢复把它变成能力 身体与健康 生活与实践 纵向深入 过度外推 单次观察下结论 把熟悉当掌握 缺少对照 你最近一次“突然加量”是什么？当时的恢复条件（睡眠、休息日、压力）跟得上吗？ 如果这周状态很差，你会怎样调整训练或学习计划：减少强度、减少总量，还是改变内容？分别适合什么情况？ “适度超负荷”听起来很合理，但你怎么知道自己当前的水平在哪里？需要记录哪些信号？">
+          <span class="course-card-top"><span class="course-date">09.30</span><span class="course-day">第 8 天</span></span>
+          <h3>突然每天多跑两公里，为什么三周后反而跑不动了？</h3>
+          <p class="course-hook">你决定认真练跑步：平时每周跑三次，这次直接改成每天五公里。前五天很有成就感，第二周腿开始沉，第三周连下楼都疼。明明“更努力”了，身体为什么不领情？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B7493F"><i></i>身体与健康</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>15 分钟</span><b>渐进负荷</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-09-29.html" data-lesson-card data-date="2026-09-29" data-node="confounding" data-domains="math society" data-mode="纵向深入" data-search="冰淇淋卖得越多，溺水的人也越多：谁在背后同时推了两把？ 一条几乎完美的同步曲线，放在面前。你当然不会相信冰淇淋会把人推进水里，可数据分析报告只给了这张图。第三个变量是谁？它又是怎样把两条线一起抬高的？ 2026-09-29 第 7 天 混杂因素 那个同时推动两件事的第三变量 数学与逻辑 社会与人 纵向深入 把相关当因果 遗漏隐藏变量 过度外推 单次观察下结论 你最近看到过哪条“a 越…，b 就越…”的说法？请写出至少一个可能同时推动 a、b 的第三变量。 某健身房说会员平均体脂下降更快。要知道是锻炼有效还是“本来就更自律的人更愿意办卡”，你会怎么分组或设计比较？ 如果研究报告已经“控制了年龄、性别、收入”，你还会追问哪些没有测到的因素？">
+          <span class="course-card-top"><span class="course-date">09.29</span><span class="course-day">第 7 天</span></span>
+          <h3>冰淇淋卖得越多，溺水的人也越多：谁在背后同时推了两把？</h3>
+          <p class="course-hook">一条几乎完美的同步曲线，放在面前。你当然不会相信冰淇淋会把人推进水里，可数据分析报告只给了这张图。第三个变量是谁？它又是怎样把两条线一起抬高的？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>12 分钟</span><b>混杂因素</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-09-28.html" data-lesson-card data-date="2026-09-28" data-node="visual-hierarchy" data-domains="art lang" data-mode="纵向深入" data-search="一张活动海报，为什么你看了五秒还不知道地点？ 海报上信息齐全：主题、时间、地点、报名方式，一个不少。可五秒后，朋友问你“在哪”，你只记得一个很大的二维码。不是信息不够，而是所有信息都在同时抢第一。 2026-09-28 第 6 天 视觉层级 让眼睛先看到重要的，再看到其次的 艺术与创造 语言与表达 纵向深入 只凭直觉判断 混淆手段与目标 把熟悉当掌握 缺少对照 找一张你手机里觉得“看着很乱”的截图，用三句话标出：第一眼是什么、应该先是什么、为什么没做到。 如果只能用大小和留白、不能用颜色，你会怎样给一张活动海报排出三个层级？ 一个“删除账号”按钮应该更显眼还是更不显眼？请从“容易找到”和“避免误触”两个目标出发，说明你的取舍。">
+          <span class="course-card-top"><span class="course-date">09.28</span><span class="course-day">第 6 天</span></span>
+          <h3>一张活动海报，为什么你看了五秒还不知道地点？</h3>
+          <p class="course-hook">海报上信息齐全：主题、时间、地点、报名方式，一个不少。可五秒后，朋友问你“在哪”，你只记得一个很大的二维码。不是信息不够，而是所有信息都在同时抢第一。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>15 分钟</span><b>视觉层级</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-09-27.html" data-lesson-card data-date="2026-09-27" data-node="seating" data-domains="art life" data-mode="纵向深入" data-search="两把椅子空着一样高，坐下为什么不一样？ 尺子量过去，两把样椅的座高都是 45 厘米。可新坐垫更软，一坐下去就多陷了两厘米。膝盖角度、脚底支撑，甚至“腿有没有着落”的感觉，全跟着变了。 2026-09-27 第 5 天 座椅舒适度比较 坐垫、座高和靠背在同时影响你的身体 艺术与创造 生活与实践 纵向深入 缺少对照 遗漏隐藏变量 单次观察下结论 把熟悉当掌握 如果你想比较两把椅子的“腰部支撑”，但它们的坐垫软硬不同，你会怎样安排试坐顺序和测量指标？ “第一坐很舒服”和“坐两小时后还舒服”，你更相信哪一个？各自适合用来回答什么问题？ 一项试坐实验让每个人都先坐旧椅、再坐新椅。这个顺序可能带来什么偏差？怎样改进？">
+          <span class="course-card-top"><span class="course-date">09.27</span><span class="course-day">第 5 天</span></span>
+          <h3>两把椅子空着一样高，坐下为什么不一样？</h3>
+          <p class="course-hook">尺子量过去，两把样椅的座高都是 45 厘米。可新坐垫更软，一坐下去就多陷了两厘米。膝盖角度、脚底支撑，甚至“腿有没有着落”的感觉，全跟着变了。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#A34E79"><i></i>艺术与创造</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>12 分钟</span><b>座椅舒适度比较</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-09-26.html" data-lesson-card data-date="2026-09-26" data-node="sunk-cost" data-domains="society life" data-mode="纵向深入" data-search="电影已经很难看了，为什么不走反而更亏？ 电影开场四十分钟，你已经确定它很无聊。票钱花掉了，爆米花也买了。你继续坐着，安慰自己“来都来了”。可接下来的一小时，真的因为票钱而变得更有价值吗？ 2026-09-26 第 4 天 沉没成本 已经花掉、无法收回的，不该替未来做决定 社会与人 生活与实践 纵向深入 混淆手段与目标 只凭直觉判断 过度外推 单次观察下结论 找一件你“因为都投入这么多了”而还在坚持的事：把已投入划掉，只看未来，你还会继续吗？ 一家店已经装修了一半，发现选址有硬伤。续租装修要再投 8 万，换址要赔 2 万再花 10 万。你会怎么列决策表？还缺什么信息？ 沉没成本谬误是否意味着“随时放弃都更理性”？请给出一个“继续坚持是合理的”的反例。">
+          <span class="course-card-top"><span class="course-date">09.26</span><span class="course-day">第 4 天</span></span>
+          <h3>电影已经很难看了，为什么不走反而更亏？</h3>
+          <p class="course-hook">电影开场四十分钟，你已经确定它很无聊。票钱花掉了，爆米花也买了。你继续坐着，安慰自己“来都来了”。可接下来的一小时，真的因为票钱而变得更有价值吗？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#99682D"><i></i>社会与人</span><span class="domain-chip" style="--dot:#687C37"><i></i>生活与实践</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>13 分钟</span><b>沉没成本</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-09-25.html" data-lesson-card data-date="2026-09-25" data-node="regression" data-domains="math science" data-mode="纵向深入" data-search="被老师批评后进步了，真是批评的功劳吗？ 班里成绩下滑最厉害的三个人，被老师严厉谈了一次话。下一次考试，他们全都进步了。看起来证据凿凿——但如果你只挑“最低的几个人”来观察，接下来会发生什么？ 2026-09-25 第 3 天 回归均值 特别高或特别低之后，下一次往往更靠近中间 数学与逻辑 自然科学 纵向深入 单次观察下结论 忽略样本与波动 把相关当因果 过度外推 某次考试全班平均 60 分，你考了 95 分，下次预期约 77.5 分（假设相关系数 0.5）。如果老师说“你退步了”，你会怎样更准确地描述这次变化？ 一家公司只给“上季度业绩最差的门店”派教练，结果多数门店下季度改善。这个结果本身能证明教练有效吗？还需要什么？ 在什么情况下，高绩效者下一次仍然可能保持高位，让回归均值不明显？">
+          <span class="course-card-top"><span class="course-date">09.25</span><span class="course-day">第 3 天</span></span>
+          <h3>被老师批评后进步了，真是批评的功劳吗？</h3>
+          <p class="course-hook">班里成绩下滑最厉害的三个人，被老师严厉谈了一次话。下一次考试，他们全都进步了。看起来证据凿凿——但如果你只挑“最低的几个人”来观察，接下来会发生什么？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>11 分钟</span><b>回归均值</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-09-24.html" data-lesson-card data-date="2026-09-24" data-node="argument" data-domains="lang math" data-mode="纵向深入" data-search="“多数员工想远程办公，所以公司应该允许”——这句话少了什么？ 调查结果是真的，员工的愿望也是真的，可结论仍然可以被合理反对。原因不在数据里，而在数据和结论之间那座没说出来的桥：员工想要，就等于公司应该给吗？ 2026-09-24 第 2 天 论证结构 分清主张、理由，还有那句没说出口的前提 语言与表达 数学与逻辑 纵向深入 把相关当因果 忽略反例 混淆手段与目标 只凭直觉判断 把“我朋友用了这个方法成绩提高了，所以这个方法一定有效”拆成主张、理由、隐含前提，并各写一句可能的质疑。 网上有人说：“你说这个方法有局限，那你找到一个完全没局限的方法再说。”这个回应要求合理吗？它悄悄改变了什么举证责任？ 为你最近的一个决定写三句话：主张、最硬的理由、别人最可能质疑的隐含前提。">
+          <span class="course-card-top"><span class="course-date">09.24</span><span class="course-day">第 2 天</span></span>
+          <h3>“多数员工想远程办公，所以公司应该允许”——这句话少了什么？</h3>
+          <p class="course-hook">调查结果是真的，员工的愿望也是真的，可结论仍然可以被合理反对。原因不在数据里，而在数据和结论之间那座没说出来的桥：员工想要，就等于公司应该给吗？</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>14 分钟</span><b>论证结构</b><i aria-hidden="true">→</i></span>
+        </a><a class="course-card" href="/preview/lessons/2026-09-23.html" data-lesson-card data-date="2026-09-23" data-node="control" data-domains="science math" data-mode="纵向深入" data-search="备用机一夜没报错，能给原机的内存定罪吗？ 一台电脑偶尔崩溃，换到备用机上跑了一夜却风平浪静。有人说“系统盘没换，那一定是原机内存坏了”。先别急着同意——你手里其实只有一张缺了两格的表。 2026-09-23 第 1 天 控制变量 让比较变干净的思考方式 自然科学 数学与逻辑 纵向深入 缺少对照 单次观察下结论 遗漏隐藏变量 过度外推 给同事写一句交接说明：既讲清今晚可以继续用什么配置，又不把“内存坏了”写成结论。 客户说新会议椅更舒服，但新椅同时换了靠背和坐垫。只有一次打样机会，你会先问什么、做哪种组合？ 如果工作室有九台平台甲、一台平台乙，只能统一采购一种内存，你的判断会变化吗？还缺什么信息？">
+          <span class="course-card-top"><span class="course-date">09.23</span><span class="course-day">第 1 天</span></span>
+          <h3>备用机一夜没报错，能给原机的内存定罪吗？</h3>
+          <p class="course-hook">一台电脑偶尔崩溃，换到备用机上跑了一夜却风平浪静。有人说“系统盘没换，那一定是原机内存坏了”。先别急着同意——你手里其实只有一张缺了两格的表。</p>
+          <span class="course-card-tags"><span class="domain-chips is-small"><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span></span></span>
+          <span class="course-card-foot"><span>纵向深入</span><span>11 分钟</span><b>控制变量</b><i aria-hidden="true">→</i></span>
+        </a>
+    </div>
+  </section></div><div class="empty-state archive-empty" id="archive-empty" hidden>
+    <strong>没有找到匹配的课程</strong>
+    <p>换一个关键词，或清除筛选后再看看。</p>
+    <button type="button" class="btn btn-secondary" id="archive-empty-reset">清除全部筛选</button>
+  </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="/preview/">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+    <circle cx="16" cy="16" r="13.5" fill="none" stroke="currentColor" stroke-opacity=".28"/>
+    <path d="M16 4.8 19.4 12.6 27.2 16 19.4 19.4 16 27.2 12.6 19.4 4.8 16 12.6 12.6Z" fill="currentColor"/>
+    <circle cx="16" cy="16" r="2.2" fill="var(--paper, #F6F2E9)"/>
+  </svg>
+          <span class="brand-text"><strong>Cognitive Atlas</strong><small>认知图谱</small></span>
+        </a>
+        <p>把学过的东西，放回它们彼此之间。</p>
+      </div>
+      <div class="footer-meta">
+        <nav class="footer-nav" aria-label="页脚导航">
+          <a href="/preview/">每日一课</a><a href="/preview/atlas/">知识地图</a><a href="/preview/profile/">学习档案</a><a href="/preview/archive/">课程档案</a>
+        </nav>
+        <p>原型预览 · 100 天模拟数据，全部课程与反馈均为虚构演示。<br>静态页面，不设置账号、不采集访问数据。</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/preview/assets/app.js" defer></script>
+</body>
+</html>
