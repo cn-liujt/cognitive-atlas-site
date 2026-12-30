@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cognitive Atlas</title>
+  <meta name="description" content="Cognitive Atlas — 每日一课与个人知识地图">
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+      font-family: "Noto Serif SC", "Songti SC", Georgia, serif;
+      color: #1b2a27;
+      background:
+        radial-gradient(circle at 18% 18%, rgba(93, 143, 122, 0.16), transparent 32%),
+        radial-gradient(circle at 82% 78%, rgba(205, 157, 80, 0.14), transparent 30%),
+        #f5f2e9;
+    }
+    main { width: min(640px, 100%); }
+    .eyebrow {
+      margin: 0 0 18px;
+      font: 600 12px/1.4 ui-monospace, SFMono-Regular, Consolas, monospace;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #55766b;
+    }
+    h1 {
+      margin: 0 0 20px;
+      font-size: clamp(42px, 9vw, 76px);
+      font-weight: 600;
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+    }
+    p {
+      margin: 0 0 14px;
+      font-size: 17px;
+      line-height: 1.85;
+      color: #3c504a;
+    }
+    .rule {
+      width: 48px;
+      height: 2px;
+      margin: 30px 0 22px;
+      background: #b5863c;
+    }
+    footer {
+      margin-top: 36px;
+      font: 13px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace;
+      color: #70827c;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Cognitive Atlas</p>
+    <h1>认知图谱</h1>
+    <p>这里将每天更新一节完整的每日一课，并提供知识地图、学习档案与课程档案。</p>
+    <p>站点正在建设中，第一版课程与互动页面即将上线。</p>
+    <div class="rule" aria-hidden="true"></div>
+    <footer>atlas.oolamy.com</footer>
+  </main>
+</body>
+</html>
