@@ -977,3 +977,7 @@ input[type="range"].lab-range:focus-visible { outline: 2px solid #D6B777; outlin
 .graph-node:hover .node-main { stroke: #B5863C; stroke-width: 3; }
 .graph-desktop-hint { margin: 0; padding: 10px 18px; font-size: 12px; line-height: 1.6; color: var(--muted); border-bottom: 1px solid var(--line); background: rgba(244,240,230,.55); }
 .graph-edge-label.is-active { stroke-width: 6px; font-size: 11px; }
+
+/* Contrast fix: links inside dark green index cards stay legible */
+.index-card a.text-link, .index-card .text-link { color: #E8CF94; }
+
