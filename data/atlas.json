@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 2,
+  "meta": {
+    "startDate": "2027-01-01",
+    "launchDate": "2027-01-01",
+    "simulated": false,
+    "title": "正式运行",
+    "endDate": "2027-01-01",
+    "days": 0,
+    "note": "正式学习记录自 2027-01-01 起；课程与证据可回溯到私有仓库原始记录。"
+  },
+  "generatedAt": "2026-12-31T03:32:05.502Z",
+  "domains": [
+    {
+      "code": "01",
+      "id": "logic-epistemology",
+      "name": "逻辑与认识论",
+      "color": "#3E6FA3",
+      "disciplines": [
+        "形式逻辑",
+        "非形式逻辑",
+        "演绎推理",
+        "归纳推理",
+        "溯因推理",
+        "批判性思维",
+        "论证理论",
+        "认识论",
+        "科学哲学",
+        "证据评价",
+        "谬误与推理错误"
+      ],
+      "questions": [
+        "我们如何认识世界？",
+        "我们凭什么相信一个结论？",
+        "什么样的推理是可靠的？"
+      ],
+      "desc": "我们如何认识世界，凭什么相信一个结论，什么样的推理是可靠的。"
+    },
+    {
+      "code": "02",
+      "id": "math-science-method",
+      "name": "数学与科学方法",
+      "color": "#2F7A63",
+      "disciplines": [
+        "数学",
+        "概率论",
+        "统计学",
+        "数学建模",
+        "因果推断",
+        "实验设计",
+        "科学研究方法",
+        "测量理论",
+        "优化方法",
+        "决策理论",
+        "复杂系统的数学方法"
+      ],
+      "questions": [
+        "我们如何描述、测量、计算、验证和预测现实世界？"
+      ],
+      "desc": "如何描述、测量、计算、验证和预测现实世界。"
+    },
+    {
+      "code": "03",
+      "id": "nature-life",
+      "name": "自然与生命科学",
+      "color": "#4C8C58",
+      "disciplines": [
+        "物理学",
+        "化学",
+        "天文学",
+        "宇宙学",
+        "地球科学",
+        "地质学",
+        "生物学",
+        "演化生物学",
+        "遗传学",
+        "生态学",
+        "生理学",
+        "医学",
+        "公共卫生"
+      ],
+      "questions": [
+        "物质、宇宙、生命和自然环境如何运行？"
+      ],
+      "desc": "物质、宇宙、生命和自然环境如何运行。"
+    },
+    {
+      "code": "04",
+      "id": "mind-cognition",
+      "name": "心理与认知科学",
+      "color": "#A34E79",
+      "disciplines": [
+        "心理学",
+        "认知科学",
+        "神经科学",
+        "行为科学",
+        "社会心理学",
+        "发展心理学",
+        "学习科学",
+        "记忆与遗忘",
+        "判断与决策",
+        "情绪与动机",
+        "认知偏差",
+        "元认知"
+      ],
+      "questions": [
+        "人类如何感知、思考、学习、判断和行动？"
+      ],
+      "desc": "人类如何感知、思考、学习、判断和行动。"
+    },
+    {
+      "code": "05",
+      "id": "economy-business",
+      "name": "经济与商业",
+      "color": "#99682D",
+      "disciplines": [
+        "微观经济学",
+        "宏观经济学",
+        "行为经济学",
+        "金融学",
+        "货币与银行",
+        "博弈论",
+        "会计学",
+        "商业模式",
+        "管理学",
+        "组织理论",
+        "产业经济学",
+        "国际贸易",
+        "风险管理"
+      ],
+      "questions": [
+        "资源如何配置？",
+        "激励如何影响行为？",
+        "市场与组织如何运行？"
+      ],
+      "desc": "资源如何配置，激励如何影响行为，市场与组织如何运行。"
+    },
+    {
+      "code": "06",
+      "id": "politics-society",
+      "name": "政治与社会",
+      "color": "#8A5A44",
+      "disciplines": [
+        "政治学",
+        "社会学",
+        "法学",
+        "人类学",
+        "制度研究",
+        "国际关系",
+        "公共管理",
+        "公共政策",
+        "人口学",
+        "社会结构",
+        "权力与治理",
+        "集体行动",
+        "传播学"
+      ],
+      "questions": [
+        "人类如何组织社会？",
+        "制度、权力、法律与群体行为如何相互影响？"
+      ],
+      "desc": "制度、权力、法律与群体行为如何相互影响，人类如何组织社会。"
+    },
+    {
+      "code": "07",
+      "id": "history-humanities",
+      "name": "历史与人文",
+      "color": "#9A7B36",
+      "disciplines": [
+        "世界史",
+        "中国史",
+        "文明史",
+        "思想史",
+        "哲学",
+        "伦理学",
+        "文学",
+        "语言学",
+        "宗教学",
+        "美学",
+        "艺术史",
+        "文化研究",
+        "历史研究方法"
+      ],
+      "questions": [
+        "人类如何走到今天？",
+        "不同文明、思想、价值观与文化如何形成？"
+      ],
+      "desc": "人类如何走到今天，不同文明、思想、价值观与文化如何形成。"
+    },
+    {
+      "code": "08",
+      "id": "tech-engineering",
+      "name": "技术与工程",
+      "color": "#4F5D95",
+      "disciplines": [
+        "计算机科学",
+        "人工智能",
+        "信息科学",
+        "通信技术",
+        "系统科学",
+        "控制理论",
+        "工程学",
+        "材料科学",
+        "机械工程",
+        "电子工程",
+        "建筑学",
+        "工业设计",
+        "环境设计",
+        "人体工程学",
+        "制造技术",
+        "能源技术"
+      ],
+      "questions": [
+        "人类如何利用知识创造工具、改造环境并解决实际问题？"
+      ],
+      "desc": "人类如何利用知识创造工具、改造环境并解决实际问题。"
+    }
+  ],
+  "levels": {
+    "L0": {
+      "name": "尚未验证",
+      "desc": "缺少足够的掌握证据，不代表完全不知道该知识。"
+    },
+    "L1": {
+      "name": "初步接触",
+      "desc": "能够识别概念，知道其基本含义及大致解决的问题。"
+    },
+    "L2": {
+      "name": "理解原理",
+      "desc": "能够用自己的语言解释核心机制，理解主要概念之间的关系。"
+    },
+    "L3": {
+      "name": "辅助应用",
+      "desc": "能够在提示、示例、外部帮助或教学支架下解决相关问题。"
+    },
+    "L4": {
+      "name": "独立应用",
+      "desc": "能够独立识别适用条件，并解决典型问题。"
+    },
+    "L5": {
+      "name": "知识迁移",
+      "desc": "能够在陌生情境中主动识别并应用知识，解释适用条件、限制及可能失效的情况。"
+    }
+  },
+  "nodes": [
+    {
+      "id": "control",
+      "title": "控制变量",
+      "english": "Control of variables",
+      "aliases": [
+        "控制变量法",
+        "变量控制"
+      ],
+      "kind": "method",
+      "short": "一次只改变一个关键条件来识别因果影响的方法",
+      "definition": "在比较或实验中，保持除目标变量外的其他相关条件不变，使观察到的差异能够更可靠地归因于目标变量。",
+      "discipline": "实验设计",
+      "disciplines": [
+        "实验设计",
+        "因果推断",
+        "科学研究方法"
+      ],
+      "status": "candidate",
+      "domains": [
+        "math-science-method",
+        "logic-epistemology"
+      ],
+      "level": "L0",
+      "highestLevel": "L0",
+      "performance": "尚未验证",
+      "lastVerifiedAt": null,
+      "lastVerified": null,
+      "forgettingRisk": null,
+      "nextReview": "优先在后续课程自然前置调用或用陌生小案例验证，而非机械刷题。",
+      "evidenceCount": 0,
+      "lessonCount": 0,
+      "lessonDates": [],
+      "history": [],
+      "cases": [
+        "座椅舒适度比较"
+      ],
+      "x": 180,
+      "y": 222,
+      "color": "#2F7A63",
+      "size": 15
+    },
+    {
+      "id": "diagnosis",
+      "title": "故障诊断与排除法",
+      "english": "Fault diagnosis and elimination",
+      "aliases": [
+        "故障定位",
+        "排除法排障"
+      ],
+      "kind": "method",
+      "short": "用对照和替换逐步缩小故障根因范围的方法",
+      "definition": "通过分层假设、对照替换与最小复现逐步排除不可能原因，缩小系统故障根因范围的方法。",
+      "discipline": "系统工程",
+      "disciplines": [
+        "系统工程",
+        "计算机科学",
+        "机械工程"
+      ],
+      "status": "candidate",
+      "domains": [
+        "tech-engineering",
+        "math-science-method"
+      ],
+      "level": "L0",
+      "highestLevel": "L0",
+      "performance": "尚未验证",
+      "lastVerifiedAt": null,
+      "lastVerified": null,
+      "forgettingRisk": null,
+      "nextReview": "优先在后续课程自然前置调用或用陌生小案例验证，而非机械刷题。",
+      "evidenceCount": 0,
+      "lessonCount": 0,
+      "lessonDates": [],
+      "history": [],
+      "cases": [],
+      "x": 482,
+      "y": 86,
+      "color": "#4F5D95",
+      "size": 15
+    },
+    {
+      "id": "confounding",
+      "title": "混杂因素",
+      "english": "Confounding factor",
+      "aliases": [
+        "混杂变量",
+        "第三变量干扰"
+      ],
+      "kind": "concept",
+      "short": "让原因与结果看起来相关或无关的第三变量",
+      "definition": "同时与原因变量和结果变量相关、因而扭曲二者表观因果关系的第三变量。",
+      "discipline": "因果推断",
+      "disciplines": [
+        "因果推断",
+        "统计学",
+        "社会研究方法"
+      ],
+      "status": "candidate",
+      "domains": [
+        "math-science-method",
+        "politics-society"
+      ],
+      "level": "L0",
+      "highestLevel": "L0",
+      "performance": "尚未验证",
+      "lastVerifiedAt": null,
+      "lastVerified": null,
+      "forgettingRisk": null,
+      "nextReview": "优先在后续课程自然前置调用或用陌生小案例验证，而非机械刷题。",
+      "evidenceCount": 0,
+      "lessonCount": 0,
+      "lessonDates": [],
+      "history": [],
+      "cases": [
+        "座椅舒适度比较"
+      ],
+      "x": 286,
+      "y": 84,
+      "color": "#2F7A63",
+      "size": 15
+    },
+    {
+      "id": "bayesian-updating",
+      "title": "贝叶斯更新",
+      "english": "Bayesian updating",
+      "aliases": [
+        "贝叶斯信念更新",
+        "后验更新"
+      ],
+      "kind": "method",
+      "short": "用新证据在原有概率基础上修正信念的方法",
+      "definition": "以先验信念为起点，结合新证据在各假设下的似然，按贝叶斯规则计算并修正后验信念的方法。",
+      "discipline": "概率论",
+      "disciplines": [
+        "概率论",
+        "决策理论",
+        "统计学"
+      ],
+      "status": "candidate",
+      "domains": [
+        "math-science-method",
+        "logic-epistemology"
+      ],
+      "level": "L0",
+      "highestLevel": "L0",
+      "performance": "尚未验证",
+      "lastVerifiedAt": null,
+      "lastVerified": null,
+      "forgettingRisk": null,
+      "nextReview": "优先在后续课程自然前置调用或用陌生小案例验证，而非机械刷题。",
+      "evidenceCount": 0,
+      "lessonCount": 0,
+      "lessonDates": [],
+      "history": [],
+      "cases": [],
+      "x": 412.5,
+      "y": 230,
+      "color": "#2F7A63",
+      "size": 15
+    },
+    {
+      "id": "bayes-theorem",
+      "title": "贝叶斯定理",
+      "english": "Bayes' theorem",
+      "aliases": [
+        "贝叶斯公式"
+      ],
+      "kind": "law",
+      "short": "把 P(E|H) 与 P(H|E) 相互换算的概率恒等式",
+      "definition": "描述两个条件概率关系的恒等式：P(H|E) = P(E|H) × P(H) / P(E)，把正向似然转换为给定证据下的后验概率。",
+      "discipline": "概率论",
+      "disciplines": [
+        "概率论",
+        "统计学"
+      ],
+      "status": "candidate",
+      "domains": [
+        "math-science-method",
+        "logic-epistemology"
+      ],
+      "level": "L0",
+      "highestLevel": "L0",
+      "performance": "尚未验证",
+      "lastVerifiedAt": null,
+      "lastVerified": null,
+      "forgettingRisk": null,
+      "nextReview": "优先在后续课程自然前置调用或用陌生小案例验证，而非机械刷题。",
+      "evidenceCount": 0,
+      "lessonCount": 0,
+      "lessonDates": [],
+      "history": [],
+      "cases": [],
+      "x": 411.6,
+      "y": 136.8,
+      "color": "#2F7A63",
+      "size": 15
+    },
+    {
+      "id": "base-rate",
+      "title": "基础比率",
+      "english": "Base rate",
+      "aliases": [
+        "先验概率",
+        "基准概率"
+      ],
+      "kind": "concept",
+      "short": "任何个别证据出现前事件在总体中的自然比例",
+      "definition": "在引入个别新证据之前，某事件在参考总体中自然发生的比例，通常对应贝叶斯更新中的先验概率。",
+      "discipline": "概率论",
+      "disciplines": [
+        "概率论",
+        "统计学",
+        "判断与决策"
+      ],
+      "status": "candidate",
+      "domains": [
+        "math-science-method",
+        "mind-cognition"
+      ],
+      "level": "L0",
+      "highestLevel": "L0",
+      "performance": "尚未验证",
+      "lastVerifiedAt": null,
+      "lastVerified": null,
+      "forgettingRisk": null,
+      "nextReview": "优先在后续课程自然前置调用或用陌生小案例验证，而非机械刷题。",
+      "evidenceCount": 0,
+      "lessonCount": 0,
+      "lessonDates": [],
+      "history": [],
+      "cases": [],
+      "x": 104,
+      "y": 334,
+      "color": "#2F7A63",
+      "size": 15
+    },
+    {
+      "id": "falsifiability",
+      "title": "可证伪性",
+      "english": "Falsifiability",
+      "aliases": [
+        "可证伪标准"
+      ],
+      "kind": "principle",
+      "short": "科学命题必须允许被具体观察结果推翻",
+      "definition": "科学命题必须原则上允许出现某种观察或实验结果与之冲突，否则它无法被经验检验区分真伪。",
+      "discipline": "科学哲学",
+      "disciplines": [
+        "科学哲学",
+        "证据评价",
+        "认识论"
+      ],
+      "status": "candidate",
+      "domains": [
+        "logic-epistemology",
+        "math-science-method"
+      ],
+      "level": "L0",
+      "highestLevel": "L0",
+      "performance": "尚未验证",
+      "lastVerifiedAt": null,
+      "lastVerified": null,
+      "forgettingRisk": null,
+      "nextReview": "优先在后续课程自然前置调用或用陌生小案例验证，而非机械刷题。",
+      "evidenceCount": 0,
+      "lessonCount": 0,
+      "lessonDates": [],
+      "history": [],
+      "cases": [],
+      "x": 112,
+      "y": 122,
+      "color": "#3E6FA3",
+      "size": 15
+    },
+    {
+      "id": "regression-to-mean",
+      "title": "回归均值",
+      "english": "Regression to the mean",
+      "aliases": [
+        "均值回归（统计现象）",
+        "趋均效应"
+      ],
+      "kind": "effect",
+      "short": "极端表现第二次测量时倾向靠近平均值的现象",
+      "definition": "当变量测量含随机波动且与初始极端选择相关时，极端测量值在后续独立测量中倾向于靠近总体均值的现象。",
+      "discipline": "统计学",
+      "disciplines": [
+        "统计学",
+        "实验设计",
+        "判断与决策"
+      ],
+      "status": "candidate",
+      "domains": [
+        "math-science-method",
+        "mind-cognition"
+      ],
+      "level": "L0",
+      "highestLevel": "L0",
+      "performance": "尚未验证",
+      "lastVerifiedAt": null,
+      "lastVerified": null,
+      "forgettingRisk": null,
+      "nextReview": "优先在后续课程自然前置调用或用陌生小案例验证，而非机械刷题。",
+      "evidenceCount": 0,
+      "lessonCount": 0,
+      "lessonDates": [],
+      "history": [],
+      "cases": [],
+      "x": 413,
+      "y": 322.9,
+      "color": "#2F7A63",
+      "size": 15
+    },
+    {
+      "id": "framing-effect",
+      "title": "框架效应",
+      "english": "Framing effect",
+      "aliases": [
+        "框架偏差",
+        "表述框架效应"
+      ],
+      "kind": "effect",
+      "short": "同一事实换一种说法就改变选择的认知现象",
+      "definition": "在逻辑等价的信息以不同措辞或参照框架呈现时，决策者偏好与判断发生系统性变化的现象。",
+      "discipline": "行为科学",
+      "disciplines": [
+        "认知偏差",
+        "判断与决策",
+        "行为科学"
+      ],
+      "status": "candidate",
+      "domains": [
+        "mind-cognition",
+        "economy-business"
+      ],
+      "level": "L0",
+      "highestLevel": "L0",
+      "performance": "尚未验证",
+      "lastVerifiedAt": null,
+      "lastVerified": null,
+      "forgettingRisk": null,
+      "nextReview": "优先在后续课程自然前置调用或用陌生小案例验证，而非机械刷题。",
+      "evidenceCount": 0,
+      "lessonCount": 0,
+      "lessonDates": [],
+      "history": [],
+      "cases": [],
+      "x": 871.3,
+      "y": 159.6,
+      "color": "#A34E79",
+      "size": 15
+    },
+    {
+      "id": "order-effect",
+      "title": "顺序效应",
+      "english": "Order effect",
+      "aliases": [
+        "顺序偏差",
+        "序列效应"
+      ],
+      "kind": "effect",
+      "short": "呈现先后次序改变偏好或评分的实验现象",
+      "definition": "在先后呈现多个刺激、方案或问题时，呈现次序本身影响评价、记忆或判断结果的现象。",
+      "discipline": "实验设计",
+      "disciplines": [
+        "实验设计",
+        "心理学",
+        "测量理论"
+      ],
+      "status": "candidate",
+      "domains": [
+        "mind-cognition",
+        "math-science-method"
+      ],
+      "level": "L0",
+      "highestLevel": "L0",
+      "performance": "尚未验证",
+      "lastVerifiedAt": null,
+      "lastVerified": null,
+      "forgettingRisk": null,
+      "nextReview": "优先在后续课程自然前置调用或用陌生小案例验证，而非机械刷题。",
+      "evidenceCount": 0,
+      "lessonCount": 0,
+      "lessonDates": [],
+      "history": [],
+      "cases": [
+        "座椅舒适度比较"
+      ],
+      "x": 872.1,
+      "y": 298.8,
+      "color": "#A34E79",
+      "size": 15
+    }
+  ],
+  "edges": [
+    {
+      "id": "rel-control-diagnosis",
+      "from": "control",
+      "to": "diagnosis",
+      "type": "application",
+      "label": "应用",
+      "directional": true,
+      "explanation": "故障排查中用对照替换只改变一个硬件或软件变量，正是控制变量思想在定位故障根因时的具体应用。",
+      "basis": "实验设计方法与工程排障流程的共同逻辑结构",
+      "conditions": "替换过程中其余平台、负载和测量条件保持一致"
+    },
+    {
+      "id": "rel-confounding-control",
+      "from": "confounding",
+      "to": "control",
+      "type": "prerequisite",
+      "label": "前置",
+      "directional": true,
+      "explanation": "识别混杂因素后，才知道实验或比较中必须固定或平衡哪些第三变量，因此它是设计控制变量方案的重要概念前提。",
+      "basis": "因果推断中混杂控制理论",
+      "conditions": "混杂因素需是可观测或可平衡的候选第三变量，非结果中介"
+    },
+    {
+      "id": "rel-base-rate-bayesian-updating",
+      "from": "base-rate",
+      "to": "bayesian-updating",
+      "type": "prerequisite",
+      "label": "前置",
+      "directional": true,
+      "explanation": "使用自然频数进行贝叶斯更新时，基础比率给出新证据出现前各假设的初始人数或先验权重，是计算后验的起点输入。",
+      "basis": "贝叶斯定理 P(H|E) 公式中的先验项 P(H)",
+      "conditions": "基础比率必须取自与当前个体可比的参考总体"
+    },
+    {
+      "id": "rel-bayes-theorem-bayesian-updating",
+      "from": "bayes-theorem",
+      "to": "bayesian-updating",
+      "type": "application",
+      "label": "应用",
+      "directional": true,
+      "explanation": "贝叶斯更新是概率推断流程，贝叶斯定理提供其中把似然与先验换算为后验的数学等式，两者相关但一个属于方法、一个属于定理，不应合并。",
+      "basis": "概率论公理推导与统计推断方法的关系",
+      "conditions": "证据概率 P(E) 大于零且各假设划分互斥完备"
+    },
+    {
+      "id": "rel-bayes-base-rate",
+      "from": "base-rate",
+      "to": "bayes-theorem",
+      "type": "application",
+      "label": "应用",
+      "directional": true,
+      "explanation": "把贝叶斯公式用于具体人群判断时，公式分母 P(E) 常由基础比率加权似然得到，忽略分母项正是基础比率忽视的代数根源。",
+      "basis": "全概率公式与贝叶斯定理的代数展开",
+      "conditions": "各假设概率之和为 1 且条件概率定义良好"
+    },
+    {
+      "id": "rel-falsifiability-bayesian-updating",
+      "from": "falsifiability",
+      "to": "bayesian-updating",
+      "type": "interdisciplinary",
+      "label": "跨域联系",
+      "directional": false,
+      "explanation": "可证伪性为科学命题提供经验检验标准，强烈的证伪性证据会降低原假设的后验概率；但可证伪性属于科学哲学概念，不是使用贝叶斯公式的数学先修条件。",
+      "basis": "科学哲学划界标准与概率推断在证据评价中的互补关系",
+      "conditions": "用于哲学与证据评价对话时区分「能否被推翻」与「后验概率多大」"
+    },
+    {
+      "id": "rel-regression-bayesian",
+      "from": "regression-to-mean",
+      "to": "bayesian-updating",
+      "type": "shared-mechanism",
+      "label": "共同机制",
+      "directional": false,
+      "explanation": "极端初始值含有大量随机误差时，贝叶斯后验会向更符合先验分布的方向收缩，这与回归均值在统计上共享向先验均值收缩的机制。",
+      "basis": "正态似然下贝叶斯后验是观测值与先验均值的加权平均",
+      "conditions": "先验分布与似然噪声模型大致符合真实数据生成过程"
+    },
+    {
+      "id": "rel-framing-bayesian",
+      "from": "framing-effect",
+      "to": "base-rate",
+      "type": "interdisciplinary",
+      "label": "跨域联系",
+      "directional": false,
+      "explanation": "基础比率以百分比、自然频数或相对风险不同框架呈现时，人们对其权重感受显著不同，可用自然频数格式减弱框架效应。",
+      "basis": "Gigerenzer 与 Hoffrage 关于频率格式改善贝叶斯推理的研究",
+      "conditions": "信息逻辑等价，仅呈现格式发生变化"
+    }
+  ],
+  "cases": [
+    {
+      "id": "case-seating-comfort",
+      "title": "座椅舒适度比较",
+      "summary": "跨学科教学案例：可用于讲解控制变量、混杂因素、顺序效应、测量效度等",
+      "nodeIds": [
+        "control",
+        "confounding",
+        "order-effect"
+      ]
+    }
+  ],
+  "transfers": [],
+  "lessons": [],
+  "feedbacks": [],
+  "errorTags": [],
+  "stats": {
+    "days": 0,
+    "lessons": 0,
+    "feedbacks": 0,
+    "domains": 8,
+    "nodes": 10,
+    "edges": 8,
+    "feedbackDays": 0,
+    "avgLevel": null,
+    "levelCounts": {
+      "L0": 10,
+      "L1": 0,
+      "L2": 0,
+      "L3": 0,
+      "L4": 0,
+      "L5": 0
+    },
+    "verifiedNodes": 0,
+    "independentNodes": 0,
+    "transferNodes": 0,
+    "domainsTouched": 0,
+    "errorTagCount": 0,
+    "pendingTags": 0
+  }
+}

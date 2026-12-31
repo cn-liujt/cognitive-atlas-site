@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>为什么“越加班，活越干不完”？ · Cognitive Atlas</title>
-  <meta name="description" content="Cognitive Atlas 每日一课：为什么“越加班，活越干不完”？。原型预览，100 天模拟数据。">
+  <title>父母学历与大学录取率：回归里加错一个变量，结论会怎样？ · Cognitive Atlas</title>
+  <meta name="description" content="Cognitive Atlas 每日一课：父母学历与大学录取率：回归里加错一个变量，结论会怎样？（原型预览）。">
   <meta name="theme-color" content="#F4F0E6">
   <link rel="icon" href="/preview/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/preview/assets/style.css">
@@ -15,6 +15,7 @@
   <div class="demo-ribbon" role="note">
     <span class="demo-dot" aria-hidden="true"></span>
     <span><strong>原型预览</strong> · 你看到的是 100 天模拟运行：100 节课程、100 条反馈均为虚构演示</span>
+    <a class="ribbon-switch" href="/">正式站首页 →</a>
   </div>
   <header class="site-header">
     <div class="header-inner">
@@ -30,6 +31,7 @@
         <a href="/preview/" class="active" aria-current="page">每日一课</a><a href="/preview/atlas/">知识地图</a><a href="/preview/profile/">学习档案</a><a href="/preview/archive/">课程档案</a>
       </nav>
       <span class="header-day" aria-label="模拟运行进度">第 100 天</span>
+      <a class="header-switch" href="/">正式站首页 →</a>
     </div>
   </header>
   <main id="main">
@@ -37,16 +39,18 @@
     <div class="lesson-hero-copy">
       <nav class="crumbs" aria-label="面包屑"><a href="/preview/">每日一课</a><span>/</span><a href="/preview/archive/">课程档案</a><span>/</span><span>2026-11-11</span></nav>
       <p class="eyebrow"><span>2026年11月11日 · 周三</span><i></i><span>第 50 天</span><i></i><span>历史课程</span></p>
-      <h1>为什么“越加班，活越干不完”？</h1>
-      <p class="hero-lead">项目延期，大家决定每晚多干两小时。第一周交付确实快了，第三周错误率却上去了，返工吃掉了省下的时间。如果把时间轴拉长，会看到一个带着延迟的回路。</p>
-      <div class="hero-meta"><span class="domain-chips "><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span><span class="meta-pill">纵向深入</span><span class="meta-pill">约 14 分钟</span></div>
+      <h1>父母学历与大学录取率：回归里加错一个变量，结论会怎样？</h1>
+      <p class="hero-lead">父母学历高的家庭，孩子大学录取率 78%；父母初中及以下家庭是 34%。这个差距有多少来自收入、多少来自学区与高中分层？为什么往回归里不断加变量，系数一路缩水，加到高三模拟考排名时差点归零？</p>
+      <div class="hero-meta"><span class="domain-chips "><span class="domain-chip" style="--dot:#2F7A63"><i></i>数学与科学方法</span><span class="domain-chip" style="--dot:#A34E79"><i></i>心理与认知科学</span></span><span class="meta-pill">纵向深入</span><span class="meta-pill">约 11 分钟</span></div>
     </div>
-    <aside class="node-side-card" style="--node-color:#4F5D95" aria-label="本课知识节点">
+    <aside class="node-side-card" style="--node-color:#2F7A63" aria-label="本课知识节点">
       <span class="index-card-top">本课知识节点</span>
-      <h2>反馈回路</h2>
-      <p>输出绕一圈回来，又成了下一次的输入</p>
-      <span class="domain-chips "><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span>
-      <div class="node-side-state"><span>当前 L4 · 独立应用</span><a class="text-link" href="/preview/atlas/#feedback-loop">地图 →</a></div>
+      <h2>混杂因素</h2>
+      <p>那个同时推动两件事的第三变量</p>
+      <span class="domain-chips "><span class="domain-chip" style="--dot:#2F7A63"><i></i>数学与科学方法</span><span class="domain-chip" style="--dot:#A34E79"><i></i>心理与认知科学</span></span>
+      <p class="node-side-meta">教学模式：纵向深入 · 约 11 分钟 · 学科：因果推断</p>
+      <div class="node-side-state"><span>当前 <span class="level-badge level-l4">L4 · 独立应用</span></span><a class="text-link" href="/preview/atlas/#confounding">地图 →</a></div>
+      <p class="node-side-ev">5 条模拟反馈</p>
     </aside>
   </section>
   <div class="lesson-block">
@@ -55,149 +59,115 @@
     <aside class="lesson-rail" aria-label="本节目录">
       <p class="rail-label">本节目录</p>
       <ol class="toc"><li><a href="#s01" data-toc-link="s01"><span>01</span>情境</a></li><li><a href="#s02" data-toc-link="s02"><span>02</span>直觉</a></li><li><a href="#s03" data-toc-link="s03"><span>03</span>原理</a></li><li><a href="#s04" data-toc-link="s04"><span>04</span>实验</a></li><li><a href="#s05" data-toc-link="s05"><span>05</span>迁移</a></li><li><a href="#s06" data-toc-link="s06"><span>06</span>边界</a></li><li><a href="#s07" data-toc-link="s07"><span>07</span>关联</a></li><li><a href="#s08" data-toc-link="s08"><span>08</span>思考</a></li><li><a href="#s09" data-toc-link="s09"><span>09</span>阅读</a></li></ol>
-      <p class="rail-note">约 14 分钟<br>一个概念 · 九个小节</p>
+      <p class="rail-note">约 11 分钟<br>本课专属内容 · 逐节完整保存</p>
     </aside>
     <article class="lesson-article" id="lesson-article">
       <section class="lesson-section" id="s01" data-section>
-        <header class="section-head"><span class="section-no">01</span><h2>先别急着下结论</h2></header>
-        <div class="prose">
-          <p class="lead">项目延期，大家决定每晚多干两小时。第一周交付确实快了，第三周错误率却上去了，返工吃掉了省下的时间。如果把时间轴拉长，会看到一个带着延迟的回路。</p>
-          <p>先停十秒：不查资料，凭直觉你会怎么回答标题里的问题？把答案留在心里。后面的表和图，会给你一次重新检查它的机会。</p>
-        </div>
-        <blockquote class="lesson-quote"><span>今天要练的本领</span><p>输出绕回输入时，先找延迟，再找方向。</p></blockquote>
-      </section>
-
-      <section class="lesson-section" id="s02" data-section>
-        <header class="section-head"><span class="section-no">02</span><h2>先看哪里，再比较什么？</h2></header>
-        <div class="prose"><p>空调把室温设在 26℃。传感器发现高了就制冷，低了就停。可如果温度计要过十分钟才反应过来，会发生什么？</p></div>
-        <div class="table-wrap"><table class="data-table"><thead><tr><th>读法 / 观察</th><th>实际发生了什么</th><th>先别急着推出</th></tr></thead><tbody><tr><td>温度高 → 制冷 → 温度降</td><td>负反馈把系统拉回目标</td><td>目标是稳定</td></tr><tr><td>传感器延迟十分钟</td><td>房间已经够凉了，空调还以为很热，继续吹</td><td>过冲，然后反复开关</td></tr><tr><td>麦克风靠近音箱</td><td>声音进麦克风、被放大、再被麦克风收进去</td><td>正反馈让变化不断放大</td></tr></tbody></table></div>
-        <p class="table-note">同一个“把输出送回来”的结构，可以稳住系统，也可以让系统失控，取决于方向和延迟。</p>
-      </section>
-
-      <section class="lesson-section" id="s03" data-section>
-        <header class="section-head"><span class="section-no">03</span><h2>它到底在说什么？</h2></header>
-        <div class="prose">
-          <p><strong>反馈回路</strong>，简单说：当系统的输出又回来影响下一次的输入时，就形成了反馈回路。它可能放大变化（正反馈），也可能把系统拉回某个范围（负反馈）。</p>
-          <p>反馈回路的关键不是“有反馈”三个字，而是回路的极性、强度和延迟。延迟会让系统在看不到结果时继续加码，于是出现超调与振荡；所以你看到的结果，可能来自几步之前的原因。</p>
-        </div>
-        <div class="formula-card"><span class="formula-label">把它写成一句话</span><p class="formula-expr">本期变化 = 外部输入 + 回路增益 × 上几期的输出</p><p class="formula-note">增益大、延迟长时，系统更容易在目标两侧摆动，而不是平稳停在目标上。</p></div>
-      </section>
-
-      <section class="lesson-section" id="s04" data-section>
-        <header class="section-head"><span class="section-no">04</span><h2>只改一个条件，结果会怎样？</h2></header>
-        <div class="prose"><p class="lab-prompt">把空调设定为 26℃，但温度传感器有延迟。比较延迟 0 分钟、10 分钟、30 分钟时，房间温度会怎样变化。</p></div>
-        <div class="lab-static">
-      <div class="table-wrap"><table class="data-table lab-table"><thead><tr><th>反馈延迟</th><th>系统行为</th><th>原因</th><th>干预点</th></tr></thead><tbody><tr><td>0 分钟</td><td>在 26℃附近小幅波动</td><td>制冷量能及时收住</td><td>基本无需调整</td></tr><tr><td>10 分钟</td><td>降到 24℃以下再回升，出现明显过冲</td><td>停机制动时，之前的冷量还在路上</td><td>缩短采样周期或加入提前量</td></tr><tr><td>30 分钟</td><td>大幅上下振荡，体感忽冷忽热</td><td>长期在纠正“过去的房间”</td><td>把控制器换成预测式，或改小增益</td></tr></tbody></table></div>
-      <p class="table-note">反馈越延迟，越不能只根据当前看到的结果“猛踩油门或刹车”。很多管理上的过度反应，也是同一种结构。</p>
+          <header class="section-head"><span class="section-no">01</span><h2>情境：问题从哪里冒出来</h2></header>
+          <div class="prose"><p>某市分析历年高考录取数据：「父母学历高的家庭，孩子大学录取率 78%；父母初中及以下学历的家庭，录取率 34%。」一组教育学者说：「这说明家庭文化资本起了决定作用。」另一组学者说：「不，父母学历只是代劳了家庭收入的作用。」两方吵了十年，但同一份数据里还有第三个变量没放进来：<strong>高中学校的师资分层</strong>（重点高中 vs 普通高中）。</p></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s02" data-section>
+          <header class="section-head"><span class="section-no">02</span><h2>直觉：一图三箭头：画出 A、B、C 的因果图</h2></header>
+          <div class="prose"><p>用因果图（DAG）把假设写清楚，比争论「哪个因素更重要」有效得多。比较三种 competing DAG（竞争因果图）。</p>
+<div class="table-wrap"><table class="data-table md-table"><thead><tr><th>模型代号</th><th>因果结构</th><th>直接效应对谁显著</th><th>如何判别模型</th></tr></thead><tbody><tr><td>模型 M1：文化资本主导</td><td>父母学历 → 学习氛围 → 学业成绩</td><td>控制收入后父母学历仍强预测成绩</td><td>检验「控制收入后的父母学历系数」</td></tr><tr><td>模型 M2：经济资本主导</td><td>父母学历 → 家庭收入 → 课外资源 → 成绩</td><td>收入系数大，父母学历系数在加入收入后骤降</td><td>注意：课外资源是中介，不能和收入一起乱控</td></tr><tr><td>模型 M3：学校分层混杂</td><td>重点高中入场券同时取决于学区/选拔考试与家庭教育投入</td><td>按学校层级分层后家庭系数部分保留</td><td>比较同校内部不同家庭背景学生的成绩差</td></tr></tbody></table></div>
+<blockquote class="md-quote"><p>统计显著性（p 值）不能替你选 M1 还是 M3——因果方向只能靠因果假设 + 设计来裁决，不能靠跑回归时把变量塞进去看 p 值变没变。</p></blockquote></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s03" data-section>
+          <header class="section-head"><span class="section-no">03</span><h2>原理：后门路径（backdoor path）与调整集的选择</h2></header>
+          <div class="prose"><p>从「父母学历 A」到「大学录取 B」之间，所有<strong>以指向 A 的箭头开头</strong>的非因果路径都叫<strong>后门路径</strong>（backdoor paths）。混杂 bias 正是通过敞开的后门路径流进来的伪相关。 用线性近似理解「系数塌缩」：</p>
+<ul><li>原始单变量回归：hatβ<sub>A</sub> = +0.44（录取概率差 44 个百分点）。</li><li>加入家庭收入后：hatβ<sub>A</sub> 降到 +0.21，收入系数显著——说明原先 0.44 里约 23 个百分点其实来自与学历绑定的收入。</li><li>再加入「是否在重点高中」：hatβ<sub>A</sub> 进一步降到 +0.09。</li></ul>
+<p>但这里有一个经典陷阱叫<strong>过度控制偏差（overcontrol bias）</strong>：如果你把「孩子高三模拟考排名」也放进回归，模拟考成绩本身是<strong>家庭背景影响录取的中介结果</strong>（M 在 A→B 路径上）。把中介控制掉，hatβ<sub>A</sub> 被压到 +0.01，你就错误地宣布「父母学历根本不影响孩子上大学」！</p></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s04" data-section>
+          <header class="section-head"><span class="section-no">04</span><h2>实验：实验：逐一加入变量，看回归系数的消长</h2></header>
+          <div class="prose"><p>下表是一项模拟回归结果，逐步把候选变量加入模型。观察每一步「父母高学历」回归系数的变化，指出哪一次加入变量属于「消除混杂」，哪一次属于「错误控制中介」。 判断标准只有一个：新加入的变量是 A 的「原因/上游共因」，还是 A 造成的「下游结果」？</p></div>
+          <div class="lab-static">
+      <div class="table-wrap"><table class="data-table lab-table"><thead><tr><th>模型步骤</th><th>模型中控制了的变量</th><th>父母高学历系数</th><th>这一步在做什么</th></tr></thead><tbody><tr><td>模型 0</td><td>仅控制年份</td><td>+0.44</td><td>粗关联，包含所有后门路径</td></tr><tr><td>模型 1</td><td>+ 家庭年收入、父母年龄、城乡</td><td>+0.28</td><td>堵住部分社会人口学混杂后门</td></tr><tr><td>模型 2</td><td>+ 学区质量、初中入学摇号结果</td><td>+0.19</td><td>初中摇号近似随机，学区部分属混杂</td></tr><tr><td>模型 3</td><td>+ 高三模拟考排名、课外补习小时数</td><td>+0.04</td><td>过度控制！这两个是家庭背景影响成绩的中介/下游变量</td></tr></tbody></table></div>
+      <p class="table-note">看到模型 3 系数掉到 0.04 就宣布「家庭背景毫无作用」，是典型的把因果管道堵死后反过来说水不存在。报告因果效应必须明确说明估计的是「总效应」还是「直接效应」。</p>
     </div>
-      </section>
-
-      <section class="lesson-section" id="s05" data-section>
-        <header class="section-head"><span class="section-no">05</span><h2>离开原场景，还能用在哪？</h2></header>
-        <div class="transfer-grid">
-    <article class="transfer-card">
-      <span class="transfer-no">案例 1</span>
-      <h3>孩子哭就立刻给糖：这是安慰，还是一条正反馈？</h3>
-      <dl class="transfer-dl">
-        <div><dt>要做的决定</dt><dd>要不要用即时奖励来停止眼前的哭闹？</dd></div>
-        <div><dt>手里的证据</dt><dd>哭闹 → 给糖 → 停止哭闹（大人被奖励）→ 下一次哭得更久，以期待同样的回应。</dd></div>
-        <div><dt>能迁移的部分</dt><dd>看参与者各自被什么结果强化，而不只看单一行为。</dd></div>
-        <div class="transfer-limit"><dt>不能照搬的部分</dt><dd>不是所有哭闹都是操纵；要区分真实需求、发育阶段和偶然强化，不能机械套回路。</dd></div>
-      </dl>
-    </article>
-    <article class="transfer-card">
-      <span class="transfer-no">案例 2</span>
-      <h3>加班越多，交付越慢：团队里的“延迟负反馈”</h3>
-      <dl class="transfer-dl">
-        <div><dt>要做的决定</dt><dd>要不要靠继续加人来赶上延期？</dd></div>
-        <div><dt>手里的证据</dt><dd>短期加班提高产出；几周后疲劳让返工和错误上升，沟通成本随新人增加，交付更慢。</dd></div>
-        <div><dt>能迁移的部分</dt><dd>在回路里加入延迟，就会发现“现在有效的办法”可能在几步之后反噬。</dd></div>
-        <div class="transfer-limit"><dt>不能照搬的部分</dt><dd>反馈回路图只是帮助提问，不能替代对具体团队瓶颈的测量；增益和延迟都要用数据校准。</dd></div>
-      </dl>
-    </article>
-  </div>
-      </section>
-
-      <section class="lesson-section" id="s06" data-section>
-        <header class="section-head"><span class="section-no">06</span><h2>哪些说法看似成立，证据却不够？</h2></header>
-        <div class="table-wrap"><table class="data-table boundary-table"><thead><tr><th>一个看似成立的判断</th><th>还缺什么证据</th><th>先补哪一步</th></tr></thead><tbody><tr><td>系统中只要有反馈，就会稳定</td><td>正反馈会放大偏离，负反馈也要看延迟和强度</td><td>先判断回路方向和延迟，而不是见到“反馈”就放心</td></tr><tr><td>结果不好，说明最近的那个动作错了</td><td>输出可能是几步之前累积起来的效果</td><td>把时间轴拉长，找回路在哪一步转弯</td></tr><tr><td>增加更多指标就能让团队自我纠正</td><td>指标被当成目标后，人会适应指标，而不是适应真实目标</td><td>指标要成对使用，并检查它是否改变了原本的行为激励</td></tr></tbody></table></div>
-    <div class="counter-card">
-      <span class="counter-label">换个条件想一想</span>
-      <p>一家公司发现客户投诉多，便要求“投诉必须在 24 小时内关闭”。投诉关闭率立刻上去了，但客服开始劝客户撤诉、绕过投诉分类。原本用于纠正问题的回路，被一个单点指标改造成了“让数字好看”的回路。</p>
-    </div>
-      </section>
-
-      <section class="lesson-section" id="s07" data-section>
-        <header class="section-head"><span class="section-no">07</span><h2>把它放回知识地图</h2></header>
-        <ul class="related-list"><li class="related-item">
-      <div class="related-chain" aria-label="从本节点出发"><span class="rel-node rel-home">反馈回路</span><span class="rel-badge">组成</span><span class="rel-node">信号与噪声</span></div>
-      <p>前者是后者结构中的一块。</p>
-      <a class="text-link" href="/preview/atlas/#signal-noise" data-node-link="signal-noise">在地图中查看「信号与噪声」→</a>
-    </li><li class="related-item">
-      <div class="related-chain" aria-label="指向本节点"><span class="rel-node">网络效应</span><span class="rel-badge">应用</span><span class="rel-node rel-home">反馈回路</span></div>
-      <p>把前者的方法带进后者的具体问题里。</p>
-      <a class="text-link" href="/preview/atlas/#network-effects" data-node-link="network-effects">在地图中查看「网络效应」→</a>
-    </li><li class="related-item">
-      <div class="related-chain" aria-label="指向本节点"><span class="rel-node">抽象与分层</span><span class="rel-badge">先修</span><span class="rel-node rel-home">反馈回路</span></div>
-      <p>前者是理解后者的基础，但不是唯一入口。</p>
-      <a class="text-link" href="/preview/atlas/#abstraction" data-node-link="abstraction">在地图中查看「抽象与分层」→</a>
-    </li><li class="related-item">
-      <div class="related-chain" aria-label="指向本节点"><span class="rel-node">渐进负荷</span><span class="rel-badge">关联</span><span class="rel-node rel-home">反馈回路</span></div>
-      <p>两个概念经常互相提醒；连线不代表固定学习顺序。</p>
-      <a class="text-link" href="/preview/atlas/#load" data-node-link="load">在地图中查看「渐进负荷」→</a>
-    </li></ul>
-    <p class="table-note">这些连线表示知识之间的关系或迁移方向，不是必须依次走完的路线，也不表示你已经掌握相邻节点。</p>
-      </section>
-
-      <section class="lesson-section" id="s08" data-section>
-        <header class="section-head"><span class="section-no">08</span><h2>任选一个问题，或者带着自己的例子来</h2></header>
-        <ol class="question-list"><li><span class="question-tag">解释</span><p>找一件你最近“越纠正越糟”的小事：是反馈方向错了，还是结果回来得太晚？</p></li><li><span class="question-tag">迁移</span><p>一个团队用“代码行数”衡量生产力。请画出它可能带来的两个反馈回路，一个正向、一个负向。</p></li><li><span class="question-tag">挑战</span><p>如果空调的传感器有延迟，你会把目标温度设得更低、调小制冷强度，还是换一种控制方式？为什么？</p></li></ol>
-        <p class="table-note">问题不要求提交，也没有标准答案。你可以带着自己的例子回到下一课。</p>
-      </section>
-
-      <section class="lesson-section" id="s09" data-section>
-        <header class="section-head"><span class="section-no">09</span><h2>再往前走一步</h2></header>
-        <ol class="source-list"><li>
-    <span class="source-glyph" aria-hidden="true">↗</span>
-    <div><span class="source-text">Donella Meadows, Thinking in Systems (2008) · 第 1–2 章</span>
-    <p>看存量、流量、反馈回路和延迟如何构成系统的基本行为。</p></div>
-  </li><li>
-    <span class="source-glyph" aria-hidden="true">↗</span>
-    <div><span class="source-text">Donella Meadows, Thinking in Systems (2008) · 第 5–6 章</span>
-    <p>重点看“系统杠杆点”和“时间延迟”两节，回看空调例子。</p></div>
-  </li></ol>
-    <p class="table-note">来源用于核对与继续阅读；课文不跳转也能独立学完。模拟数据中的数值是推演示例，不是文献原数据。</p>
-      </section>
+          
+        </section>
+<section class="lesson-section" id="s05" data-section>
+          <header class="section-head"><span class="section-no">05</span><h2>迁移：因果推断在公共政策与流行病学中的应用</h2></header>
+          <div class="prose"><h3>案例 1：政策评估：放宽落户限制是否提升城市创新能力</h3>
+<ul><li><strong>要做的决定</strong>：城市政府是否应根据「已放宽落户城市专利数更高」出台全面落户新政？</li><li><strong>手里的证据</strong>：放宽落户的多是原本制造业基础强、经济增速快的城市，政策选择本身不随机（内生政策选择偏误）。</li><li><strong>能迁移的部分</strong>：寻找与政策出台相关、但不直接作用于专利数的工具变量，或利用政策分批推行的准自然实验。</li><li><strong>不能照搬的部分</strong>：工具变量必须满足排他性约束（只能经由落户政策影响专利），若政策试点同时捆绑了财政补贴则约束不成立。</li></ul>
+<h3>案例 2：流行病学：职业暴露与肺癌</h3>
+<ul><li><strong>要做的决定</strong>：某化工厂工人肺癌率偏高，是否归咎于车间粉尘而非吸烟？</li><li><strong>手里的证据</strong>：工人中吸烟者比例（62%）远高于周边社区居民（28%），且工种与吸烟率在车间之间相关。</li><li><strong>能迁移的部分</strong>：把工种分层并单独校正吸烟包年数（pack-years），同时评估粉尘暴露的独立剂量-反应关系。</li><li><strong>不能照搬的部分</strong>：若吸烟史主要靠回忆自报，存在回忆偏差与错误分类，残余混杂无法彻底消除。</li></ul></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s06" data-section>
+          <header class="section-head"><span class="section-no">06</span><h2>边界：进阶边界：工具变量与阴性对照</h2></header>
+          <div class="prose"><div class="table-wrap"><table class="data-table md-table"><thead><tr><th>一个看似成立的判断</th><th>它缺了什么证据</th><th>先补哪一步</th></tr></thead><tbody><tr><td>把所有能测到的变量全放进多元回归</td><td>会引入对撞偏差与中介过度控制</td><td>先画 DAG，只调整「调整集」里的后门变量</td></tr><tr><td>p 值大于 0.05 就说明该混杂不存在</td><td>小样本检验效能不足会漏掉真实混杂</td><td>看效应量变化（系数差多少）而非只看 p 值</td></tr><tr><td>调整变量越多，估计就越接近真实因果</td><td>变量多反而增加过拟合与误差传播</td><td>报告预设调整集（pre-specified adjustment set）</td></tr></tbody></table></div>
+<p>对撞偏差（collider bias）在科研筛选里尤其隐蔽：假设「考上某名校」同时由「智商」和「刻苦程度」决定，那么在「已被名校录取的学生」这个样本内部（按是否考上分层），智商和刻苦会呈现负相关——你会误以为「越聪明的人越懒」。按 A 和 B 的共同结果分组，等于人为开了一扇原本关着的后门。</p></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s07" data-section>
+          <header class="section-head"><span class="section-no">07</span><h2>关联：深入理论后串起的图谱关系</h2></header>
+          <div class="prose"><p>这节课把「混杂因素」与「可证伪性」「论证结构」连了起来：画出 DAG 就是把自己的因果假设写成可以被数据反驳的形式；而「抽样偏差」中的对撞偏差提醒我们，样本的入选机制本身就是图上的节点。在地图里你还可以看「基础比率」与「贝叶斯更新」，理解为什么在调整概率时先验和似然同样需要结构假设。</p></div>
+          
+          <div class="article-related-links"><h3>相关节点跳转</h3><ul class="related-list"><li class="related-item compact-related">
+      <div class="related-chain"><span class="rel-badge">对比</span><a class="text-link" href="/preview/atlas/#control">在知识地图中查看「控制变量」→</a></div>
+      <p class="related-exp">控制变量强调在比较中主动固定或平衡非目标条件，混杂因素则提醒哪个未平衡的第三变量正在同时推动原因与结果；前者是操作手段，后者是要识别的偏倚来源，混在一起会把“锁死变量”误当成目的本身。</p>
+    </li><li class="related-item compact-related">
+      <div class="related-chain"><span class="rel-badge">共同机制</span><a class="text-link" href="/preview/atlas/#sampling">在知识地图中查看「抽样偏差」→</a></div>
+      <p class="related-exp">混杂偏差与抽样偏差都源于“进入比较”的机制不中性：前者是两组在第三变量上分布不均破坏内部可比性，后者是样本进入调查的概率不均破坏外部代表性，仅靠增大样本量都无法消除。</p>
+    </li></ul></div>
+        </section>
+<section class="lesson-section" id="s08" data-section>
+          <header class="section-head"><span class="section-no">08</span><h2>思考：把本课的角度用在三个追问上</h2></header>
+          <div class="prose"><ol><li><strong>解释</strong>：什么是后门路径？用「喝咖啡 A → 心脏病 B，吸烟 C」画出一条后门路径并指出箭头方向。</li><li><strong>迁移</strong>：为什么把「高三模拟考排名」放进「父母学历 → 大学录取」的回归里会造成过度控制偏差？</li><li><strong>挑战</strong>：用「被名校录取」解释对撞偏差：为什么在全体学生中智商与勤奋正相关，在被录取者中却可能变负？</li></ol></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s09" data-section>
+          <header class="section-head"><span class="section-no">09</span><h2>阅读：阅读重点：因果阶梯与干预</h2></header>
+          <div class="prose"><p>精读 Judea Pearl《The Book of Why》第 1–3 章。重点理解作者反复追问的一个问题：「为什么有些问题机器跑再多数据也算不出因果？」答案在于数据只记录联合分布 P(A,B,C)，而因果效应取决于干预分布 P(B | do(A))——只有当你知道因果图结构（或做随机实验断开 A 的入边），两者之间的关系才可识别。</p>
+<ul><li>Judea Pearl &amp; Dana Mackenzie, The Book of Why (2018) · 导论与第 1–3 章：用“因果阶梯”和简单的因果图，理解为什么相关不等于因果。</li><li>Daniel Kahneman, Thinking, Fast and Slow (2011) · 第 16 章 Causes Trump Statistics：看一个典型的“把相关误读为因果”的例子，以及人们为何偏爱因果故事。</li></ul>
+<blockquote class="md-quote"><p>来源用于核对与继续阅读；本课实验数值为教学推演示例，用来验证逻辑而非替代原始文献数据。</p></blockquote></div>
+          
+          
+        </section>
     </article>
   </div>
   </div>
   <section class="after-feedback" aria-labelledby="after-feedback-title">
     <div class="after-feedback-head">
       <div>
-        <p class="eyebrow">本课之后的反馈</p>
-        <h2 id="after-feedback-title">一次学习，留下了一条可回查的证据</h2>
+        <p class="eyebrow">本课之后的模拟反馈</p>
+        <h2 id="after-feedback-title">一次模拟学习留下的记录</h2>
       </div>
-      <span class="pending-pill">模拟反馈 · 错因 AI 归纳待确认</span>
+      <span class="pending-pill">模拟反馈 · 以上均为虚构演示</span>
     </div>
     <div class="after-feedback-body">
       <div class="after-feedback-main">
-        <p class="after-summary">借提示能完成一次应用，能解释空调为什么忽冷忽热，只是换成组织里的加班问题就找不到回路边界了。</p>
-        <p class="after-next"><span>下一步想试试</span>看到一个激励方案，问：被奖励的指标和真正想要的结果是同一个回路吗？</p>
+        <p class="after-section-label">AI 整理摘要</p>
+        <p class="after-summary">借提示能完成一次应用，能识别出咖啡例子里吸烟分布不同，分组以后仍会急着下绝对结论。</p>
+        <p class="after-section-label">下一次建议</p>
+        <p class="after-next">下次看到“越…越…”的说法，先写下一个可能同时影响两边的第三变量。</p>
+        <p class="after-raw-note">模拟演示数据：不存在真实用户邮件；用户原始表达若真实存在也不会被 AI 摘要覆盖。</p>
       </div>
       <dl class="after-meta">
-        <div><dt>知识节点</dt><dd><a class="text-link" href="/preview/atlas/#feedback-loop">反馈回路</a></dd></div>
-        <div><dt>学习表现</dt><dd>辅助应用 · 辅助下完成</dd></div>
-        <div><dt>掌握等级</dt><dd><span class="level-move"><span>L2</span><b>→</b><strong>L3</strong></span></dd></div>
-        <div><dt>错因标签</dt><dd><span class="tag-pill">忽略样本与波动</span></dd></div>
+        <div><dt>知识节点</dt><dd><a class="text-link" href="/preview/atlas/#confounding">混杂因素</a></dd></div>
+        <div><dt>学习表现</dt><dd>辅助应用 · 辅助下完成 · AI 辅助：明显辅助</dd></div>
+        <div><dt>掌握等级</dt><dd><a class="level-move" href="/preview/profile/#ev-126551e0e5bc06a3"><span>L2</span><b>→</b><strong>L3</strong></a><small class="judgment-note">模拟判断：学习依据为「辅助应用」、表现为「辅助下完成」，等级数字与依据匹配规则成立，由 L2 理解原理 调整为 L3 辅助应用。本条为虚构演示反馈。</small></dd></div>
+        <div><dt>错因标签</dt><dd><span class="tag-pill">单次观察下结论</span><small class="tag-state">模拟待确认</small></dd></div>
         <div><dt>记录时间</dt><dd>2026年11月11日 · 周三 21:44</dd></div>
-        <div><dt>证据编号</dt><dd><code>ev-64e803e0f3668e0e</code></dd></div>
+        <div><dt>证据编号</dt><dd><code>ev-126551e0e5bc06a3</code></dd></div>
       </dl>
     </div>
-    <a class="after-archive-link" href="/preview/profile/#history">在学习档案中查看这条记录 →</a>
+    <a class="after-archive-link" href="/preview/profile/#ev-126551e0e5bc06a3">在学习档案中查看这条证据 →</a>
   </section>
   <nav class="lesson-pager" aria-label="课程翻页">
-    <a class="pager-prev" href="/preview/lessons/2026-11-10.html"><span>← 上一课 · 11.10</span><strong>网站偶发白屏：怎样用一步切开前端和后端？</strong></a>
-    <a class="pager-next" href="/preview/lessons/2026-11-12.html"><span>下一课 · 11.12 →</span><strong>分组以后，结论为什么会翻脸？</strong></a>
+    <a class="pager-prev" href="/preview/lessons/2026-11-10.html"><span>← 上一课 · 11.10</span><strong>为什么“越加班，活越干不完”？</strong></a>
+    <a class="pager-next" href="/preview/lessons/2026-11-12.html"><span>下一课 · 11.12 →</span><strong>读了一半的在职研究生不喜欢，还要不要继续交学费？</strong></a>
   </nav>
   </main>
   <footer class="site-footer">

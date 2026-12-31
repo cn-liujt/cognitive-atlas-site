@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>空调为什么会忽冷忽热？一个延迟反馈的经典现场 · Cognitive Atlas</title>
-  <meta name="description" content="Cognitive Atlas 每日一课：空调为什么会忽冷忽热？一个延迟反馈的经典现场。原型预览，100 天模拟数据。">
+  <meta name="description" content="Cognitive Atlas 每日一课：空调为什么会忽冷忽热？一个延迟反馈的经典现场（原型预览）。">
   <meta name="theme-color" content="#F4F0E6">
   <link rel="icon" href="/preview/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/preview/assets/style.css">
@@ -15,6 +15,7 @@
   <div class="demo-ribbon" role="note">
     <span class="demo-dot" aria-hidden="true"></span>
     <span><strong>原型预览</strong> · 你看到的是 100 天模拟运行：100 节课程、100 条反馈均为虚构演示</span>
+    <a class="ribbon-switch" href="/">正式站首页 →</a>
   </div>
   <header class="site-header">
     <div class="header-inner">
@@ -30,6 +31,7 @@
         <a href="/preview/" class="active" aria-current="page">每日一课</a><a href="/preview/atlas/">知识地图</a><a href="/preview/profile/">学习档案</a><a href="/preview/archive/">课程档案</a>
       </nav>
       <span class="header-day" aria-label="模拟运行进度">第 100 天</span>
+      <a class="header-switch" href="/">正式站首页 →</a>
     </div>
   </header>
   <main id="main">
@@ -39,14 +41,16 @@
       <p class="eyebrow"><span>2026年10月3日 · 周六</span><i></i><span>第 11 天</span><i></i><span>历史课程</span></p>
       <h1>空调为什么会忽冷忽热？一个延迟反馈的经典现场</h1>
       <p class="hero-lead">设定 26℃，房间却冻得人找外套，过一会儿又热回来。空调没坏，温度计也没坏。问题出在“看到结果”和“采取行动”之间的那十分钟。</p>
-      <div class="hero-meta"><span class="domain-chips "><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span><span class="meta-pill">纵向深入</span><span class="meta-pill">约 15 分钟</span></div>
+      <div class="hero-meta"><span class="domain-chips "><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>数学与科学方法</span></span><span class="meta-pill">自由探索</span><span class="meta-pill">约 15 分钟</span></div>
     </div>
     <aside class="node-side-card" style="--node-color:#4F5D95" aria-label="本课知识节点">
       <span class="index-card-top">本课知识节点</span>
       <h2>反馈回路</h2>
       <p>输出绕一圈回来，又成了下一次的输入</p>
-      <span class="domain-chips "><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span>
-      <div class="node-side-state"><span>当前 L4 · 独立应用</span><a class="text-link" href="/preview/atlas/#feedback-loop">地图 →</a></div>
+      <span class="domain-chips "><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>数学与科学方法</span></span>
+      <p class="node-side-meta">教学模式：自由探索 · 约 15 分钟 · 学科：控制理论</p>
+      <div class="node-side-state"><span>当前 <span class="level-badge level-l4">L4 · 独立应用</span></span><a class="text-link" href="/preview/atlas/#feedback-loop">地图 →</a></div>
+      <p class="node-side-ev">5 条模拟反馈</p>
     </aside>
   </section>
   <div class="lesson-block">
@@ -55,145 +59,114 @@
     <aside class="lesson-rail" aria-label="本节目录">
       <p class="rail-label">本节目录</p>
       <ol class="toc"><li><a href="#s01" data-toc-link="s01"><span>01</span>情境</a></li><li><a href="#s02" data-toc-link="s02"><span>02</span>直觉</a></li><li><a href="#s03" data-toc-link="s03"><span>03</span>原理</a></li><li><a href="#s04" data-toc-link="s04"><span>04</span>实验</a></li><li><a href="#s05" data-toc-link="s05"><span>05</span>迁移</a></li><li><a href="#s06" data-toc-link="s06"><span>06</span>边界</a></li><li><a href="#s07" data-toc-link="s07"><span>07</span>关联</a></li><li><a href="#s08" data-toc-link="s08"><span>08</span>思考</a></li><li><a href="#s09" data-toc-link="s09"><span>09</span>阅读</a></li></ol>
-      <p class="rail-note">约 15 分钟<br>一个概念 · 九个小节</p>
+      <p class="rail-note">约 15 分钟<br>本课专属内容 · 逐节完整保存</p>
     </aside>
     <article class="lesson-article" id="lesson-article">
       <section class="lesson-section" id="s01" data-section>
-        <header class="section-head"><span class="section-no">01</span><h2>先别急着下结论</h2></header>
-        <div class="prose">
-          <p class="lead">设定 26℃，房间却冻得人找外套，过一会儿又热回来。空调没坏，温度计也没坏。问题出在“看到结果”和“采取行动”之间的那十分钟。</p>
-          <p>先停十秒：不查资料，凭直觉你会怎么回答标题里的问题？把答案留在心里。后面的表和图，会给你一次重新检查它的机会。</p>
-        </div>
-        <blockquote class="lesson-quote"><span>今天要练的本领</span><p>输出绕回输入时，先找延迟，再找方向。</p></blockquote>
-      </section>
-
-      <section class="lesson-section" id="s02" data-section>
-        <header class="section-head"><span class="section-no">02</span><h2>先看哪里，再比较什么？</h2></header>
-        <div class="prose"><p>空调把室温设在 26℃。传感器发现高了就制冷，低了就停。可如果温度计要过十分钟才反应过来，会发生什么？</p></div>
-        <div class="table-wrap"><table class="data-table"><thead><tr><th>读法 / 观察</th><th>实际发生了什么</th><th>先别急着推出</th></tr></thead><tbody><tr><td>温度高 → 制冷 → 温度降</td><td>负反馈把系统拉回目标</td><td>目标是稳定</td></tr><tr><td>传感器延迟十分钟</td><td>房间已经够凉了，空调还以为很热，继续吹</td><td>过冲，然后反复开关</td></tr><tr><td>麦克风靠近音箱</td><td>声音进麦克风、被放大、再被麦克风收进去</td><td>正反馈让变化不断放大</td></tr></tbody></table></div>
-        <p class="table-note">同一个“把输出送回来”的结构，可以稳住系统，也可以让系统失控，取决于方向和延迟。</p>
-      </section>
-
-      <section class="lesson-section" id="s03" data-section>
-        <header class="section-head"><span class="section-no">03</span><h2>它到底在说什么？</h2></header>
-        <div class="prose">
-          <p><strong>反馈回路</strong>，简单说：当系统的输出又回来影响下一次的输入时，就形成了反馈回路。它可能放大变化（正反馈），也可能把系统拉回某个范围（负反馈）。</p>
-          <p>反馈回路的关键不是“有反馈”三个字，而是回路的极性、强度和延迟。延迟会让系统在看不到结果时继续加码，于是出现超调与振荡；所以你看到的结果，可能来自几步之前的原因。</p>
-        </div>
-        <div class="formula-card"><span class="formula-label">把它写成一句话</span><p class="formula-expr">本期变化 = 外部输入 + 回路增益 × 上几期的输出</p><p class="formula-note">增益大、延迟长时，系统更容易在目标两侧摆动，而不是平稳停在目标上。</p></div>
-      </section>
-
-      <section class="lesson-section" id="s04" data-section>
-        <header class="section-head"><span class="section-no">04</span><h2>只改一个条件，结果会怎样？</h2></header>
-        <div class="prose"><p class="lab-prompt">把空调设定为 26℃，但温度传感器有延迟。比较延迟 0 分钟、10 分钟、30 分钟时，房间温度会怎样变化。</p></div>
-        <div class="lab-static">
-      <div class="table-wrap"><table class="data-table lab-table"><thead><tr><th>反馈延迟</th><th>系统行为</th><th>原因</th><th>干预点</th></tr></thead><tbody><tr><td>0 分钟</td><td>在 26℃附近小幅波动</td><td>制冷量能及时收住</td><td>基本无需调整</td></tr><tr><td>10 分钟</td><td>降到 24℃以下再回升，出现明显过冲</td><td>停机制动时，之前的冷量还在路上</td><td>缩短采样周期或加入提前量</td></tr><tr><td>30 分钟</td><td>大幅上下振荡，体感忽冷忽热</td><td>长期在纠正“过去的房间”</td><td>把控制器换成预测式，或改小增益</td></tr></tbody></table></div>
-      <p class="table-note">反馈越延迟，越不能只根据当前看到的结果“猛踩油门或刹车”。很多管理上的过度反应，也是同一种结构。</p>
+          <header class="section-head"><span class="section-no">01</span><h2>情境：问题从哪里冒出来</h2></header>
+          <div class="prose"><p>家里客厅空调设定 26℃。可你晚上的体感是：刚躺下冻得盖被子，一小时后热醒一身汗，再过半小时又被冷风吹醒——温度像坐过山车一样在 22℃ 到 30℃ 之间来回摆，就是停不在 26℃。你怀疑空调坏了找师傅来修，师傅量了压缩机、看了制冷剂都说没问题，最后只说了一句：「它没问题，是『反应太迟钝』加上『下手太狠』。」<strong>为什么一台设备完全正常，却会在目标值两侧反复振荡，就是稳不下来？</strong></p></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s02" data-section>
+          <header class="section-head"><span class="section-no">02</span><h2>直觉：画一个圈：你的动作绕回来改变了什么输入</h2></header>
+          <div class="prose"><p>反馈回路（Feedback loop）指的是系统输出经过某种通道回流，反过来影响系统自身的后续输入或行为。先拆开回路的四个零件。</p>
+<div class="table-wrap"><table class="data-table md-table"><thead><tr><th>回路零件</th><th>在这台空调里对应什么</th><th>它的特性参数</th><th>出问题时会怎样</th></tr></thead><tbody><tr><td>目标值（setpoint）</td><td>遥控器设定的 26℃</td><td>目标温度固定不变</td><td>人频繁改设定温度也会制造人为扰动</td></tr><tr><td>传感器测量（感知输出）</td><td>内机回风口温度探头</td><td>测量位置离出风口近、有响应滞后</td><td>探头测的是冷风直吹温度，比房间中央真实温度偏低</td></tr><tr><td>比较与控制器（纠错动作）</td><td>温控逻辑：温度 &gt;26℃ 压缩机满负荷制冷，≤25℃ 停机</td><td>纠错增益大（一开就是最大风量/压缩机满转）</td><td>「非冷即停」的开关式猛控而不是平滑微调</td></tr><tr><td>反馈通道延迟（系统惯性）</td><td>房间空气和墙体混合变热/变冷需要 10–15 分钟</td><td><strong>延迟 10–15 分钟</strong></td><td>控制器看不到「制冷其实已经开始生效但还没传到探头」</td></tr></tbody></table></div>
+<blockquote class="md-quote"><p>核心病因：因为延迟长，房间明明已经在降温，控制器却还没收到反馈，继续猛制冷；等它终于停手，冷量已经「超发」到了 22℃。</p></blockquote></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s03" data-section>
+          <header class="section-head"><span class="section-no">03</span><h2>原理：负反馈与正反馈：方向比名字更重要</h2></header>
+          <div class="prose"><p>很多人一听到「反馈」就以为是「自我纠正、越调越稳」，这是最大的误解——<strong>负反馈（negative feedback）才有抵消偏差、趋向稳定的方向，正反馈（positive feedback）则是放大偏差、越走越远</strong>。而且即便是负反馈，也不保证稳定！ 为什么负反馈会振荡？看两个关键参数：</p>
+<ul><li><strong>回路增益（loop gain）</strong>：误差 1℃ 时系统使出多大力纠正？增益越大，每一步纠得越猛（本课公式：本期变化 = 外部输入 + 回路增益 × 上几期的输出）。</li><li><strong>反馈延迟（delay）</strong>：动作做出去以后，多久才能在测量端看到效果？延迟越长，控制器越容易在「旧信息」的基础上继续过度反应。</li></ul>
+<p>把「高增益 + 长延迟」放一起，就像洗澡调水温：热水器出热水有 8 秒管道延迟，你觉得水冷就把热水阀猛开到最大，8 秒后滚烫的水冲出来烫得你跳脚又猛关冷水阀——<strong>振荡的根源往往不在人笨，而在系统延迟与高增益的组合</strong>。</p></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s04" data-section>
+          <header class="section-head"><span class="section-no">04</span><h2>实验：实验：调整回路增益/延迟参数看温度曲线摆幅</h2></header>
+          <div class="prose"><p>下表模拟同一台空调在三种控制策略下的室温轨迹（初始室温 31℃，目标 26℃）。对比「猛开猛停 + 长延迟」与「变频平滑小步调节」的第 15、30、45 分钟室温。 注意第 1 列（传统开关式）：第 15 分钟降到 25.5 还在吹（余冷惯性），第 30 分钟跌到 22.8，然后开始反弹回 29.5——振幅衰减很慢。第 3 列变频小步微调则迅速收敛到 26 附近。</p></div>
+          <div class="lab-static">
+      <div class="table-wrap"><table class="data-table lab-table"><thead><tr><th>时间（分钟）</th><th>策略 A：猛制冷 + 10 分钟延迟（增益高）</th><th>策略 B：缩短延迟到 3 分钟（探头放房间中央+风机柔风）</th><th>策略 C：变频连续微调（低增益平滑纠错）</th></tr></thead><tbody><tr><td>第 0 分钟</td><td>31.0 ℃</td><td>31.0 ℃</td><td>31.0 ℃</td></tr><tr><td>第 15 分钟</td><td>25.2 ℃（仍全力吹冷）</td><td>26.6 ℃（已提前减速）</td><td>26.7 ℃</td></tr><tr><td>第 30 分钟</td><td><strong>22.8 ℃（过冲超调 3.2℃）</strong></td><td>25.8 ℃</td><td>26.1 ℃</td></tr><tr><td>第 45 分钟</td><td><strong>29.6 ℃（反弹过冲）</strong></td><td>26.1 ℃</td><td>26.0 ℃</td></tr><tr><td>第 60 分钟</td><td>23.9 ℃（仍在 22.5–30℃ 间振荡）</td><td>25.9 ℃（振幅收敛到 ±0.2℃）</td><td>26.0 ℃（基本锁定目标）</td></tr></tbody></table></div>
+      <p class="table-note">解决振荡通常有两条路：降低控制增益（动作温柔点，变频小步慢调）或缩短反馈延迟（传感器放对位置、提高响应频率）。两者都不需要换压缩机。</p>
     </div>
-      </section>
-
-      <section class="lesson-section" id="s05" data-section>
-        <header class="section-head"><span class="section-no">05</span><h2>离开原场景，还能用在哪？</h2></header>
-        <div class="transfer-grid">
-    <article class="transfer-card">
-      <span class="transfer-no">案例 1</span>
-      <h3>孩子哭就立刻给糖：这是安慰，还是一条正反馈？</h3>
-      <dl class="transfer-dl">
-        <div><dt>要做的决定</dt><dd>要不要用即时奖励来停止眼前的哭闹？</dd></div>
-        <div><dt>手里的证据</dt><dd>哭闹 → 给糖 → 停止哭闹（大人被奖励）→ 下一次哭得更久，以期待同样的回应。</dd></div>
-        <div><dt>能迁移的部分</dt><dd>看参与者各自被什么结果强化，而不只看单一行为。</dd></div>
-        <div class="transfer-limit"><dt>不能照搬的部分</dt><dd>不是所有哭闹都是操纵；要区分真实需求、发育阶段和偶然强化，不能机械套回路。</dd></div>
-      </dl>
-    </article>
-    <article class="transfer-card">
-      <span class="transfer-no">案例 2</span>
-      <h3>加班越多，交付越慢：团队里的“延迟负反馈”</h3>
-      <dl class="transfer-dl">
-        <div><dt>要做的决定</dt><dd>要不要靠继续加人来赶上延期？</dd></div>
-        <div><dt>手里的证据</dt><dd>短期加班提高产出；几周后疲劳让返工和错误上升，沟通成本随新人增加，交付更慢。</dd></div>
-        <div><dt>能迁移的部分</dt><dd>在回路里加入延迟，就会发现“现在有效的办法”可能在几步之后反噬。</dd></div>
-        <div class="transfer-limit"><dt>不能照搬的部分</dt><dd>反馈回路图只是帮助提问，不能替代对具体团队瓶颈的测量；增益和延迟都要用数据校准。</dd></div>
-      </dl>
-    </article>
-  </div>
-      </section>
-
-      <section class="lesson-section" id="s06" data-section>
-        <header class="section-head"><span class="section-no">06</span><h2>哪些说法看似成立，证据却不够？</h2></header>
-        <div class="table-wrap"><table class="data-table boundary-table"><thead><tr><th>一个看似成立的判断</th><th>还缺什么证据</th><th>先补哪一步</th></tr></thead><tbody><tr><td>系统中只要有反馈，就会稳定</td><td>正反馈会放大偏离，负反馈也要看延迟和强度</td><td>先判断回路方向和延迟，而不是见到“反馈”就放心</td></tr><tr><td>结果不好，说明最近的那个动作错了</td><td>输出可能是几步之前累积起来的效果</td><td>把时间轴拉长，找回路在哪一步转弯</td></tr><tr><td>增加更多指标就能让团队自我纠正</td><td>指标被当成目标后，人会适应指标，而不是适应真实目标</td><td>指标要成对使用，并检查它是否改变了原本的行为激励</td></tr></tbody></table></div>
-    <div class="counter-card">
-      <span class="counter-label">换个条件想一想</span>
-      <p>一家公司发现客户投诉多，便要求“投诉必须在 24 小时内关闭”。投诉关闭率立刻上去了，但客服开始劝客户撤诉、绕过投诉分类。原本用于纠正问题的回路，被一个单点指标改造成了“让数字好看”的回路。</p>
-    </div>
-      </section>
-
-      <section class="lesson-section" id="s07" data-section>
-        <header class="section-head"><span class="section-no">07</span><h2>把它放回知识地图</h2></header>
-        <ul class="related-list"><li class="related-item">
-      <div class="related-chain" aria-label="从本节点出发"><span class="rel-node rel-home">反馈回路</span><span class="rel-badge">组成</span><span class="rel-node">信号与噪声</span></div>
-      <p>前者是后者结构中的一块。</p>
-      <a class="text-link" href="/preview/atlas/#signal-noise" data-node-link="signal-noise">在地图中查看「信号与噪声」→</a>
-    </li><li class="related-item">
-      <div class="related-chain" aria-label="指向本节点"><span class="rel-node">网络效应</span><span class="rel-badge">应用</span><span class="rel-node rel-home">反馈回路</span></div>
-      <p>把前者的方法带进后者的具体问题里。</p>
-      <a class="text-link" href="/preview/atlas/#network-effects" data-node-link="network-effects">在地图中查看「网络效应」→</a>
-    </li><li class="related-item">
-      <div class="related-chain" aria-label="指向本节点"><span class="rel-node">抽象与分层</span><span class="rel-badge">先修</span><span class="rel-node rel-home">反馈回路</span></div>
-      <p>前者是理解后者的基础，但不是唯一入口。</p>
-      <a class="text-link" href="/preview/atlas/#abstraction" data-node-link="abstraction">在地图中查看「抽象与分层」→</a>
-    </li><li class="related-item">
-      <div class="related-chain" aria-label="指向本节点"><span class="rel-node">渐进负荷</span><span class="rel-badge">关联</span><span class="rel-node rel-home">反馈回路</span></div>
-      <p>两个概念经常互相提醒；连线不代表固定学习顺序。</p>
-      <a class="text-link" href="/preview/atlas/#load" data-node-link="load">在地图中查看「渐进负荷」→</a>
-    </li></ul>
-    <p class="table-note">这些连线表示知识之间的关系或迁移方向，不是必须依次走完的路线，也不表示你已经掌握相邻节点。</p>
-      </section>
-
-      <section class="lesson-section" id="s08" data-section>
-        <header class="section-head"><span class="section-no">08</span><h2>任选一个问题，或者带着自己的例子来</h2></header>
-        <ol class="question-list"><li><span class="question-tag">解释</span><p>找一件你最近“越纠正越糟”的小事：是反馈方向错了，还是结果回来得太晚？</p></li><li><span class="question-tag">迁移</span><p>一个团队用“代码行数”衡量生产力。请画出它可能带来的两个反馈回路，一个正向、一个负向。</p></li><li><span class="question-tag">挑战</span><p>如果空调的传感器有延迟，你会把目标温度设得更低、调小制冷强度，还是换一种控制方式？为什么？</p></li></ol>
-        <p class="table-note">问题不要求提交，也没有标准答案。你可以带着自己的例子回到下一课。</p>
-      </section>
-
-      <section class="lesson-section" id="s09" data-section>
-        <header class="section-head"><span class="section-no">09</span><h2>再往前走一步</h2></header>
-        <ol class="source-list"><li>
-    <span class="source-glyph" aria-hidden="true">↗</span>
-    <div><span class="source-text">Donella Meadows, Thinking in Systems (2008) · 第 1–2 章</span>
-    <p>看存量、流量、反馈回路和延迟如何构成系统的基本行为。</p></div>
-  </li><li>
-    <span class="source-glyph" aria-hidden="true">↗</span>
-    <div><span class="source-text">Donella Meadows, Thinking in Systems (2008) · 第 5–6 章</span>
-    <p>重点看“系统杠杆点”和“时间延迟”两节，回看空调例子。</p></div>
-  </li></ol>
-    <p class="table-note">来源用于核对与继续阅读；课文不跳转也能独立学完。模拟数据中的数值是推演示例，不是文献原数据。</p>
-      </section>
+          
+        </section>
+<section class="lesson-section" id="s05" data-section>
+          <header class="section-head"><span class="section-no">05</span><h2>迁移：迁移到生态湖泊与自动驾驶巡航</h2></header>
+          <div class="prose"><h3>案例 1：生态渔业：捕捞配额管理的振荡</h3>
+<ul><li><strong>要做的决定</strong>：渔业管理部门看到「去年鱼群捕获量高」就大幅提高今年配额，为什么几年后反而把鱼捞崩了？</li><li><strong>手里的证据</strong>：鱼类种群年龄结构成熟需要时间（生物延迟 2–4 年），今年捕获量高反映的是 3 年前鱼苗多；大幅提高配额会在 2 年后等幼鱼补充跟不上时引发种群断崖（超调）。</li><li><strong>能迁移的部分</strong>：识别自然系统里的生物延迟，用保守配额平滑管理（低增益 + 长视野），而不是按上一年的渔获线性外推。</li><li><strong>不能照搬的部分</strong>：突发海洋热浪或赤潮等非反馈外生冲击也会压低种群，单看配额调整解释不了所有波动。</li></ul>
+<h3>案例 2：汽车定速巡航（ACC）在上下坡的加减速</h3>
+<ul><li><strong>要做的决定</strong>：为什么老旧的定速巡航在上陡坡时「速度掉很多才猛加油、冲上山顶又猛刹车」，让人晕车？</li><li><strong>手里的证据</strong>：坡度变化到车速变化之间存在车辆惯性延迟，固定阈值式加速逻辑（偏差 5 km/h 才介入）反应滞后且油门幅度固定偏大。</li><li><strong>能迁移的部分</strong>：现代自适应巡航用预测性坡道模型（前视地图或坡度估计）提前小幅度补油，把反馈延迟从「事后补救」变成「前馈预补偿」。</li><li><strong>不能照搬的部分</strong>：前馈控制依赖模型准确，若车载地图坡度数据错误，预补偿本身也会带来新误差。</li></ul></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s06" data-section>
+          <header class="section-head"><span class="section-no">06</span><h2>边界：反馈回路模型的适用边界</h2></header>
+          <div class="prose"><div class="table-wrap"><table class="data-table md-table"><thead><tr><th>一个看似成立的判断</th><th>它缺了什么证据</th><th>先补哪一步</th></tr></thead><tbody><tr><td>「负反馈自动稳定，所以交给市场/身体自我调节就行」</td><td>负反馈若增益过高或延迟过长会剧烈振荡甚至失控崩溃（金融杠杆平仓踩踏）</td><td>同时评估回路的增益、延迟与约束边界</td></tr><tr><td>传感器测到的就是目标变量的真值</td><td>探头位置、采样频率和测量噪声都会让反馈信号偏离真实状态</td><td>检查测量点位置与传感器校准（测量效度）</td></tr><tr><td>振荡只是因为外部干扰太多</td><td>有时把外部干扰全拿掉，纯系统内部延迟仍会自激振荡</td><td>测试阶跃响应（给一个小固定输入看输出是否衰减）</td></tr></tbody></table></div>
+<p>不是所有振荡都该被消灭：生态系统里捕食者与猎物种群数量的周期性波动（如猞猁与雪兔的 10 年周期）是保持系统活力与多样性的内生节律，强行追求「完全恒定不变」反而会降低生态韧性。工程追求稳态精度，生态常需要保留适度弹性波动。</p></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s07" data-section>
+          <header class="section-head"><span class="section-no">07</span><h2>关联：关联节点：反馈回路在地图里的位置</h2></header>
+          <div class="prose"><p>反馈回路与「信号与噪声」是包含关系：回路接收的误差信号里混着测量噪声，噪声被控制器当成偏差放大就会让执行器无谓抖动。它与「网络效应」有因果关系：用户增长带来价值提升的正反馈回路是平台扩张引擎，但正反馈一旦撞上负反馈约束（拥挤、带宽上限）就会触顶。你还可以在地图里看「渐进负荷」，把训练恢复看作人体慢速反馈回路。</p></div>
+          
+          <div class="article-related-links"><h3>相关节点跳转</h3><ul class="related-list"><li class="related-item compact-related">
+      <div class="related-chain"><span class="rel-badge">包含</span><a class="text-link" href="/preview/atlas/#signal-noise">在知识地图中查看「信号与噪声」→</a></div>
+      <p class="related-exp">反馈回路里的误差信号由真实偏差与测量噪声共同构成，信号与噪声的区分是回路输入结构的组成环节；分不清二者就无法理解回路为何会对假误差过度调节。</p>
+    </li><li class="related-item compact-related">
+      <div class="related-chain"><span class="rel-badge">因果</span><a class="text-link" href="/preview/atlas/#network-effects">在知识地图中查看「网络效应」→</a></div>
+      <p class="related-exp">当网络规模扩大确实提升单个用户收益时，价值提升会吸引新用户加入、进一步扩大规模，形成用户增长与平台价值相互加强的正反馈回路；若互动收益为零或负，因果链条就会中断。</p>
+    </li><li class="related-item compact-related">
+      <div class="related-chain"><span class="rel-badge">应用</span><a class="text-link" href="/preview/atlas/#load">在知识地图中查看「渐进负荷」→</a></div>
+      <p class="related-exp">渐进负荷训练把上周表现和疲劳状态作为反馈输入来决定下周加量幅度，构成“刺激—恢复—测量—调整”的闭环调节回路；若只看单次训练体感而忽略延迟反馈，就容易在振荡中过量。</p>
+    </li></ul></div>
+        </section>
+<section class="lesson-section" id="s08" data-section>
+          <header class="section-head"><span class="section-no">08</span><h2>思考：把本课的角度用在三个追问上</h2></header>
+          <div class="prose"><ol><li><strong>解释</strong>：用自己的话解释「高增益 + 长延迟」为什么会让一个「本意是纠偏的负反馈回路」在目标两侧来回振荡？举洗澡水温的例子。</li><li><strong>迁移</strong>：策略 A 在第 30 分钟跌到 22.8℃ 时，如果空调控制器只看「当前室温比 26℃ 低」决定猛制热，会发生什么连锁反应？</li><li><strong>挑战</strong>：找一个你熟悉的系统（如炒股加仓减仓、调节学习计划、团队招人），画出它的反馈圈并标出延迟环节在哪里。</li></ol></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s09" data-section>
+          <header class="section-head"><span class="section-no">09</span><h2>阅读：阅读重点：Meadows 的库存与延迟</h2></header>
+          <div class="prose"><p>阅读 Donella Meadows <em>Thinking in Systems</em> (2008) 第 1–2 章：重点看书中那个经典的「汽车经销商库存调整」仿真例子——经销商看到销量下降就砍订单、看到库存太多又猛取消，因为忽略了「在途订单到货延迟」，结果库存越调越乱。Meadows 用系统动力学证明：有时减少系统振荡最有效的方法不是加大管理力度，而是<strong>降低订单调整的反应速度（降增益）并缩短信息延迟</strong>。</p>
+<ul><li>Donella Meadows, Thinking in Systems (2008) · 第 1–2 章：看存量、流量、反馈回路和延迟如何构成系统的基本行为。</li><li>Donella Meadows, Thinking in Systems (2008) · 第 5–6 章：重点看“系统杠杆点”和“时间延迟”两节，回看空调例子。</li></ul>
+<blockquote class="md-quote"><p>来源用于核对与继续阅读；本课实验数值为教学推演示例，用来验证逻辑而非替代原始文献数据。</p></blockquote></div>
+          
+          
+        </section>
     </article>
   </div>
   </div>
   <section class="after-feedback" aria-labelledby="after-feedback-title">
     <div class="after-feedback-head">
       <div>
-        <p class="eyebrow">本课之后的反馈</p>
-        <h2 id="after-feedback-title">一次学习，留下了一条可回查的证据</h2>
+        <p class="eyebrow">本课之后的模拟反馈</p>
+        <h2 id="after-feedback-title">一次模拟学习留下的记录</h2>
       </div>
-      <span class="pending-pill">模拟反馈 · 错因 AI 归纳待确认</span>
+      <span class="pending-pill">模拟反馈 · 以上均为虚构演示</span>
     </div>
     <div class="after-feedback-body">
       <div class="after-feedback-main">
+        <p class="after-section-label">AI 整理摘要</p>
         <p class="after-summary">第一次接触这个概念，但听到“反馈”两个字时，第一反应还是把它当成“会自我纠正”。</p>
-        <p class="after-next"><span>下一步想试试</span>下次想反复纠正同一个问题时，先画一个圈：你的动作绕回来会改变什么输入？</p>
+        <p class="after-section-label">下一次建议</p>
+        <p class="after-next">下次想反复纠正同一个问题时，先画一个圈：你的动作绕回来会改变什么输入？</p>
+        <p class="after-raw-note">模拟演示数据：不存在真实用户邮件；用户原始表达若真实存在也不会被 AI 摘要覆盖。</p>
       </div>
       <dl class="after-meta">
         <div><dt>知识节点</dt><dd><a class="text-link" href="/preview/atlas/#feedback-loop">反馈回路</a></dd></div>
-        <div><dt>学习表现</dt><dd>接触 · 尚未验证</dd></div>
-        <div><dt>掌握等级</dt><dd><span class="level-move"><span>—</span><b>→</b><strong>L1</strong></span></dd></div>
-        <div><dt>错因标签</dt><dd><span class="tag-pill">单次观察下结论</span></dd></div>
+        <div><dt>学习表现</dt><dd>接触 · 尚未验证 · AI 辅助：轻微提示</dd></div>
+        <div><dt>掌握等级</dt><dd><a class="level-move" href="/preview/profile/#ev-5117bd6108daff94"><span>L0</span><b>→</b><strong>L1</strong></a><small class="judgment-note">模拟判断：学习依据为「接触」、表现为「尚未验证」，等级数字与依据匹配规则成立，由 L0 调整为 L1 初步接触。本条为虚构演示反馈。</small></dd></div>
+        <div><dt>错因标签</dt><dd><span class="tag-pill">单次观察下结论</span><small class="tag-state">模拟待确认</small></dd></div>
         <div><dt>记录时间</dt><dd>2026年10月3日 · 周六 21:17</dd></div>
-        <div><dt>证据编号</dt><dd><code>ev-646ab30212491ba1</code></dd></div>
+        <div><dt>证据编号</dt><dd><code>ev-5117bd6108daff94</code></dd></div>
       </dl>
     </div>
-    <a class="after-archive-link" href="/preview/profile/#history">在学习档案中查看这条记录 →</a>
+    <a class="after-archive-link" href="/preview/profile/#ev-5117bd6108daff94">在学习档案中查看这条证据 →</a>
   </section>
   <nav class="lesson-pager" aria-label="课程翻页">
     <a class="pager-prev" href="/preview/lessons/2026-10-02.html"><span>← 上一课 · 10.02</span><strong>“90% 存活”和“10% 死亡”，差的真的只是一个词吗？</strong></a>

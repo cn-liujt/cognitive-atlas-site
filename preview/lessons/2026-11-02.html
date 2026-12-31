@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>灵敏度、误报率、基础比率：三个数字，缺一不可 · Cognitive Atlas</title>
-  <meta name="description" content="Cognitive Atlas 每日一课：灵敏度、误报率、基础比率：三个数字，缺一不可。原型预览，100 天模拟数据。">
+  <meta name="description" content="Cognitive Atlas 每日一课：灵敏度、误报率、基础比率：三个数字，缺一不可（原型预览）。">
   <meta name="theme-color" content="#F4F0E6">
   <link rel="icon" href="/preview/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/preview/assets/style.css">
@@ -15,6 +15,7 @@
   <div class="demo-ribbon" role="note">
     <span class="demo-dot" aria-hidden="true"></span>
     <span><strong>原型预览</strong> · 你看到的是 100 天模拟运行：100 节课程、100 条反馈均为虚构演示</span>
+    <a class="ribbon-switch" href="/">正式站首页 →</a>
   </div>
   <header class="site-header">
     <div class="header-inner">
@@ -30,6 +31,7 @@
         <a href="/preview/" class="active" aria-current="page">每日一课</a><a href="/preview/atlas/">知识地图</a><a href="/preview/profile/">学习档案</a><a href="/preview/archive/">课程档案</a>
       </nav>
       <span class="header-day" aria-label="模拟运行进度">第 100 天</span>
+      <a class="header-switch" href="/">正式站首页 →</a>
     </div>
   </header>
   <main id="main">
@@ -39,14 +41,16 @@
       <p class="eyebrow"><span>2026年11月2日 · 周一</span><i></i><span>第 41 天</span><i></i><span>历史课程</span></p>
       <h1>灵敏度、误报率、基础比率：三个数字，缺一不可</h1>
       <p class="hero-lead">有人只告诉你灵敏度 90%，有人说误报率也很低，还有人补了一句“这个人群里本来没几个患者”。谁在改变答案？还是三者都在？</p>
-      <div class="hero-meta"><span class="domain-chips "><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span><span class="meta-pill">纵向深入</span><span class="meta-pill">约 14 分钟</span></div>
+      <div class="hero-meta"><span class="domain-chips "><span class="domain-chip" style="--dot:#2F7A63"><i></i>数学与科学方法</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>逻辑与认识论</span></span><span class="meta-pill">纵向深入</span><span class="meta-pill">约 14 分钟</span></div>
     </div>
-    <aside class="node-side-card" style="--node-color:#3E6FA3" aria-label="本课知识节点">
+    <aside class="node-side-card" style="--node-color:#2F7A63" aria-label="本课知识节点">
       <span class="index-card-top">本课知识节点</span>
       <h2>贝叶斯更新</h2>
       <p>新证据不是结论，只是重新分配可能性</p>
-      <span class="domain-chips "><span class="domain-chip" style="--dot:#3E6FA3"><i></i>数学与逻辑</span><span class="domain-chip" style="--dot:#2F7A63"><i></i>自然科学</span></span>
-      <div class="node-side-state"><span>当前 L5 · 知识迁移</span><a class="text-link" href="/preview/atlas/#bayes">地图 →</a></div>
+      <span class="domain-chips "><span class="domain-chip" style="--dot:#2F7A63"><i></i>数学与科学方法</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>逻辑与认识论</span></span>
+      <p class="node-side-meta">教学模式：纵向深入 · 约 14 分钟 · 学科：概率论</p>
+      <div class="node-side-state"><span>当前 <span class="level-badge level-l5">L5 · 知识迁移</span></span><a class="text-link" href="/preview/atlas/#bayes">地图 →</a></div>
+      <p class="node-side-ev">5 条模拟反馈</p>
     </aside>
   </section>
   <div class="lesson-block">
@@ -55,149 +59,124 @@
     <aside class="lesson-rail" aria-label="本节目录">
       <p class="rail-label">本节目录</p>
       <ol class="toc"><li><a href="#s01" data-toc-link="s01"><span>01</span>情境</a></li><li><a href="#s02" data-toc-link="s02"><span>02</span>直觉</a></li><li><a href="#s03" data-toc-link="s03"><span>03</span>原理</a></li><li><a href="#s04" data-toc-link="s04"><span>04</span>实验</a></li><li><a href="#s05" data-toc-link="s05"><span>05</span>迁移</a></li><li><a href="#s06" data-toc-link="s06"><span>06</span>边界</a></li><li><a href="#s07" data-toc-link="s07"><span>07</span>关联</a></li><li><a href="#s08" data-toc-link="s08"><span>08</span>思考</a></li><li><a href="#s09" data-toc-link="s09"><span>09</span>阅读</a></li></ol>
-      <p class="rail-note">约 14 分钟<br>一个概念 · 九个小节</p>
+      <p class="rail-note">约 14 分钟<br>本课专属内容 · 逐节完整保存</p>
     </aside>
     <article class="lesson-article" id="lesson-article">
       <section class="lesson-section" id="s01" data-section>
-        <header class="section-head"><span class="section-no">01</span><h2>先别急着下结论</h2></header>
-        <div class="prose">
-          <p class="lead">有人只告诉你灵敏度 90%，有人说误报率也很低，还有人补了一句“这个人群里本来没几个患者”。谁在改变答案？还是三者都在？</p>
-          <p>先停十秒：不查资料，凭直觉你会怎么回答标题里的问题？把答案留在心里。后面的表和图，会给你一次重新检查它的机会。</p>
-        </div>
-        <blockquote class="lesson-quote"><span>今天要练的本领</span><p>证据不直接给答案，它只让某些可能变得更合理。</p></blockquote>
-      </section>
-
-      <section class="lesson-section" id="s02" data-section>
-        <header class="section-head"><span class="section-no">02</span><h2>先看哪里，再比较什么？</h2></header>
-        <div class="prose"><p>把 10000 个人摊在眼前：100 人真正患病，9900 人健康。检测像一张网，能捞起 90% 的患者，也会误捞 5% 的健康人。现在只看网里的鱼，谁更多？</p></div>
-        <div class="table-wrap"><table class="data-table"><thead><tr><th>读法 / 观察</th><th>实际发生了什么</th><th>先别急着推出</th></tr></thead><tbody><tr><td>只看灵敏度：能捞起 90% 的患者</td><td>“十拿九稳”听起来很可靠</td><td>但没看会误捞多少健康人</td></tr><tr><td>同时看误报：健康人基数极大</td><td>5% 的 9900 人 ≈ 495 人，比真患者还多</td><td>阳性里混入大量假警报</td></tr><tr><td>提高先验概率，例如高危人群占 10%</td><td>真患者变多，同样的网捞出更多“真鱼”</td><td>同一个检测，在高危人群里值钱得多</td></tr></tbody></table></div>
-        <p class="table-note">先问起点在哪，再看证据有多“偏爱”哪一边。</p>
-      </section>
-
-      <section class="lesson-section" id="s03" data-section>
-        <header class="section-head"><span class="section-no">03</span><h2>它到底在说什么？</h2></header>
-        <div class="prose">
-          <p><strong>贝叶斯更新</strong>，简单说：贝叶斯更新是用新证据调整原有判断：先有一个起点概率，再比较证据在“情况成立”和“不成立”时分别有多常见，算出新的概率。</p>
-          <p>证据不会凭空制造结论，它只是按“谁更容易产生这条证据”重新分配可能性。基础比率决定起点，灵敏度和误报率决定一条阳性结果能把判断推多远。</p>
-        </div>
-        <div class="formula-card"><span class="formula-label">把它写成一句话</span><p class="formula-expr">P(患病 | 阳性) = P(阳性 | 患病) × P(患病) ÷ [ P(阳性 | 患病)P(患病) + P(阳性 | 未患病)P(未患病) ]</p><p class="formula-note">分母是“所有会得到阳性的人”：真患者的贡献加上健康人的误报。先验、灵敏度、误报率三者缺一不可。</p></div>
-      </section>
-
-      <section class="lesson-section" id="s04" data-section>
-        <header class="section-head"><span class="section-no">04</span><h2>只改一个条件，结果会怎样？</h2></header>
-        <div class="prose"><p class="lab-prompt">假设检测灵敏度固定为 90%，误报率为 5%。拖动人群中真正患病的比例，看一次阳性之后，你真正患病的概率怎么变。</p></div>
-        <div class="lab" data-lab>
+          <header class="section-head"><span class="section-no">01</span><h2>情境：问题从哪里冒出来</h2></header>
+          <div class="prose"><p>三个工程师争论一台工业质检机：甲说「它灵敏度 99%，查得特别准」；乙说「不，我看过说明书，它误报率只有 0.5%，基本不误伤好件」；丙说「你们俩都忘了，我们这条产线的不良品率上周从 5% 降到了 0.2%，单看那两个数说明不了什么」。三个数字——<strong>灵敏度、误报率、基础比率</strong>——到底谁在起决定性作用？为什么少一个都不能下判断？</p></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s02" data-section>
+          <header class="section-head"><span class="section-no">02</span><h2>直觉：三个旋钮各自怎么动：固定两个，动一个</h2></header>
+          <div class="prose"><p>统一以每 10,000 件产品为单位，看三个参数分别转动时对「阳性后真不良率」的影响。</p>
+<div class="table-wrap"><table class="data-table md-table"><thead><tr><th>情景设定</th><th>先验（基础比率）</th><th>灵敏度</th><th>误报率</th><th>后验 P(真不良 ｜ 报警)</th></tr></thead><tbody><tr><td>基准组合 A</td><td>1%（100 件不良 / 9900 良品）</td><td>90%（90 件真阳）</td><td>5%（495 件假阳）</td><td>90 / 585 = <strong>15.38%</strong></td></tr><tr><td>只升灵敏度：90% → 99%</td><td>1%（100 件不良）</td><td>99%（99 件真阳）</td><td>5%（495 件假阳，不变）</td><td>99 / 594 = <strong>16.67%</strong>（只涨 1.29 个百分点！）</td></tr><tr><td>只降误报率：5% → 0.5%</td><td>1%（100 件不良）</td><td>90%（90 件真阳）</td><td>0.5%（49.5 件假阳）</td><td>90 / 139.5 = <strong>64.52%</strong>（猛涨近 50 个百分点！）</td></tr><tr><td>只升先验：1% → 5%</td><td>5%（500 件不良 / 9500 良品）</td><td>90%（450 件真阳）</td><td>5%（475 件假阳）</td><td>450 / 925 = <strong>48.65%</strong></td></tr><tr><td>只降先验：1% → 0.2%</td><td>0.2%（20 件不良 / 9980 良品）</td><td>90%（18 件真阳）</td><td>5%（499 件假阳）</td><td>18 / 517 = <strong>3.48%</strong></td></tr></tbody></table></div>
+<blockquote class="md-quote"><p>结论触目惊心：把灵敏度从 90% 提到 99% 只让后验从 15.38% 到 16.67%，而把误报率从 5% 压到 0.5% 却让后验从 15.38% 飙升到 64.52%！</p></blockquote></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s03" data-section>
+          <header class="section-head"><span class="section-no">03</span><h2>原理：为什么误报率比灵敏度更「杠杆」？从公式看边际效应</h2></header>
+          <div class="prose"><p>贝叶斯公式的分母是 P(E| H)P(H) + P(E| ≠g H)P(≠g H)。当基础比率 P(H) 很小时，分母的第二项 P(误报) × P(健康) 占绝对优势——因为健康产品的基数是患者/不良品基数的几百倍甚至几千倍！ 用对数求导（或者只看相对比例）看边际弹性：</p>
+<ul><li>增大灵敏度 S：只同时放大分子和分母里的「真阳性项」S · p。当假阳性项 FPR · (1-p) 远大于真阳性项时，分母几乎不动，所以提升灵敏度带来的后验增幅很有限。</li><li>减小误报率 f：<strong>只在缩小分母</strong>，分子里完全没有误报项！因此在低先验区间，分母对误报率 f 的相对变化极其敏感。</li></ul>
+<p>用赔率形式看更干净：Odds<sub>后</sub> = Odds<sub>先</sub> × <span class="frac">S/f</span>。分子分母比 S/f 就是似然比，<strong>分子涨一点被基数稀释，分母 f 降一半就等于整个证据权重翻倍</strong>。</p></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s04" data-section>
+          <header class="section-head"><span class="section-no">04</span><h2>实验：实验：在 1%–20% 范围内观察基础比率的非线性推力</h2></header>
+          <div class="prose"><p>灵敏度固定 90%、误报率固定 5%。拖动基础比率从默认 1% 移到 5%、10%、20%，核对每一档的四个频数与后验概率（1% 时 15.38%，5% 时 48.65%，10% 时 66.67%，20% 时 81.82%）。观察为什么基础比率越高，继续往上推的「边际提升」越缓（S 形曲线后段）。 基础比率 1%→5%（涨 4 个百分点）让后验涨了 33.27 个百分点；而 16%→20%（也涨 4 个百分点）只让后验涨约 8 个百分点——因为后验概率有 100% 的天花板。</p></div>
+          <div class="lab" data-lab>
     <div class="lab-mount" aria-live="polite">
       <p class="lab-loading">互动图示加载中……核心推理不依赖操作，下面的说明同样成立。</p>
     </div>
-    <script type="application/json" class="lab-config">{"kind":"posterior","prompt":"假设检测灵敏度固定为 90%，误报率为 5%。拖动人群中真正患病的比例，看一次阳性之后，你真正患病的概率怎么变。","xLabel":"检测前，人群中真正患病的比例","min":1,"max":20,"step":1,"value":5,"unit":"%","population":10000,"sensitivity":0.9,"falsePositive":0.05}</script>
+    <script type="application/json" class="lab-config">{"kind":"posterior","prompt":"灵敏度 90%、误报率 5% 不变，拖动基础比率（默认 1%，范围 1%–20%）观察先验、似然与误报分母三者的联动。","xLabel":"检测前人群中的基础比率","min":1,"max":20,"step":1,"value":1,"unit":"%","population":10000,"sensitivity":0.9,"falsePositive":0.05}</script>
     <noscript><p class="table-note">互动图示需要启用 JavaScript；你仍然可以根据正文完成本课推演。</p></noscript>
   </div>
   <p class="lab-footnote">互动仅用于观察关系：所有数值都是本地模拟，不会上传，也不计为学习证据。</p>
-      </section>
-
-      <section class="lesson-section" id="s05" data-section>
-        <header class="section-head"><span class="section-no">05</span><h2>离开原场景，还能用在哪？</h2></header>
-        <div class="transfer-grid">
-    <article class="transfer-card">
-      <span class="transfer-no">案例 1</span>
-      <h3>一封带“免费”字样的邮件，有多大概率是垃圾邮件？</h3>
-      <dl class="transfer-dl">
-        <div><dt>要做的决定</dt><dd>要不要把它直接丢进垃圾箱？</dd></div>
-        <div><dt>手里的证据</dt><dd>平时收到的邮件里垃圾邮件约占两成；“免费”在垃圾邮件里出现率很高，在正常邮件里也会偶尔出现。</dd></div>
-        <div><dt>能迁移的部分</dt><dd>先验比例决定起点，词语在不同类别里的出现率决定这条证据的推力。</dd></div>
-        <div class="transfer-limit"><dt>不能照搬的部分</dt><dd>词语之间并非独立，邮件还受发件人、链接等影响；后验需要综合多条证据，而不是只算一个词。</dd></div>
-      </dl>
-    </article>
-    <article class="transfer-card">
-      <span class="transfer-no">案例 2</span>
-      <h3>生产线抽检报警，是立刻停线还是先复检？</h3>
-      <dl class="transfer-dl">
-        <div><dt>要做的决定</dt><dd>报警后要不要马上停机检修？</dd></div>
-        <div><dt>手里的证据</dt><dd>不良品原本只占 0.5%，传感器会漏掉少量不良品，也会误报约 2% 的良品。</dd></div>
-        <div><dt>能迁移的部分</dt><dd>在低不良率下，一次报警很可能是误报；但连续多次报警会把后验推高。</dd></div>
-        <div class="transfer-limit"><dt>不能照搬的部分</dt><dd>停线成本、漏检成本要一起算；最优决策不只看概率，还看代价。</dd></div>
-      </dl>
-    </article>
-  </div>
-      </section>
-
-      <section class="lesson-section" id="s06" data-section>
-        <header class="section-head"><span class="section-no">06</span><h2>哪些说法看似成立，证据却不够？</h2></header>
-        <div class="table-wrap"><table class="data-table boundary-table"><thead><tr><th>一个看似成立的判断</th><th>还缺什么证据</th><th>先补哪一步</th></tr></thead><tbody><tr><td>灵敏度 90%，所以阳性后 90% 有病</td><td>把 P(阳性|患病) 当成了 P(患病|阳性)</td><td>写出条件方向，或用自然频数重算</td></tr><tr><td>有了新证据，旧比例就不重要了</td><td>先验被忽略，后验会被夸大</td><td>把基础比率作为起点，而不是背景噪音</td></tr><tr><td>两次检测都阳性，概率一定简单相加</td><td>两次检测可能受同一误差来源影响，并非独立</td><td>先确认证据之间是否独立，再决定怎么合并</td></tr><tr><td>贝叶斯更新只能算一次</td><td>新证据可以不断作为下一次的先验</td><td>每一轮都写清当前先验、证据的似然与更新后的后验</td></tr></tbody></table></div>
-    <div class="counter-card">
-      <span class="counter-label">换个条件想一想</span>
-      <p>如果检测灵敏度只有 50%，而不变的误报率仍是 5%，那么患病率 5% 的人群里，阳性后真患病的概率只有约 34.5%。证据“强不强”，不仅看它抓到了多少，还要看它有多容易误抓。</p>
-    </div>
-      </section>
-
-      <section class="lesson-section" id="s07" data-section>
-        <header class="section-head"><span class="section-no">07</span><h2>把它放回知识地图</h2></header>
-        <ul class="related-list"><li class="related-item">
-      <div class="related-chain" aria-label="指向本节点"><span class="rel-node">基础比率</span><span class="rel-badge">先修</span><span class="rel-node rel-home">贝叶斯更新</span></div>
-      <p>前者是理解后者的基础，但不是唯一入口。</p>
-      <a class="text-link" href="/preview/atlas/#base-rate" data-node-link="base-rate">在地图中查看「基础比率」→</a>
-    </li><li class="related-item">
-      <div class="related-chain" aria-label="从本节点出发"><span class="rel-node rel-home">贝叶斯更新</span><span class="rel-badge">对比</span><span class="rel-node">回归均值</span></div>
-      <p>放在一起比较，更容易看清各自的边界。</p>
-      <a class="text-link" href="/preview/atlas/#regression" data-node-link="regression">在地图中查看「回归均值」→</a>
-    </li><li class="related-item">
-      <div class="related-chain" aria-label="指向本节点"><span class="rel-node">可证伪性</span><span class="rel-badge">先修</span><span class="rel-node rel-home">贝叶斯更新</span></div>
-      <p>前者是理解后者的基础，但不是唯一入口。</p>
-      <a class="text-link" href="/preview/atlas/#falsifiability" data-node-link="falsifiability">在地图中查看「可证伪性」→</a>
-    </li><li class="related-item">
-      <div class="related-chain" aria-label="从本节点出发"><span class="rel-node rel-home">贝叶斯更新</span><span class="rel-badge">关联</span><span class="rel-node">信号与噪声</span></div>
-      <p>两个概念经常互相提醒；连线不代表固定学习顺序。</p>
-      <a class="text-link" href="/preview/atlas/#signal-noise" data-node-link="signal-noise">在地图中查看「信号与噪声」→</a>
-    </li></ul>
-    <p class="table-note">这些连线表示知识之间的关系或迁移方向，不是必须依次走完的路线，也不表示你已经掌握相邻节点。</p>
-      </section>
-
-      <section class="lesson-section" id="s08" data-section>
-        <header class="section-head"><span class="section-no">08</span><h2>任选一个问题，或者带着自己的例子来</h2></header>
-        <ol class="question-list"><li><span class="question-tag">解释</span><p>把灵敏度从 90% 降到 70%，其他不变，同样 5% 的患病比例下，阳性后患病概率会变成多少？先估再算。</p></li><li><span class="question-tag">迁移</span><p>连续两次独立检测都呈阳性，为什么第二次阳性后概率会更高？如果两次用的是同一台可能漂移的仪器，还能这样乘吗？</p></li><li><span class="question-tag">挑战</span><p>在“AI 检测工具判定作文是 AI 写的”这个场景里，先验、灵敏度和误报率分别是什么？哪一个最难知道？</p></li></ol>
-        <p class="table-note">问题不要求提交，也没有标准答案。你可以带着自己的例子回到下一课。</p>
-      </section>
-
-      <section class="lesson-section" id="s09" data-section>
-        <header class="section-head"><span class="section-no">09</span><h2>再往前走一步</h2></header>
-        <ol class="source-list"><li>
-    <span class="source-glyph" aria-hidden="true">↗</span>
-    <div><span class="source-text">Gerd Gigerenzer &amp; Ulrich Hoffrage (1995), How to Improve Bayesian Reasoning Without Instruction: Frequency Formats, Psychological Review 102(4), 684–704</span>
-    <p>看自然频数为什么能让贝叶斯推理变得直观。</p></div>
-  </li><li>
-    <span class="source-glyph" aria-hidden="true">↗</span>
-    <div><span class="source-text">Daniel Kahneman, Thinking, Fast and Slow (2011) · 第 16 章 Causes Trump Statistics</span>
-    <p>重点看“出租车问题”，体会先验比例与目击证据如何拉扯。</p></div>
-  </li></ol>
-    <p class="table-note">来源用于核对与继续阅读；课文不跳转也能独立学完。模拟数据中的数值是推演示例，不是文献原数据。</p>
-      </section>
+          
+        </section>
+<section class="lesson-section" id="s05" data-section>
+          <header class="section-head"><span class="section-no">05</span><h2>迁移：工程与医疗里的参数取舍：不是越高越好</h2></header>
+          <div class="prose"><h3>案例 1：机场 CT 行李安检机的阈值设定</h3>
+<ul><li><strong>要做的决定</strong>：安检设备厂商能否把「灵敏度调到 100%」作为卖点，让误报率升到 15%？</li><li><strong>手里的证据</strong>：若灵敏度 100%、误报率 15%，在携带违禁品比例仅 0.01% 的旅客中，每 10,000 名旅客产生 1 名真阳性与约 1,500 名假阳性，阳性后真危险概率不足 0.07%。</li><li><strong>能迁移的部分</strong>：阈值向高灵敏度硬推会把报警池灌满水（ROC 曲线上沿特定点滑动），最优工作点取决于基础比率与处置成本。</li><li><strong>不能照搬的部分</strong>：对恐怖袭击等极端低概率高损失事件，法规可能强制设定高灵敏度下限，宁可承受高误报代价。</li></ul>
+<h3>案例 2：新药临床试验中的两类错误 α 与 β</h3>
+<ul><li><strong>要做的决定</strong>：III 期临床试验样本量固定时，把显著性水平 α 从 0.05 收紧到 0.001 会更好吗？</li><li><strong>手里的证据</strong>：收紧 α（降低假阳性率）通常会降低检验效能 power（即 1−β，灵敏度），导致真实有效但效果温和的新药更难被证明有效。</li><li><strong>能迁移的部分</strong>：理解 α（误报）、β（漏检）与样本量三者的三角制约：不增加样本量，压低一类误差往往抬高另一类误差。</li><li><strong>不能照搬的部分</strong>：探索性临床试验与确证性注册的误差权衡标准不同，监管场景对一类错误的容忍度极低。</li></ul></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s06" data-section>
+          <header class="section-head"><span class="section-no">06</span><h2>边界：三个参数都不是静止常数</h2></header>
+          <div class="prose"><div class="table-wrap"><table class="data-table md-table"><thead><tr><th>一个看似成立的判断</th><th>它缺了什么证据</th><th>先补哪一步</th></tr></thead><tbody><tr><td>说明书上的灵敏度/误报率是固定物理常数</td><td>真实部署中不同疾病分期、病毒载量或操作员水平会改变它们</td><td>分层报告不同严重度与使用场景下的敏感度</td></tr><tr><td>先验在检测期间不会变</td><td>传染病暴发期每天基础比率都在快速爬升</td><td>动态更新先验（滚动贝叶斯或监测预警模型）</td></tr><tr><td>把假阴性漏诊率等同于误报率</td><td>漏诊代价（延误治疗）和误诊代价（过度治疗焦虑）性质完全不同</td><td>将两类错误换算成具体后果成本再设阈值</td></tr></tbody></table></div>
+<p>「灵敏度 99.9%」有时还会掩盖一个事实：厂商只在「症状非常典型的晚期确诊病例」上测灵敏度！在这些极易识别的病例里灵敏度当然高，而真正需要筛查发现的早期无症状患者身上，实际灵敏度可能只有 60%。这叫<strong>谱系效应（spectrum effect）</strong>，是测量验证人群选择对参数的扭曲。</p></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s07" data-section>
+          <header class="section-head"><span class="section-no">07</span><h2>关联：关联知识网络</h2></header>
+          <div class="prose"><p>这一课把贝叶斯更新的三个输入参数拆开做了偏导式剖析。在地图上，「基础比率 → 贝叶斯更新」是前置关系；「信号与噪声」中的 ROC 曲线（接收者操作特征曲线）正是把「灵敏度 vs 误报率」的所有组合点画成的一条曲线，阈值沿曲线移动就是灵敏度与误报率互换的过程。</p></div>
+          
+          <div class="article-related-links"><h3>相关节点跳转</h3><ul class="related-list"><li class="related-item compact-related">
+      <div class="related-chain"><span class="rel-badge">前置</span><a class="text-link" href="/preview/atlas/#base-rate">在知识地图中查看「基础比率」→</a></div>
+      <p class="related-exp">贝叶斯更新的分母由先验与似然共同决定，不懂基础比率的人会把灵敏度直接当成后验概率，因此先理解基础比率才能看懂为什么阳性结果会被起点比例拉扯。</p>
+    </li><li class="related-item compact-related">
+      <div class="related-chain"><span class="rel-badge">跨域联系</span><a class="text-link" href="/preview/atlas/#falsifiability">在知识地图中查看「可证伪性」→</a></div>
+      <p class="related-exp">可证伪性提供需要寻找反例与检验证据的科学哲学视角，贝叶斯更新则用似然比量化证据对信念的推动；二者都反对盲目自信，但可证伪性并非使用贝叶斯公式的前置数学条件。</p>
+    </li><li class="related-item compact-related">
+      <div class="related-chain"><span class="rel-badge">应用</span><a class="text-link" href="/preview/atlas/#signal-noise">在知识地图中查看「信号与噪声」→</a></div>
+      <p class="related-exp">信号检测把一次观察分解为信号分布与噪声分布下的似然，贝叶斯更新正好把这两种似然形式化为似然比，用定量方式决定该把多大权重交给一次报警。</p>
+    </li><li class="related-item compact-related">
+      <div class="related-chain"><span class="rel-badge">应用</span><a class="text-link" href="/preview/atlas/#diagnosis">在知识地图中查看「故障定位」→</a></div>
+      <p class="related-exp">排查故障时可以把每个候选根因看作一个假设，用当前先验乘以“该根因下出现这组症状的概率”逐轮更新，避免因为一个常见症状就过早锁定单一原因。</p>
+    </li><li class="related-item compact-related">
+      <div class="related-chain"><span class="rel-badge">应用</span><a class="text-link" href="/preview/atlas/#sunk-cost">在知识地图中查看「沉没成本」→</a></div>
+      <p class="related-exp">继续投入还是止损的判断只应比较未来新增收益与成本，贝叶斯视角提醒我们把最新进展当作更新未来胜率的新证据，而不是用它证明“过去的投入没白费”；最新证据差时及时下调后验，比留恋历史账面更能对抗追加。</p>
+    </li></ul></div>
+        </section>
+<section class="lesson-section" id="s08" data-section>
+          <header class="section-head"><span class="section-no">08</span><h2>思考：把本课的角度用在三个追问上</h2></header>
+          <div class="prose"><ol><li><strong>解释</strong>：用 10,000 人验算：基础比率 5%、灵敏度 90%、误报率 5% 时，为什么后验是 48.65%（450/925）？如果误报率改成 2%（190 假阳性），后验变成多少？</li><li><strong>迁移</strong>：从公式 Odds<sub>后</sub> = Odds<sub>先</sub> × S/f 出发，用一句话向非技术人员解释为什么「降低误报率」在低患病率场景里比「提高灵敏度」更有杠杆。</li><li><strong>挑战</strong>：解释什么是「谱系效应」：为什么只在重症确诊病例上测出的高灵敏度不能外推到早期筛查人群？</li></ol></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s09" data-section>
+          <header class="section-head"><span class="section-no">09</span><h2>阅读：阅读重点：似然比的结构与 ROC 曲线</h2></header>
+          <div class="prose"><p>阅读 NIST/SEMATECH 手册中关于二分类检验或测量能力分析的章节（可从 https://www.itl.nist.gov/div898/handbook/ 入口检索），并回看 Gigerenzer &amp; Hoffrage (1995) 对似然信息格式的讨论。带着一个问题读：如果只能改动产品说明书的三个数中的一个，哪一项指标最能帮助使用者避免过度恐慌或盲目自信？</p>
+<ul><li>Gerd Gigerenzer &amp; Ulrich Hoffrage (1995), How to Improve Bayesian Reasoning Without Instruction: Frequency Formats, Psychological Review 102(4), 684–704：看自然频数为什么能让贝叶斯推理变得直观。</li><li>Daniel Kahneman, Thinking, Fast and Slow (2011) · 第 16 章 Causes Trump Statistics：重点看“出租车问题”，体会先验比例与目击证据如何拉扯。</li></ul>
+<blockquote class="md-quote"><p>来源用于核对与继续阅读；本课实验数值为教学推演示例，用来验证逻辑而非替代原始文献数据。</p></blockquote></div>
+          
+          
+        </section>
     </article>
   </div>
   </div>
   <section class="after-feedback" aria-labelledby="after-feedback-title">
     <div class="after-feedback-head">
       <div>
-        <p class="eyebrow">本课之后的反馈</p>
-        <h2 id="after-feedback-title">一次学习，留下了一条可回查的证据</h2>
+        <p class="eyebrow">本课之后的模拟反馈</p>
+        <h2 id="after-feedback-title">一次模拟学习留下的记录</h2>
       </div>
-      <span class="pending-pill">模拟反馈 · 错因 AI 归纳待确认</span>
+      <span class="pending-pill">模拟反馈 · 以上均为虚构演示</span>
     </div>
     <div class="after-feedback-body">
       <div class="after-feedback-main">
+        <p class="after-section-label">AI 整理摘要</p>
         <p class="after-summary">借提示能完成一次应用，能借一万人的表格算出结果，但换成分数和小数时又会失去方向。</p>
-        <p class="after-next"><span>下一步想试试</span>下次看到“准确率 90%”的检测，先把人群想成一万个人，数一数真阳性和假阳性。</p>
+        <p class="after-section-label">下一次建议</p>
+        <p class="after-next">下次看到“准确率 90%”的检测，先把人群想成一万个人，数一数真阳性和假阳性。</p>
+        <p class="after-raw-note">模拟演示数据：不存在真实用户邮件；用户原始表达若真实存在也不会被 AI 摘要覆盖。</p>
       </div>
       <dl class="after-meta">
         <div><dt>知识节点</dt><dd><a class="text-link" href="/preview/atlas/#bayes">贝叶斯更新</a></dd></div>
-        <div><dt>学习表现</dt><dd>辅助应用 · 辅助下完成</dd></div>
-        <div><dt>掌握等级</dt><dd><span class="level-move"><span>L2</span><b>→</b><strong>L3</strong></span></dd></div>
-        <div><dt>错因标签</dt><dd><span class="tag-pill">只凭直觉判断</span></dd></div>
+        <div><dt>学习表现</dt><dd>辅助应用 · 辅助下完成 · AI 辅助：明显辅助</dd></div>
+        <div><dt>掌握等级</dt><dd><a class="level-move" href="/preview/profile/#ev-120c7012b85899c9"><span>L2</span><b>→</b><strong>L3</strong></a><small class="judgment-note">模拟判断：学习依据为「辅助应用」、表现为「辅助下完成」，等级数字与依据匹配规则成立，由 L2 理解原理 调整为 L3 辅助应用。本条为虚构演示反馈。</small></dd></div>
+        <div><dt>错因标签</dt><dd><span class="tag-pill">只凭直觉判断</span><small class="tag-state">模拟待确认</small></dd></div>
         <div><dt>记录时间</dt><dd>2026年11月2日 · 周一 21:47</dd></div>
-        <div><dt>证据编号</dt><dd><code>ev-d674915864ea05d2</code></dd></div>
+        <div><dt>证据编号</dt><dd><code>ev-120c7012b85899c9</code></dd></div>
       </dl>
     </div>
-    <a class="after-archive-link" href="/preview/profile/#history">在学习档案中查看这条记录 →</a>
+    <a class="after-archive-link" href="/preview/profile/#ev-120c7012b85899c9">在学习档案中查看这条证据 →</a>
   </section>
   <nav class="lesson-pager" aria-label="课程翻页">
     <a class="pager-prev" href="/preview/lessons/2026-11-01.html"><span>← 上一课 · 11.01</span><strong>酸痛不等于练到位：身体到底在哪里变强？</strong></a>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>课程档案 · Cognitive Atlas</title>
+  <meta name="description" content="Cognitive Atlas 正式课程档案：支持关键词检索与领域、模式筛选。">
+  <meta name="theme-color" content="#F4F0E6">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="page-archive " data-page="archive" data-base="/">
+  <a class="skip-link" href="#main">跳到正文</a>
+  
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="Cognitive Atlas 首页">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+    <circle cx="16" cy="16" r="13.5" fill="none" stroke="currentColor" stroke-opacity=".28"/>
+    <path d="M16 4.8 19.4 12.6 27.2 16 19.4 19.4 16 27.2 12.6 19.4 4.8 16 12.6 12.6Z" fill="currentColor"/>
+    <circle cx="16" cy="16" r="2.2" fill="var(--paper, #F6F2E9)"/>
+  </svg>
+        <span class="brand-text"><strong>Cognitive Atlas</strong><small>认知图谱</small></span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="/">每日一课</a><a href="/atlas/">知识地图</a><a href="/profile/">学习档案</a><a href="/archive/" class="active" aria-current="page">课程档案</a>
+      </nav>
+      <span class="header-day" aria-label="正式运行进度">待启动</span>
+      <a class="header-switch" href="/preview/">100 天演示 →</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero archive-hero">
+      <p class="eyebrow">课程档案 · Course Archive</p>
+      <h1>每一节课，<br>都是认知变化的一级台阶。</h1>
+      <p class="page-lead">这里收录正式运行中已审核发布的课程。按关键词、领域或教学模式检索，回到任何一节完整正文。</p>
+      <p class="archive-range">正式运行自 2027-01-01 起 · 当前已发布 0 节</p>
+    </section><section class="archive-explorer" aria-label="课程检索与筛选">
+    <div class="archive-searchbar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.6 4.6"/></svg>
+      <input id="archive-search" type="search" placeholder="搜索课题、知识点或关键词，例如：贝叶斯、抽样、顺序…" aria-label="搜索课程" autocomplete="off">
+      <button type="button" class="search-clear" id="archive-search-clear" hidden aria-label="清除搜索">×</button>
+    </div>
+    <div class="filter-block"><span class="filter-label">学科领域</span><div class="chip-row" id="archive-domain-filters" role="group" aria-label="按学科领域筛选课程"><button type="button" class="filter-chip active" data-archive-domain="all">全部</button><button type="button" class="filter-chip" data-archive-domain="logic-epistemology"><i style="background:#3E6FA3"></i>逻辑与认识论</button><button type="button" class="filter-chip" data-archive-domain="math-science-method"><i style="background:#2F7A63"></i>数学与科学方法</button><button type="button" class="filter-chip" data-archive-domain="nature-life"><i style="background:#4C8C58"></i>自然与生命科学</button><button type="button" class="filter-chip" data-archive-domain="mind-cognition"><i style="background:#A34E79"></i>心理与认知科学</button><button type="button" class="filter-chip" data-archive-domain="economy-business"><i style="background:#99682D"></i>经济与商业</button><button type="button" class="filter-chip" data-archive-domain="politics-society"><i style="background:#8A5A44"></i>政治与社会</button><button type="button" class="filter-chip" data-archive-domain="history-humanities"><i style="background:#9A7B36"></i>历史与人文</button><button type="button" class="filter-chip" data-archive-domain="tech-engineering"><i style="background:#4F5D95"></i>技术与工程</button></div></div>
+    <div class="filter-block"><span class="filter-label">课程模式</span><div class="chip-row" id="archive-mode-filters" role="group" aria-label="按课程模式筛选课程"><button type="button" class="filter-chip active" data-archive-mode="all">全部</button></div></div>
+    <div class="archive-result-bar"><p id="archive-count">共 0 节课程</p><button type="button" class="text-button" id="archive-reset" hidden>清除全部筛选</button></div>
+  </section><div id="archive-groups"></div><div class="empty-state archive-empty" id="archive-empty" >
+    <strong>当前尚未有已发布课程</strong>
+    <p>正式学习自 2027年1月1日开始，第001课发布后会出现在这里。</p>
+    
+  </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="/">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+    <circle cx="16" cy="16" r="13.5" fill="none" stroke="currentColor" stroke-opacity=".28"/>
+    <path d="M16 4.8 19.4 12.6 27.2 16 19.4 19.4 16 27.2 12.6 19.4 4.8 16 12.6 12.6Z" fill="currentColor"/>
+    <circle cx="16" cy="16" r="2.2" fill="var(--paper, #F6F2E9)"/>
+  </svg>
+          <span class="brand-text"><strong>Cognitive Atlas</strong><small>认知图谱</small></span>
+        </a>
+        <p>把学过的东西，放回它们彼此之间。</p>
+      </div>
+      <div class="footer-meta">
+        <nav class="footer-nav" aria-label="页脚导航">
+          <a href="/">每日一课</a><a href="/atlas/">知识地图</a><a href="/profile/">学习档案</a><a href="/archive/">课程档案</a>
+        </nav>
+        <p>Cognitive Atlas · 正式运行自 2027-01-01 起 · 学习证据来自本人真实反馈，原始记录保存在私有学习库中</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>每层都对，合起来却错了：分层系统的接口盲区 · Cognitive Atlas</title>
-  <meta name="description" content="Cognitive Atlas 每日一课：每层都对，合起来却错了：分层系统的接口盲区。原型预览，100 天模拟数据。">
+  <meta name="description" content="Cognitive Atlas 每日一课：每层都对，合起来却错了：分层系统的接口盲区（原型预览）。">
   <meta name="theme-color" content="#F4F0E6">
   <link rel="icon" href="/preview/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/preview/assets/style.css">
@@ -15,6 +15,7 @@
   <div class="demo-ribbon" role="note">
     <span class="demo-dot" aria-hidden="true"></span>
     <span><strong>原型预览</strong> · 你看到的是 100 天模拟运行：100 节课程、100 条反馈均为虚构演示</span>
+    <a class="ribbon-switch" href="/">正式站首页 →</a>
   </div>
   <header class="site-header">
     <div class="header-inner">
@@ -30,6 +31,7 @@
         <a href="/preview/" class="active" aria-current="page">每日一课</a><a href="/preview/atlas/">知识地图</a><a href="/preview/profile/">学习档案</a><a href="/preview/archive/">课程档案</a>
       </nav>
       <span class="header-day" aria-label="模拟运行进度">第 100 天</span>
+      <a class="header-switch" href="/">正式站首页 →</a>
     </div>
   </header>
   <main id="main">
@@ -39,14 +41,16 @@
       <p class="eyebrow"><span>2026年12月20日 · 周日</span><i></i><span>第 89 天</span><i></i><span>历史课程</span></p>
       <h1>每层都对，合起来却错了：分层系统的接口盲区</h1>
       <p class="hero-lead">前端说数据没问题，后端说接口返回正常，网络说没有丢包，数据库说记录写进去了。每一层都在说真话，可用户还是看到了错页。问题往往不在层内，而在两层握手的那条缝里。</p>
-      <div class="hero-meta"><span class="domain-chips "><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span><span class="meta-pill">自由探索</span><span class="meta-pill">约 15 分钟</span></div>
+      <div class="hero-meta"><span class="domain-chips "><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>逻辑与认识论</span></span><span class="meta-pill">自由探索</span><span class="meta-pill">约 15 分钟</span></div>
     </div>
     <aside class="node-side-card" style="--node-color:#4F5D95" aria-label="本课知识节点">
       <span class="index-card-top">本课知识节点</span>
       <h2>抽象与分层</h2>
       <p>有意忽略细节，才能看清当前这一层</p>
-      <span class="domain-chips "><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#B05B3B"><i></i>语言与表达</span></span>
-      <div class="node-side-state"><span>当前 L4 · 独立应用</span><a class="text-link" href="/preview/atlas/#abstraction">地图 →</a></div>
+      <span class="domain-chips "><span class="domain-chip" style="--dot:#4F5D95"><i></i>技术与工程</span><span class="domain-chip" style="--dot:#3E6FA3"><i></i>逻辑与认识论</span></span>
+      <p class="node-side-meta">教学模式：自由探索 · 约 15 分钟 · 学科：计算机科学</p>
+      <div class="node-side-state"><span>当前 <span class="level-badge level-l4">L4 · 独立应用</span></span><a class="text-link" href="/preview/atlas/#abstraction">地图 →</a></div>
+      <p class="node-side-ev">5 条模拟反馈</p>
     </aside>
   </section>
   <div class="lesson-block">
@@ -55,145 +59,113 @@
     <aside class="lesson-rail" aria-label="本节目录">
       <p class="rail-label">本节目录</p>
       <ol class="toc"><li><a href="#s01" data-toc-link="s01"><span>01</span>情境</a></li><li><a href="#s02" data-toc-link="s02"><span>02</span>直觉</a></li><li><a href="#s03" data-toc-link="s03"><span>03</span>原理</a></li><li><a href="#s04" data-toc-link="s04"><span>04</span>实验</a></li><li><a href="#s05" data-toc-link="s05"><span>05</span>迁移</a></li><li><a href="#s06" data-toc-link="s06"><span>06</span>边界</a></li><li><a href="#s07" data-toc-link="s07"><span>07</span>关联</a></li><li><a href="#s08" data-toc-link="s08"><span>08</span>思考</a></li><li><a href="#s09" data-toc-link="s09"><span>09</span>阅读</a></li></ol>
-      <p class="rail-note">约 15 分钟<br>一个概念 · 九个小节</p>
+      <p class="rail-note">约 15 分钟<br>本课专属内容 · 逐节完整保存</p>
     </aside>
     <article class="lesson-article" id="lesson-article">
       <section class="lesson-section" id="s01" data-section>
-        <header class="section-head"><span class="section-no">01</span><h2>先别急着下结论</h2></header>
-        <div class="prose">
-          <p class="lead">前端说数据没问题，后端说接口返回正常，网络说没有丢包，数据库说记录写进去了。每一层都在说真话，可用户还是看到了错页。问题往往不在层内，而在两层握手的那条缝里。</p>
-          <p>先停十秒：不查资料，凭直觉你会怎么回答标题里的问题？把答案留在心里。后面的表和图，会给你一次重新检查它的机会。</p>
-        </div>
-        <blockquote class="lesson-quote"><span>今天要练的本领</span><p>抽象不是丢掉细节，而是把不需要的细节放到另一层。</p></blockquote>
-      </section>
-
-      <section class="lesson-section" id="s02" data-section>
-        <header class="section-head"><span class="section-no">02</span><h2>先看哪里，再比较什么？</h2></header>
-        <div class="prose"><p>打开地图 App，你看到的是一条从家到公司的线。出租车司机、导航工程师和城市规划师，看的会是同一张地图吗？</p></div>
-        <div class="table-wrap"><table class="data-table"><thead><tr><th>读法 / 观察</th><th>实际发生了什么</th><th>先别急着推出</th></tr></thead><tbody><tr><td>导航 App 只想告诉你左转还是直行</td><td>把建筑、人口、地形都藏起来</td><td>细节少了，但对你此刻够用</td></tr><tr><td>司机还要路况、限行与车道</td><td>忽略地下的管线、楼里的住户</td><td>同一张“路”，在不同层里长得不同</td></tr><tr><td>规划师要人口和流量</td><td>对单栋楼的门牌号不感兴趣</td><td>抽象不是简化世界，而是服务某个问题</td></tr></tbody></table></div>
-        <p class="table-note">先问“这个抽象是为谁、为什么问题服务的”，再评价它好不好。</p>
-      </section>
-
-      <section class="lesson-section" id="s03" data-section>
-        <header class="section-head"><span class="section-no">03</span><h2>它到底在说什么？</h2></header>
-        <div class="prose">
-          <p><strong>抽象与分层</strong>，简单说：抽象是有意忽略与当前问题无关的细节，只保留能解释或操作对象的特征；分层则是把不同细节放进不同层，约定每层对外只暴露必要接口。</p>
-          <p>抽象不是把话说模糊，而是明确地选择“暂时不关心什么”。每一层只依赖下一层提供的稳定接口，就能在不了解全部实现的情况下工作；代价是，一旦在错的层找原因，关键细节恰好会被你自己藏起来。</p>
-        </div>
-        <div class="formula-card"><span class="formula-label">把它写成一句话</span><p class="formula-expr">一个好的抽象 = 保留对目标有用的差异 + 隐藏对目标无关的细节</p><p class="formula-note">没有脱离目标的“最佳抽象”：同一个对象对不同使用者，需要不同的层。</p></div>
-      </section>
-
-      <section class="lesson-section" id="s04" data-section>
-        <header class="section-head"><span class="section-no">04</span><h2>只改一个条件，结果会怎样？</h2></header>
-        <div class="prose"><p class="lab-prompt">同一段从 A 到 B 的路程，三种角色看到的是三张不同的地图。</p></div>
-        <div class="lab-static">
-      <div class="table-wrap"><table class="data-table lab-table"><thead><tr><th>角色</th><th>看到的要素</th><th>有意忽略的要素</th><th>目标</th></tr></thead><tbody><tr><td>导航 App</td><td>路网、转向、实时拥堵</td><td>楼里住着谁、地形如何形成</td><td>给出下一步怎么走</td></tr><tr><td>司机</td><td>车道、限行、路况</td><td>管线、人口统计</td><td>安全准时到达</td></tr><tr><td>城市规划师</td><td>人口密度、通勤流量、用地</td><td>某辆车的具体路线</td><td>决定公交站和道路投资</td></tr></tbody></table></div>
-      <p class="table-note">三张地图都不完整，却没有哪一张是“错的”。真正危险的是拿导航地图去回答城市规划问题。</p>
+          <header class="section-head"><span class="section-no">01</span><h2>情境：问题从哪里冒出来</h2></header>
+          <div class="prose"><p>一个连锁餐饮集团的中央厨房系统出了事故：店里点的「招牌红烧肉」外卖里出现了塑料标签纸。供应链主管查原料批次说「原料入库验收完全合格」；中央厨房主管查加工工艺说「烹饪 SOP 温度时间 100% 按标准执行」；门店店长查出餐流程说「门店出餐核对称重复核也没问题」；IT 部门查点餐系统说「订单派发逻辑代码测试覆盖率 95%，每一层都没报错」。<strong>每一层的人都说「我这层是对的」，顾客碗里却真实地吃出了塑料纸——到底谁错了？</strong></p></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s02" data-section>
+          <header class="section-head"><span class="section-no">02</span><h2>直觉：每层都对，合起来为什么错了？——层间接口盲区</h2></header>
+          <div class="prose"><p>分层系统把大问题切成了小块，各层只对自己的局部指标负责。当责任交接发生在两层「接口」处时，谁都没看见交缝里的灰。</p>
+<div class="table-wrap"><table class="data-table md-table"><thead><tr><th>层级</th><th>这一层内部正确的指标（自证清白的依据）</th><th>它与相邻层接口处发生了什么</th><th>为什么单看本层发现不了</th></tr></thead><tbody><tr><td>原料采购层</td><td>猪肉检疫证明齐全、入库抽检合格率 99.8%</td><td>供应商在外包装周转箱侧面贴了一张极难撕干净的纸质不干胶追溯标签；采购验收标准是「看检疫票」，不包含「标签易撕除性」</td><td>本层指标里根本没有「标签胶残留」这个字段</td></tr><tr><td>中央厨房加工层</td><td>标准化流水线上自动化切肉机按重量、尺寸分切合格（SOP 合格率 100%）</td><td>分切工位交接时，前道「拆包去标签」工序被默认属于「采购预处理」，而采购层以为中央厨房会统一机器剥离标签——<strong>没人认领的标签剥离步骤掉进了两层缝隙</strong></td><td>本层只核对「进了本车间的肉块重量」，默认上游已经去掉了非食用附着物</td></tr><tr><td>门店出餐层</td><td>出餐温度达标、称重误差 ±3% 内、包装封签完整</td><td>塑料标签纸太小（1cm²），混在浓稠酱汁和肉块里，门店目检 5 秒钟一份根本看不出来</td><td>本层的验收指标是「温度与克重」，不是「异物 X 光检测」</td></tr><tr><td>IT 信息系统层</td><td>系统订单字段完整率 100%、派单延迟 &lt;200ms、零程序异常</td><td>系统里「订单菜品状态」字段只有「已接单 / 已出餐 / 已送达」，没有「质检拦截状态」，出餐员点「完成」就直接派骑手</td><td>代码逻辑忠实执行了错误的流程状态定义</td></tr></tbody></table></div>
+<blockquote class="md-quote"><p>这不是四个部门各自失职那么简单，而是典型的<strong>「系统分层接口失效」</strong>：每一层的局部规范都合理，但跨层交接的「前置假设」没有写在任何一份规范里！</p></blockquote></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s03" data-section>
+          <header class="section-head"><span class="section-no">03</span><h2>原理：自由探索：接口假设（Interface Assumptions）与「合成谬误」</h2></header>
+          <div class="prose"><p>系统论里有一个深刻的概念：<strong>局部最优之和 ≠ 全局最优（fallacy of composition，合成谬误）</strong>。 分层系统的每一层 L<sub>i</sub> 在运行时都带着一组关于相邻层输入的<strong>隐含前置假设（implicit assumptions）</strong>：</p>
+<ul><li>厨房切配层假设：I<sub>输入</sub> models 「原料已去除所有非食用标签与金属扣」；</li><li>采购验收层假设：I<sub>输出</sub> models 「本批原料符合下游直接投料标准」——可采购层的 SOP 验收清单里只写了「重量、色泽、温度、检疫证」，没写「非食用标签零残留」！</li></ul>
+<p>于是出现了<strong>契约空洞（specification gap）</strong>：下游假设上游保证了条件 P，上游从未承诺过 P（甚至不知道下游需要 P），而双方各自的局部测试用例都<strong>不会测条件 P</strong>，所以所有测试都 100% 通过！ 探索解决方法——<strong>契约式设计（Design by Contract）在跨部门流程中的应用</strong>：</p>
+<ol><li><strong>把隐性假设显性化为接口规格</strong>：每次跨层交接，用书面形式写明「本层交给下一层的交付物必须满足哪些可检查的条件（前置/后置条件）」，并让接收方签字确认「收到物不满足这些条件时，我的拒收/拦截动作是什么」。</li><li><strong>跨层端到端测试（end-to-end verification）</strong>：不要只测每一层内部单元测试（unit test），要定期做「穿过全部层接口」的全链路实物演练（例如随机在模拟标签里混入测试用标签纸，看整条链哪一环能拦截）。</li><li><strong>打破抽象层的「责任感隔离」</strong>：当事故发生在接口缝隙时，复盘会禁止用「我们部门按流程没错」结案，必须追问「<strong>哪一份交接规范漏写了这一条？</strong>」——把修改写进接口 SOP，而不是只处罚某一个临时工了事。</li></ol></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s04" data-section>
+          <header class="section-head"><span class="section-no">04</span><h2>实验：实验：给跨层交接缝补「接口测试用例」</h2></header>
+          <div class="prose"><p>下表列出四层交接链路上常见的「各层自测通过、跨层照样出事」的案例。为每一条找出缺失的「跨层接口契约字段」，并写出该在哪一层设置拦截。 找契约缺失的诀窍：看「接收方想当然地以为发送方保证了什么，而发送方的 KPI 和检查表里从来没有这一项」。</p></div>
+          <div class="lab-static">
+      <div class="table-wrap"><table class="data-table lab-table"><thead><tr><th>跨层链路场景</th><th>上游层保证了的（契约内）</th><th>下游层默认有、上游却没保证的（契约空洞）</th><th>补写接口契约与拦截点</th></tr></thead><tbody><tr><td>餐饮：采购 → 央厨 → 门店</td><td>采购保证检疫证齐全、重量达标</td><td>央厨默认来料已撕净所有不干胶标签（标签不混入肉丝）</td><td>契约加一条：「非食用标签去除率 100%（抽检）」；采购出库口设标签剥离专检，央厨投料口设金属/异物探测</td></tr><tr><td>软件：前端调用 → 后端 API → 第三方支付网关</td><td>后端保证返回 HTTP 200 和 JSON 格式</td><td>前端默认 <code>data.payUrl</code> 字段永远是非空字符串；后端在第三方超时时返回 <code>payUrl: null</code> 但 code 也是 200</td><td>契约明确异常码规范与字段非空约束（OpenAPI schema 校验）；后端非空断言 + 前端 null 兜底展示</td></tr><tr><td>建筑装修：水电施工方 → 瓷砖瓦工方 → 美缝方</td><td>水电保证水管打压测试合格不漏</td><td>瓦工默认「墙面防水层厚度足够且基层拉毛已做」，水电方认为「防水不属于我」、防水外包方说「基层拉毛是瓦工的事」</td><td>三方交接界面书面确认（隐蔽工程验收单逐项签字），明确防水涂刷与基层拉毛各自责任界面与验收工具（厚度检测仪）</td></tr><tr><td>医疗：检验科 → 住院病房护士站 → 主治医生</td><td>检验科保证标本检测结果数值准确（仪器校准正常）</td><td>医生默认「患者今天早上 8 点的血样是空腹抽的」，护士没核对前一天夜班医嘱停禁食要求，患者吃了早餐抽血导致血糖假性飙升</td><td>交接单强制字段「是否空腹 / 末次进食时间」；检验系统若未填该字段标记样本状态「非空腹参考」而非直接发报告</td></tr></tbody></table></div>
+      <p class="table-note">看第 4 行医疗案例：检验科仪器很准（本层对）、护士抽血操作规范（本层对）、医生按血糖值调药逻辑也对——但「末次进食时间」这个关键状态没在接口字段里传递，局部正确叠加成了严重临床差错！</p>
     </div>
-      </section>
-
-      <section class="lesson-section" id="s05" data-section>
-        <header class="section-head"><span class="section-no">05</span><h2>离开原场景，还能用在哪？</h2></header>
-        <div class="transfer-grid">
-    <article class="transfer-card">
-      <span class="transfer-no">案例 1</span>
-      <h3>电费单为什么不需要列出每台电器的耗电量？</h3>
-      <dl class="transfer-dl">
-        <div><dt>要做的决定</dt><dd>用户想快速知道这个月为什么比上月贵，需要多少信息？</dd></div>
-        <div><dt>手里的证据</dt><dd>账单只给出总度数、单价和总价；想知道空调贡献多少，需要再展开一层。</dd></div>
-        <div><dt>能迁移的部分</dt><dd>按用户的问题选择抽象层级，而不是把全部细节一次倒出来。</dd></div>
-        <div class="transfer-limit"><dt>不能照搬的部分</dt><dd>如果用户正为异常高额电费排查，总度数这个抽象层就不够用了，需要提供展开路径。</dd></div>
-      </dl>
-    </article>
-    <article class="transfer-card">
-      <span class="transfer-no">案例 2</span>
-      <h3>写操作说明：给“刚搬来的邻居”还是“维修师傅”？</h3>
-      <dl class="transfer-dl">
-        <div><dt>要做的决定</dt><dd>同一台洗衣机，怎么写说明才最有用？</dd></div>
-        <div><dt>手里的证据</dt><dd>邻居需要“按哪个键、别放什么”；维修师傅需要型号、线路和错误码。</dd></div>
-        <div><dt>能迁移的部分</dt><dd>读者是谁、要完成什么任务，决定了哪些细节该被保留。</dd></div>
-        <div class="transfer-limit"><dt>不能照搬的部分</dt><dd>面向新手的简化版不能替代维修手册；省略细节住往需要另外保留一份可展开的完整层。</dd></div>
-      </dl>
-    </article>
-  </div>
-      </section>
-
-      <section class="lesson-section" id="s06" data-section>
-        <header class="section-head"><span class="section-no">06</span><h2>哪些说法看似成立，证据却不够？</h2></header>
-        <div class="table-wrap"><table class="data-table boundary-table"><thead><tr><th>一个看似成立的判断</th><th>还缺什么证据</th><th>先补哪一步</th></tr></thead><tbody><tr><td>抽象就是说得笼统一点</td><td>抽象是为了某个目标选择性地保留差异</td><td>说清忽略什么、保留什么、对谁有用</td></tr><tr><td>好的抽象可以一成不变</td><td>目标或环境变了，原来无关的细节可能变成关键</td><td>检查当前抽象是否还覆盖新问题</td></tr><tr><td>出了事故，一定是底层出了问题</td><td>在错误的一层找原因，会看不到真正相关的细节</td><td>先在每层确认它是否遵守了接口约定，再跨层追踪</td></tr></tbody></table></div>
-    <div class="counter-card">
-      <span class="counter-label">换个条件想一想</span>
-      <p>“用户增长遇阻”可以是一个有用的高层概括，但它也可能把所有责任都推给“市场”。若你永远停在这一层，就看不到是某个关键步骤的按钮失效，还是用户根本来错了渠道。抽象给你地图，不替你看路。</p>
-    </div>
-      </section>
-
-      <section class="lesson-section" id="s07" data-section>
-        <header class="section-head"><span class="section-no">07</span><h2>把它放回知识地图</h2></header>
-        <ul class="related-list"><li class="related-item">
-      <div class="related-chain" aria-label="从本节点出发"><span class="rel-node rel-home">抽象与分层</span><span class="rel-badge">先修</span><span class="rel-node">反馈回路</span></div>
-      <p>前者是理解后者的基础，但不是唯一入口。</p>
-      <a class="text-link" href="/preview/atlas/#feedback-loop" data-node-link="feedback-loop">在地图中查看「反馈回路」→</a>
-    </li><li class="related-item">
-      <div class="related-chain" aria-label="从本节点出发"><span class="rel-node rel-home">抽象与分层</span><span class="rel-badge">迁移</span><span class="rel-node">视觉层级</span></div>
-      <p>前者的思路可以换到另一个场景，但要重新检查条件。</p>
-      <a class="text-link" href="/preview/atlas/#visual-hierarchy" data-node-link="visual-hierarchy">在地图中查看「视觉层级」→</a>
-    </li><li class="related-item">
-      <div class="related-chain" aria-label="指向本节点"><span class="rel-node">限制与创造</span><span class="rel-badge">关联</span><span class="rel-node rel-home">抽象与分层</span></div>
-      <p>两个概念经常互相提醒；连线不代表固定学习顺序。</p>
-      <a class="text-link" href="/preview/atlas/#constraints" data-node-link="constraints">在地图中查看「限制与创造」→</a>
-    </li></ul>
-    <p class="table-note">这些连线表示知识之间的关系或迁移方向，不是必须依次走完的路线，也不表示你已经掌握相邻节点。</p>
-      </section>
-
-      <section class="lesson-section" id="s08" data-section>
-        <header class="section-head"><span class="section-no">08</span><h2>任选一个问题，或者带着自己的例子来</h2></header>
-        <ol class="question-list"><li><span class="question-tag">解释</span><p>同一家咖啡店，对顾客、店员和店长，各自最重要的三个要素是什么？请为其中一位画一个“只保留三个框”的抽象。</p></li><li><span class="question-tag">迁移</span><p>你在一次讨论中说过“归根结底就是管理问题”。这句话隐藏了哪些细节？换到哪一层才能让它变成可行动的判断？</p></li><li><span class="question-tag">挑战</span><p>如果两个系统每一层都检查过没问题，合在一起却会出错，你会怎样排查跨层的接口约定？</p></li></ol>
-        <p class="table-note">问题不要求提交，也没有标准答案。你可以带着自己的例子回到下一课。</p>
-      </section>
-
-      <section class="lesson-section" id="s09" data-section>
-        <header class="section-head"><span class="section-no">09</span><h2>再往前走一步</h2></header>
-        <ol class="source-list"><li>
-    <span class="source-glyph" aria-hidden="true">↗</span>
-    <div><span class="source-text">Barbara Liskov &amp; John Guttag, Program Development in Java: Abstraction, Specification, and Object-Oriented Design (2000) · 第 1–2 章</span>
-    <p>看“抽象”如何把实现细节挡在接口之后，以及数据抽象的边界。</p></div>
-  </li><li>
-    <span class="source-glyph" aria-hidden="true">↗</span>
-    <div><span class="source-text">John Ousterhout, A Philosophy of Software Design (2018) · 第 4–6 章</span>
-    <p>重点看“深层模块”与“信息隐藏”，理解为什么好的抽象不是简单少写代码。</p></div>
-  </li></ol>
-    <p class="table-note">来源用于核对与继续阅读；课文不跳转也能独立学完。模拟数据中的数值是推演示例，不是文献原数据。</p>
-      </section>
+          
+        </section>
+<section class="lesson-section" id="s05" data-section>
+          <header class="section-head"><span class="section-no">05</span><h2>迁移：迁移到航天工程与金融清算跨行接口</h2></header>
+          <div class="prose"><h3>案例 1：航天工程：NASA 火星气候探测者号（Mars Climate Orbiter）坠毁</h3>
+<ul><li><strong>要做的决定</strong>：为什么 1999 年美国宇航局耗资 1.25 亿美元的火星探测器在即将抵达火星轨道时直接烧毁在大气层里？</li><li><strong>手里的证据</strong>：探测器一个子系统（洛克希德·马丁地面工程团队）计算推力冲量时用的单位是<strong>英制磅力秒（pound-force seconds）</strong>，而 NASA 喷气推进实验室（JPL）导航软件接口要求并默认输入的是<strong>公制牛顿秒（newton-seconds）</strong>（1 磅力 ≈ 4.45 牛顿，差了 4.45 倍！）。两组团队各自的数学公式、代码单元测试都没错——错在跨团队接口文档没有强制单位校验，而软件直接吃了不同量纲的数字。</li><li><strong>能迁移的部分</strong>：跨组织/跨语言接口最危险的隐性假设就是<strong>单位、坐标系、时区、编码、时间戳基准</strong>：接口参数不带单位与元数据校验，等于裸奔。</li><li><strong>不能照搬的部分</strong>：事后调查也指出项目管理层削减了独立复核导航小偏差（每周轨道微调累积异常）的预算——如果中途交叉校验导航轨迹偏差，本可提前发现单位问题。</li></ul>
+<h3>案例 2：金融跨行清算：小数精度截断与时区日切差异</h3>
+<ul><li><strong>要做的决定</strong>：A 银行核心系统和 B 支付清算平台每日对账总差几分钱、月末大促差几千笔，两边程序员都说「我的账是平的」，为什么？</li><li><strong>手里的证据</strong>：A 银行按「四舍五入保留 2 位小数」记手续费，B 平台按「向下截断（ROUND_DOWN）」记账；且 A 系统按 UTC+8 零点切日，B 平台批处理窗口在 23:55–00:10 之间跨零点记账——两边的局部账目逻辑完全正确，但「精度舍入规则」与「交易归属日切点」这两个接口契约字段没对齐！</li><li><strong>能迁移的部分</strong>：跨系统对账协议必须显式约定舍入模式、最小记账单位（如以「分」为单位的整数而非浮点数）和日切时间戳口径。</li><li><strong>不能照搬的部分</strong>：使用浮点数（float）表示金额本身就会引入二进制浮点精度误差（0.1+0.2≠0.3），接口契约应规定定点整数传输。</li></ul></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s06" data-section>
+          <header class="section-head"><span class="section-no">06</span><h2>边界：接口契约设计的边界</h2></header>
+          <div class="prose"><div class="table-wrap"><table class="data-table md-table"><thead><tr><th>一个看似成立的判断</th><th>它缺了什么证据</th><th>先补哪一步</th></tr></thead><tbody><tr><td>把所有接口契约写到极细就能杜绝一切问题</td><td>接口规格如果过度僵化，会限制各层内部合理优化；且文档写了没人对照验收等于废纸</td><td>抓关键跨层风险点写进自动化校验（schema/单位/非空），而非全靠人工读 PDF</td></tr><tr><td>加了接口自动校验会影响性能（每次检查开销大）</td><td>单位、非空、枚举范围校验开销在微秒级，比出错后跨部门扯皮和事故损失便宜几个数量级</td><td>核心契约校验前置在边界（fail fast：出错立刻在入口拒绝而非把脏数据传下去）</td></tr><tr><td>接口契约定了之后责任就全是上游的</td><td>下游也有责任在契约变更时通知上游、维护自己的输入检查；接口双方是共同契约关系</td><td>版本化契约变更通知 + 双向契约测试（consumer-driven contract testing）</td></tr></tbody></table></div>
+<p>即使契约写得再全，现实系统里还有「未知未知（unknown unknowns）」：极端天气、罕见电磁脉冲、人性的灰色操作无法全部预写成字段规则。所以除了显式接口契约，还需要<strong>贯穿各层的独立安全防线（end-to-end safety net）</strong>——就像再严格的标签契约，央厨的金属/异物检测机（独立于人的 SOP 的最后一道物理防线）仍然能在接口出漏洞时兜住异物。分层契约负责效率，独立冗余防线负责安全。</p></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s07" data-section>
+          <header class="section-head"><span class="section-no">07</span><h2>关联：关联节点：抽象分层、故障定位、控制变量</h2></header>
+          <div class="prose"><p>这节课是「抽象与分层」在复杂组织系统中的关键边界：分层让每层可以专注优化局部（包含关系里的分工），但接口处的信息丢失与隐含假设会产生「合成谬误」。当你面对接口缝隙的事故时，「故障定位」的切面追踪（跨层 trace）能帮你顺着交接单、日志和标签找到契约空洞在哪一环。同时「控制变量」的端到端验证提醒我们：单元测试全绿不等于集成测试正确。在地图中搜索「故障定位」和「控制变量」可深化理解。</p></div>
+          
+          <div class="article-related-links"><h3>相关节点跳转</h3><ul class="related-list"><li class="related-item compact-related">
+      <div class="related-chain"><span class="rel-badge">包含</span><a class="text-link" href="/preview/atlas/#visual-hierarchy">在知识地图中查看「视觉层级」→</a></div>
+      <p class="related-exp">抽象与分层处理的是“保留哪些差异、隐藏哪些细节”的信息组织问题，视觉层级则是这一分层思想在版面感知上的下位实现：通过大小、留白与对比把读者注意力按抽象优先级排序。</p>
+    </li></ul></div>
+        </section>
+<section class="lesson-section" id="s08" data-section>
+          <header class="section-head"><span class="section-no">08</span><h2>思考：把本课的角度用在三个追问上</h2></header>
+          <div class="prose"><ol><li><strong>解释</strong>：用「前置条件 / 契约空洞」术语解释：为什么火星气候探测者号两批工程师各自的代码测试都没问题，放在一起却把探测器烧了？</li><li><strong>迁移</strong>：设计一个「跨层接口检查字段」：假如你是医院信息科，要杜绝「非空腹血样被当成空腹血糖出报告」，交接单或系统字段该怎么改？</li><li><strong>挑战</strong>：为什么「每一层的单元测试（unit test）100% 通过」仍然不能保证「整个系统端到端运行正确」？</li></ol></div>
+          
+          
+        </section>
+<section class="lesson-section" id="s09" data-section>
+          <header class="section-head"><span class="section-no">09</span><h2>阅读：阅读重点：系统边界与接口契约</h2></header>
+          <div class="prose"><p>重读 Barbara Liskov 关于规格前置条件（requires / ensures）的论述，并结合 NASA 火星气候探测者号官方事故调查报告摘要（可在 https://www.nasa.gov 检索 Mars Climate Orbiter mishap investigation report）阅读：报告里特别强调「<strong>错误本身在复杂系统中难以完全避免，但系统的验证与交叉检查机制本应在酿成灾难前捕获它</strong>」。思考：在你的团队里，跨角色交接靠什么机制捕获「大家以为对方做了、其实都没做」的事？</p>
+<ul><li>Barbara Liskov &amp; John Guttag, Program Development in Java: Abstraction, Specification, and Object-Oriented Design (2000) · 第 1–2 章：看“抽象”如何把实现细节挡在接口之后，以及数据抽象的边界。</li><li>John Ousterhout, A Philosophy of Software Design (2018) · 第 4–6 章：重点看“深层模块”与“信息隐藏”，理解为什么好的抽象不是简单少写代码。</li></ul>
+<blockquote class="md-quote"><p>来源用于核对与继续阅读；本课实验数值为教学推演示例，用来验证逻辑而非替代原始文献数据。</p></blockquote></div>
+          
+          
+        </section>
     </article>
   </div>
   </div>
   <section class="after-feedback" aria-labelledby="after-feedback-title">
     <div class="after-feedback-head">
       <div>
-        <p class="eyebrow">本课之后的反馈</p>
-        <h2 id="after-feedback-title">一次学习，留下了一条可回查的证据</h2>
+        <p class="eyebrow">本课之后的模拟反馈</p>
+        <h2 id="after-feedback-title">一次模拟学习留下的记录</h2>
       </div>
-      <span class="pending-pill">模拟反馈 · 错因 AI 归纳待确认</span>
+      <span class="pending-pill">模拟反馈 · 以上均为虚构演示</span>
     </div>
     <div class="after-feedback-body">
       <div class="after-feedback-main">
+        <p class="after-section-label">AI 整理摘要</p>
         <p class="after-summary">再独立处理一次熟悉情境，能独立为不同读者设计不同层级，只是在接口变化、旧抽象失效时，还不容易主动回头重画。</p>
-        <p class="after-next"><span>下一步想试试</span>下次说“简单说就是……”时，再补一句：我暂时忽略了什么，为什么可以忽略？</p>
+        <p class="after-section-label">下一次建议</p>
+        <p class="after-next">下次说“简单说就是……”时，再补一句：我暂时忽略了什么，为什么可以忽略？</p>
+        <p class="after-raw-note">模拟演示数据：不存在真实用户邮件；用户原始表达若真实存在也不会被 AI 摘要覆盖。</p>
       </div>
       <dl class="after-meta">
         <div><dt>知识节点</dt><dd><a class="text-link" href="/preview/atlas/#abstraction">抽象与分层</a></dd></div>
-        <div><dt>学习表现</dt><dd>独立应用 · 独立完成</dd></div>
-        <div><dt>掌握等级</dt><dd><span class="level-hold">本次未调整等级 · 仍为 L4</span></dd></div>
-        <div><dt>错因标签</dt><dd><span class="tag-pill">把熟悉当掌握</span></dd></div>
+        <div><dt>学习表现</dt><dd>独立应用 · 独立完成 · AI 辅助：独立完成</dd></div>
+        <div><dt>掌握等级</dt><dd><span class="level-hold">本次保持 L4</span><small class="judgment-note">模拟判断：本条证据表现为「独立应用 · 独立完成」，尚不足以支持掌握等级变动，故保持 L4 独立应用（模拟演示数据）。</small></dd></div>
+        <div><dt>错因标签</dt><dd><span class="tag-pill">把熟悉当掌握</span><small class="tag-state">模拟待确认</small></dd></div>
         <div><dt>记录时间</dt><dd>2026年12月20日 · 周日 21:11</dd></div>
-        <div><dt>证据编号</dt><dd><code>ev-f822ffadee0a46e2</code></dd></div>
+        <div><dt>证据编号</dt><dd><code>ev-6a0b070c25845a8e</code></dd></div>
       </dl>
     </div>
-    <a class="after-archive-link" href="/preview/profile/#history">在学习档案中查看这条记录 →</a>
+    <a class="after-archive-link" href="/preview/profile/#ev-6a0b070c25845a8e">在学习档案中查看这条证据 →</a>
   </section>
   <nav class="lesson-pager" aria-label="课程翻页">
     <a class="pager-prev" href="/preview/lessons/2026-12-19.html"><span>← 上一课 · 12.19</span><strong>排查的优先级：先止血，还是先查明真相？</strong></a>
-    <a class="pager-next" href="/preview/lessons/2026-12-21.html"><span>下一课 · 12.21 →</span><strong>换一种说法，反而更接近真实：框架效应也能帮我们做对选择</strong></a>
+    <a class="pager-next" href="/preview/lessons/2026-12-21.html"><span>下一课 · 12.21 →</span><strong>「风险降低 25%」还是「千人少 1 例」：相对数与绝对数怎样改变判断？</strong></a>
   </nav>
   </main>
   <footer class="site-footer">
