@@ -5,11 +5,11 @@
     "launchDate": "2027-01-01",
     "simulated": false,
     "title": "正式运行",
-    "endDate": "2027-01-01",
-    "days": 1,
+    "endDate": "2027-01-02",
+    "days": 2,
     "note": "正式学习记录自 2027-01-01 起；课程与证据可回溯到私有仓库原始记录。"
   },
-  "generatedAt": "2027-01-01T04:55:26.867Z",
+  "generatedAt": "2027-01-01T21:07:22.634Z",
   "domains": [
     {
       "code": "01",
@@ -499,7 +499,7 @@
         "证据评价",
         "认识论"
       ],
-      "status": "candidate",
+      "status": "exploring",
       "domains": [
         "logic-epistemology",
         "math-science-method"
@@ -512,8 +512,10 @@
       "forgettingRisk": null,
       "nextReview": "优先在后续课程自然前置调用或用陌生小案例验证，而非机械刷题。",
       "evidenceCount": 0,
-      "lessonCount": 0,
-      "lessonDates": [],
+      "lessonCount": 1,
+      "lessonDates": [
+        "2027-01-02"
+      ],
       "history": [],
       "cases": [],
       "x": 112,
@@ -763,13 +765,31 @@
       "hook": "一张检测报告写着“准确率九成”，多数人会本能地紧张。今天我们不背公式，只用一张一万人的名单，亲手算出被忽略的那一半信息。",
       "mode": "自由探索",
       "duration": 14
+    },
+    {
+      "id": "les-20270102-001",
+      "date": "2027-01-02",
+      "day": 2,
+      "no": 2,
+      "nodeId": "falsifiability",
+      "nodeIds": [
+        "falsifiability"
+      ],
+      "domains": [
+        "logic-epistemology",
+        "math-science-method"
+      ],
+      "title": "有人走了 31 秒，就能推翻「人人 30 秒内找到会议室」吗？",
+      "hook": "同样是一次超时，它能推翻一条承诺，也可能根本不算数。先弄清承诺排除了什么，再看观察是否真的撞上它。",
+      "mode": "横向拓展",
+      "duration": 13
     }
   ],
   "feedbacks": [],
   "errorTags": [],
   "stats": {
-    "days": 1,
-    "lessons": 1,
+    "days": 2,
+    "lessons": 2,
     "feedbacks": 0,
     "domains": 8,
     "nodes": 10,
