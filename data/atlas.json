@@ -6,10 +6,10 @@
     "simulated": false,
     "title": "正式运行",
     "endDate": "2027-01-01",
-    "days": 0,
+    "days": 1,
     "note": "正式学习记录自 2027-01-01 起；课程与证据可回溯到私有仓库原始记录。"
   },
-  "generatedAt": "2026-12-31T04:04:53.221Z",
+  "generatedAt": "2027-01-01T04:55:26.867Z",
   "domains": [
     {
       "code": "01",
@@ -381,7 +381,7 @@
         "决策理论",
         "统计学"
       ],
-      "status": "candidate",
+      "status": "exploring",
       "domains": [
         "math-science-method",
         "logic-epistemology"
@@ -394,8 +394,10 @@
       "forgettingRisk": null,
       "nextReview": "优先在后续课程自然前置调用或用陌生小案例验证，而非机械刷题。",
       "evidenceCount": 0,
-      "lessonCount": 0,
-      "lessonDates": [],
+      "lessonCount": 1,
+      "lessonDates": [
+        "2027-01-01"
+      ],
       "history": [],
       "cases": [],
       "x": 412.5,
@@ -457,7 +459,7 @@
         "统计学",
         "判断与决策"
       ],
-      "status": "candidate",
+      "status": "exploring",
       "domains": [
         "math-science-method",
         "mind-cognition"
@@ -470,8 +472,10 @@
       "forgettingRisk": null,
       "nextReview": "优先在后续课程自然前置调用或用陌生小案例验证，而非机械刷题。",
       "evidenceCount": 0,
-      "lessonCount": 0,
-      "lessonDates": [],
+      "lessonCount": 1,
+      "lessonDates": [
+        "2027-01-01"
+      ],
       "history": [],
       "cases": [],
       "x": 104,
@@ -740,12 +744,32 @@
     }
   ],
   "transfers": [],
-  "lessons": [],
+  "lessons": [
+    {
+      "id": "les-20270101-001",
+      "date": "2027-01-01",
+      "day": 1,
+      "no": 1,
+      "nodeId": "bayesian-updating",
+      "nodeIds": [
+        "bayesian-updating",
+        "base-rate"
+      ],
+      "domains": [
+        "math-science-method",
+        "logic-epistemology"
+      ],
+      "title": "九成准确的检测结果呈阳性，为什么真正出问题的概率还不到六分之一？",
+      "hook": "一张检测报告写着“准确率九成”，多数人会本能地紧张。今天我们不背公式，只用一张一万人的名单，亲手算出被忽略的那一半信息。",
+      "mode": "自由探索",
+      "duration": 14
+    }
+  ],
   "feedbacks": [],
   "errorTags": [],
   "stats": {
-    "days": 0,
-    "lessons": 0,
+    "days": 1,
+    "lessons": 1,
     "feedbacks": 0,
     "domains": 8,
     "nodes": 10,
